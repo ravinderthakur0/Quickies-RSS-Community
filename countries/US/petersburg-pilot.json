@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Petersburg Pilot",
+  "id": "petersburg-pilot",
+  "feeds": [
+    {
+      "url": "https://www.petersburgpilot.com/rss",
+      "outlet": "Petersburg Pilot",
+      "category": "Local",
+      "city": null,
+      "region": "Alaska",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "SBS News",
+  "id": "sbs-news",
+  "feeds": [
+    {
+      "url": "https://www.sbs.com.au/news/feed",
+      "outlet": "SBS News",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.sbs.com.au/news/topic/australia/feed",
+      "outlet": "SBS Australia",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.sbs.com.au/news/topic/world/feed",
+      "outlet": "SBS World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

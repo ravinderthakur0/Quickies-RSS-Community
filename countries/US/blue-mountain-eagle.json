@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Blue Mountain Eagle",
+  "id": "blue-mountain-eagle",
+  "feeds": [
+    {
+      "url": "https://bluemountaineagle.com/feed/",
+      "outlet": "Blue Mountain Eagle",
+      "category": "Local",
+      "city": null,
+      "region": "Oregon",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

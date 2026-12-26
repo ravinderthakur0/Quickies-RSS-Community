@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Evening Standard",
+  "id": "evening-standard",
+  "feeds": [
+    {
+      "url": "https://www.standard.co.uk/rss",
+      "outlet": "Evening Standard",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

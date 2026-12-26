@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Greater Kashmir",
+  "id": "greater-kashmir",
+  "feeds": [
+    {
+      "url": "https://www.greaterkashmir.com/feed",
+      "outlet": "Greater Kashmir",
+      "category": "Local",
+      "city": "Srinagar",
+      "region": "Jammu and Kashmir",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

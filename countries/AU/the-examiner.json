@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "The Examiner",
+  "id": "the-examiner",
+  "feeds": [
+    {
+      "url": "https://www.examiner.com.au/rss.xml",
+      "outlet": "The Examiner",
+      "category": "Local",
+      "city": "Launceston",
+      "region": "Tasmania",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

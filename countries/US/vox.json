@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Vox",
+  "id": "vox",
+  "feeds": [
+    {
+      "url": "https://www.vox.com/rss/index.xml",
+      "outlet": "Vox",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

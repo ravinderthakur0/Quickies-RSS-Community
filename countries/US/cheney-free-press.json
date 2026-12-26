@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Cheney Free Press",
+  "id": "cheney-free-press",
+  "feeds": [
+    {
+      "url": "https://www.cheneyfreepress.com/rss",
+      "outlet": "Cheney Free Press",
+      "category": "Local",
+      "city": null,
+      "region": "Washington",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

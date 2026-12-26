@@ -1,0 +1,30 @@
+name: "Suggest a feed"
+description: "Suggest a public RSS link"
+title: "[Suggestion] "
+body:
+  - type: input
+    id: publisher
+    attributes:
+      label: Publisher and country
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Feed URL or repository file
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: "Provide the official publisher page and applicable terms or permission evidence, if available."
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public submission
+      options:
+        - label: I understand that this report is public and have not included private information or credentials.
+          required: true

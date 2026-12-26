@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Time",
+  "id": "time",
+  "feeds": [
+    {
+      "url": "https://time.com/feed/",
+      "outlet": "Time",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

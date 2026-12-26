@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Digital Spy",
+  "id": "digital-spy",
+  "feeds": [
+    {
+      "url": "https://www.digitalspy.com/rss/all.xml/",
+      "outlet": "Digital Spy",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Brooklyn Daily",
+  "id": "brooklyn-daily",
+  "feeds": [
+    {
+      "url": "https://www.brooklynpaper.com/feed/",
+      "outlet": "Brooklyn Daily",
+      "category": "Local",
+      "city": null,
+      "region": "New York",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

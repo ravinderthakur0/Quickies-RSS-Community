@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "North Dakota Monitor",
+  "id": "north-dakota-monitor",
+  "feeds": [
+    {
+      "url": "https://northdakotamonitor.com/feed/",
+      "outlet": "North Dakota Monitor",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

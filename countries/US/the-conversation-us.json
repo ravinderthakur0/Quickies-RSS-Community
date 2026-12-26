@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "The Conversation US",
+  "id": "the-conversation-us",
+  "feeds": [
+    {
+      "url": "https://theconversation.com/us/articles.atom",
+      "outlet": "The Conversation US",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

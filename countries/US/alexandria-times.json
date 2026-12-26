@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Alexandria Times",
+  "id": "alexandria-times",
+  "feeds": [
+    {
+      "url": "https://alextimes.com/feed/",
+      "outlet": "Alexandria Times",
+      "category": "Local",
+      "city": null,
+      "region": "Virginia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Arenac County Independent",
+  "id": "arenac-county-independent",
+  "feeds": [
+    {
+      "url": "https://www.arenacindependent.com/feed/",
+      "outlet": "Arenac County Independent",
+      "category": "Local",
+      "city": null,
+      "region": "Michigan",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

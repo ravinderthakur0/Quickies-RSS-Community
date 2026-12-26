@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "Halifax Examiner",
+  "id": "halifax-examiner",
+  "feeds": [
+    {
+      "url": "https://www.halifaxexaminer.ca/feed/",
+      "outlet": "Halifax Examiner",
+      "category": "Local",
+      "city": "Halifax",
+      "region": "Nova Scotia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

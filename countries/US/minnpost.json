@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "MinnPost",
+  "id": "minnpost",
+  "feeds": [
+    {
+      "url": "https://www.minnpost.com/feed/",
+      "outlet": "MinnPost",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

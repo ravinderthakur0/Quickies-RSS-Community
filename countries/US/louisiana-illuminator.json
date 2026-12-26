@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Louisiana Illuminator",
+  "id": "louisiana-illuminator",
+  "feeds": [
+    {
+      "url": "https://lailluminator.com/feed/",
+      "outlet": "Louisiana Illuminator",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

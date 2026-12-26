@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Hawke's Bay Today",
+  "id": "hawke-s-bay-today",
+  "feeds": [
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/hawkes-bay-today/?outputType=xml",
+      "outlet": "Hawke's Bay Today",
+      "category": "Local",
+      "city": "Napier",
+      "region": "Hawke's Bay",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

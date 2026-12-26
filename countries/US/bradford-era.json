@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Bradford Era",
+  "id": "bradford-era",
+  "feeds": [
+    {
+      "url": "https://www.bradfordera.com/feed/",
+      "outlet": "Bradford Era",
+      "category": "Local",
+      "city": null,
+      "region": "Pennsylvania",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

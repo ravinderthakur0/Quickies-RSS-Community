@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Grand Forks Herald",
+  "id": "grand-forks-herald",
+  "feeds": [
+    {
+      "url": "https://www.grandforksherald.com/index.rss",
+      "outlet": "Grand Forks Herald",
+      "category": "Local",
+      "city": null,
+      "region": "North Dakota",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

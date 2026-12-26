@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Politico",
+  "id": "politico",
+  "feeds": [
+    {
+      "url": "https://rss.politico.com/politics-news.xml",
+      "outlet": "Politico Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

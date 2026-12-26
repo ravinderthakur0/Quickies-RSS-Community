@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "NASA Breaking News",
+  "id": "nasa-breaking-news",
+  "feeds": [
+    {
+      "url": "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+      "outlet": "NASA Breaking News",
+      "category": "Science",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

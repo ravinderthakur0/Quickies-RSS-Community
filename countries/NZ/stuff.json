@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Stuff",
+  "id": "stuff",
+  "feeds": [
+    {
+      "url": "https://www.stuff.co.nz/rss",
+      "outlet": "Stuff",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

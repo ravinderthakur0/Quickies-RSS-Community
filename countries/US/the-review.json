@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "The Review",
+  "id": "the-review",
+  "feeds": [
+    {
+      "url": "https://udreview.com/feed/",
+      "outlet": "The Review",
+      "category": "Local",
+      "city": null,
+      "region": "Delaware",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

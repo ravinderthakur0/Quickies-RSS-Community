@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Byline Times",
+  "id": "byline-times",
+  "feeds": [
+    {
+      "url": "https://bylinetimes.com/feed/",
+      "outlet": "Byline Times",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

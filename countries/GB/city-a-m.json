@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "City A.M.",
+  "id": "city-a-m",
+  "feeds": [
+    {
+      "url": "https://www.cityam.com/feed/",
+      "outlet": "City A.M.",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

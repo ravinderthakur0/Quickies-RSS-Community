@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Frontline",
+  "id": "frontline",
+  "feeds": [
+    {
+      "url": "https://frontline.thehindu.com/feeder/default.rss",
+      "outlet": "Frontline",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

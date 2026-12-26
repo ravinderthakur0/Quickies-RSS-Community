@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Wisconsin Examiner",
+  "id": "wisconsin-examiner",
+  "feeds": [
+    {
+      "url": "https://wisconsinexaminer.com/feed/",
+      "outlet": "Wisconsin Examiner",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

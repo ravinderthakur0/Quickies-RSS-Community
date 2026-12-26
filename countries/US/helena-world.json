@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Helena World",
+  "id": "helena-world",
+  "feeds": [
+    {
+      "url": "https://www.helenaworld.org/blog-feed.xml",
+      "outlet": "Helena World",
+      "category": "Local",
+      "city": null,
+      "region": "Arkansas",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

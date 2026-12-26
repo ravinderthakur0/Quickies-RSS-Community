@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Carthage Courier",
+  "id": "carthage-courier",
+  "feeds": [
+    {
+      "url": "https://www.carthagecourier.com/feed/",
+      "outlet": "Carthage Courier",
+      "category": "Local",
+      "city": null,
+      "region": "Tennessee",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Advance-Titan",
+  "id": "advance-titan",
+  "feeds": [
+    {
+      "url": "https://advancetitan.com/feed",
+      "outlet": "Advance-Titan",
+      "category": "Local",
+      "city": null,
+      "region": "Wisconsin",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

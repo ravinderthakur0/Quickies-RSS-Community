@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "BirminghamLive",
+  "id": "birminghamlive",
+  "feeds": [
+    {
+      "url": "https://www.birminghammail.co.uk/?service=rss",
+      "outlet": "BirminghamLive",
+      "category": "Local",
+      "city": "Birmingham",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

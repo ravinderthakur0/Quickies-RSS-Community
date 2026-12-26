@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Rocket Miner",
+  "id": "rocket-miner",
+  "feeds": [
+    {
+      "url": "https://www.wyomingnews.com/search/?f=rss&t=article&c=rocketminer&l=50&s=start_time&sd=desc",
+      "outlet": "Rocket Miner",
+      "category": "Local",
+      "city": null,
+      "region": "Wyoming",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

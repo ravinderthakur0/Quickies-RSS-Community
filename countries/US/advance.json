@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Advance",
+  "id": "advance",
+  "feeds": [
+    {
+      "url": "https://www.theadvancenews.com/feed/",
+      "outlet": "Advance",
+      "category": "Local",
+      "city": null,
+      "region": "Georgia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

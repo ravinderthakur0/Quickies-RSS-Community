@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "CKRW – The Rush",
+  "id": "ckrw-the-rush",
+  "feeds": [
+    {
+      "url": "https://www.ckrw.com/rss/",
+      "outlet": "CKRW – The Rush",
+      "category": "Local",
+      "city": null,
+      "region": "Yukon",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

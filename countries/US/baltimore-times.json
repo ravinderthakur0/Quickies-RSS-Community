@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Baltimore Times",
+  "id": "baltimore-times",
+  "feeds": [
+    {
+      "url": "https://baltimoretimes-online.com/feed/",
+      "outlet": "Baltimore Times",
+      "category": "Local",
+      "city": null,
+      "region": "Maryland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

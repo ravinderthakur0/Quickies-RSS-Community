@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "CBS Sports",
+  "id": "cbs-sports",
+  "feeds": [
+    {
+      "url": "https://www.cbssports.com/rss/headlines/",
+      "outlet": "CBS Sports",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

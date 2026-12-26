@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Newcastle Herald",
+  "id": "newcastle-herald",
+  "feeds": [
+    {
+      "url": "https://www.newcastleherald.com.au/rss.xml",
+      "outlet": "Newcastle Herald",
+      "category": "Local",
+      "city": "Newcastle",
+      "region": "New South Wales",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

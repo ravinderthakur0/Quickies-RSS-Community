@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "MidWeek",
+  "id": "midweek",
+  "feeds": [
+    {
+      "url": "https://www.midweek.com/feed/",
+      "outlet": "MidWeek",
+      "category": "Local",
+      "city": null,
+      "region": "Hawaii",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

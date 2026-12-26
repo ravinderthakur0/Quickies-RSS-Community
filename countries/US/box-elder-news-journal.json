@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Box Elder News Journal",
+  "id": "box-elder-news-journal",
+  "feeds": [
+    {
+      "url": "https://www.benewsjournal.com/feed/",
+      "outlet": "Box Elder News Journal",
+      "category": "Local",
+      "city": null,
+      "region": "Utah",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

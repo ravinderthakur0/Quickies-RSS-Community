@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "The Hill",
+  "id": "the-hill",
+  "feeds": [
+    {
+      "url": "https://thehill.com/feed/",
+      "outlet": "The Hill",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

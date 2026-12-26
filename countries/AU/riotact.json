@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "RiotACT",
+  "id": "riotact",
+  "feeds": [
+    {
+      "url": "https://the-riotact.com/feed",
+      "outlet": "RiotACT",
+      "category": "Local",
+      "city": "Canberra",
+      "region": "Australian Capital Territory",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

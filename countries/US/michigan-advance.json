@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Michigan Advance",
+  "id": "michigan-advance",
+  "feeds": [
+    {
+      "url": "https://michiganadvance.com/feed/",
+      "outlet": "Michigan Advance",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

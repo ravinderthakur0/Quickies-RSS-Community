@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Chilkat Valley News",
+  "id": "chilkat-valley-news",
+  "feeds": [
+    {
+      "url": "https://www.chilkatvalleynews.com/feed/",
+      "outlet": "Chilkat Valley News",
+      "category": "Local",
+      "city": null,
+      "region": "Alaska",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

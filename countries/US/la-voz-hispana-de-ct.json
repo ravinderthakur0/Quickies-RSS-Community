@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "La Voz Hispana de CT",
+  "id": "la-voz-hispana-de-ct",
+  "feeds": [
+    {
+      "url": "https://lavozhispanact.com/feed/",
+      "outlet": "La Voz Hispana de CT",
+      "category": "Local",
+      "city": null,
+      "region": "Connecticut",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Las Vegas Sun",
+  "id": "las-vegas-sun",
+  "feeds": [
+    {
+      "url": "https://lasvegassun.com/feeds/headlines/all/",
+      "outlet": "Las Vegas Sun",
+      "category": "Local",
+      "city": null,
+      "region": "Nevada",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

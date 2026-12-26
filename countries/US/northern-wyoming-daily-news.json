@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Northern Wyoming Daily News",
+  "id": "northern-wyoming-daily-news",
+  "feeds": [
+    {
+      "url": "https://www.wyodaily.com/rss",
+      "outlet": "Northern Wyoming Daily News",
+      "category": "Local",
+      "city": null,
+      "region": "Wyoming",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

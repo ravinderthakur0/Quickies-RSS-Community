@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Startup Daily",
+  "id": "startup-daily",
+  "feeds": [
+    {
+      "url": "https://www.startupdaily.net/feed/",
+      "outlet": "Startup Daily",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

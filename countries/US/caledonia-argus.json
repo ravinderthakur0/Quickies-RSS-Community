@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Caledonia Argus",
+  "id": "caledonia-argus",
+  "feeds": [
+    {
+      "url": "https://www.hometownsource.com/search/?f=rss&t=article&c=caledonia&l=50&s=start_time&sd=desc",
+      "outlet": "Caledonia Argus",
+      "category": "Local",
+      "city": null,
+      "region": "Minnesota",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Boston Irish Reporter",
+  "id": "boston-irish-reporter",
+  "feeds": [
+    {
+      "url": "https://www.bostonirish.com/rss.xml",
+      "outlet": "Boston Irish Reporter",
+      "category": "Local",
+      "city": null,
+      "region": "Massachusetts",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

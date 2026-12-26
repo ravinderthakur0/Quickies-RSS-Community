@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "The Kaka",
+  "id": "the-kaka",
+  "feeds": [
+    {
+      "url": "https://thekaka.substack.com/feed",
+      "outlet": "The Kaka",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

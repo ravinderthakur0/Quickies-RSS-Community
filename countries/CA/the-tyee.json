@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "The Tyee",
+  "id": "the-tyee",
+  "feeds": [
+    {
+      "url": "https://thetyee.ca/rss2.xml",
+      "outlet": "The Tyee",
+      "category": "Local",
+      "city": null,
+      "region": "British Columbia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

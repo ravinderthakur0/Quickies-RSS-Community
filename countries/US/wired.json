@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Wired",
+  "id": "wired",
+  "feeds": [
+    {
+      "url": "https://www.wired.com/feed/rss",
+      "outlet": "Wired",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

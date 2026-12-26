@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Pennsylvania Capital-Star",
+  "id": "pennsylvania-capital-star",
+  "feeds": [
+    {
+      "url": "https://penncapital-star.com/feed/",
+      "outlet": "Pennsylvania Capital-Star",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

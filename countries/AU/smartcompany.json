@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "SmartCompany",
+  "id": "smartcompany",
+  "feeds": [
+    {
+      "url": "https://www.smartcompany.com.au/feed/",
+      "outlet": "SmartCompany",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

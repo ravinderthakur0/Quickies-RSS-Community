@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Central Virginian News",
+  "id": "central-virginian-news",
+  "feeds": [
+    {
+      "url": "https://www.thecentralvirginian.com/feed/",
+      "outlet": "Central Virginian News",
+      "category": "Local",
+      "city": null,
+      "region": "Virginia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

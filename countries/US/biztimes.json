@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "BizTimes",
+  "id": "biztimes",
+  "feeds": [
+    {
+      "url": "https://biztimes.com/feed/",
+      "outlet": "BizTimes",
+      "category": "Local",
+      "city": null,
+      "region": "Wisconsin",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

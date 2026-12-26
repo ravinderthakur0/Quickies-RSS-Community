@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "WhatsonInvers",
+  "id": "whatsoninvers",
+  "feeds": [
+    {
+      "url": "https://whatsoninvers.nz/feed/",
+      "outlet": "WhatsonInvers",
+      "category": "Local",
+      "city": "Invercargill",
+      "region": "Southland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

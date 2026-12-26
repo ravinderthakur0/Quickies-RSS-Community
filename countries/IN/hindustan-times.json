@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Hindustan Times",
+  "id": "hindustan-times",
+  "feeds": [
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+      "outlet": "Hindustan Times India",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml",
+      "outlet": "Hindustan Times World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml",
+      "outlet": "Hindustan Times Cricket",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml",
+      "outlet": "Hindustan Times Entertainment",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/lifestyle/rssfeed.xml",
+      "outlet": "Hindustan Times Lifestyle",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml",
+      "outlet": "Hindustan Times Delhi",
+      "category": "Local",
+      "city": "New Delhi",
+      "region": "Delhi",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/cities/mumbai-news/rssfeed.xml",
+      "outlet": "Hindustan Times Mumbai",
+      "category": "Local",
+      "city": "Mumbai",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/cities/pune-news/rssfeed.xml",
+      "outlet": "Hindustan Times Pune",
+      "category": "Local",
+      "city": "Pune",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/cities/bengaluru-news/rssfeed.xml",
+      "outlet": "Hindustan Times Bengaluru",
+      "category": "Local",
+      "city": "Bengaluru",
+      "region": "Karnataka",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/cities/kolkata-news/rssfeed.xml",
+      "outlet": "Hindustan Times Kolkata",
+      "category": "Local",
+      "city": "Kolkata",
+      "region": "West Bengal",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/cities/lucknow-news/rssfeed.xml",
+      "outlet": "Hindustan Times Lucknow",
+      "category": "Local",
+      "city": "Lucknow",
+      "region": "Uttar Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/cities/noida-news/rssfeed.xml",
+      "outlet": "Hindustan Times Noida",
+      "category": "Local",
+      "city": "Noida",
+      "region": "Uttar Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/cities/chandigarh-news/rssfeed.xml",
+      "outlet": "Hindustan Times Chandigarh",
+      "category": "Local",
+      "city": "Chandigarh",
+      "region": "Chandigarh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml",
+      "outlet": "Hindustan Times Patna",
+      "category": "Local",
+      "city": "Patna",
+      "region": "Bihar",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/sports/rssfeed.xml",
+      "outlet": "Hindustan Times Sports",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/sports/world-chess-championship/rssfeed.xml",
+      "outlet": "Hindustan Times Sports/World Chess Championship",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/business/rssfeed.xml",
+      "outlet": "Hindustan Times Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/real-estate/rssfeed.xml",
+      "outlet": "Hindustan Times Real Estate",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/nri/rssfeed.xml",
+      "outlet": "Hindustan Times Nri",
+      "category": "Immigration",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/htcity/rssfeed.xml",
+      "outlet": "Hindustan Times Htcity",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/education/rssfeed.xml",
+      "outlet": "Hindustan Times Education",
+      "category": "Education",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/technology/rssfeed.xml",
+      "outlet": "Hindustan Times Technology",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/astrology/rssfeed.xml",
+      "outlet": "Hindustan Times Astrology",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/latest/rssfeed.xml",
+      "outlet": "Hindustan Times Latest",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/cities/rssfeed.xml",
+      "outlet": "Hindustan Times Cities",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.hindustantimes.com/feeds/rss/trending/rssfeed.xml",
+      "outlet": "Hindustan Times Trending",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

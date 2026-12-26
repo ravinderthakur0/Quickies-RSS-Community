@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "National Post",
+  "id": "national-post",
+  "feeds": [
+    {
+      "url": "https://nationalpost.com/feed",
+      "outlet": "National Post",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

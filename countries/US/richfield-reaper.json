@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Richfield Reaper",
+  "id": "richfield-reaper",
+  "feeds": [
+    {
+      "url": "https://www.richfieldreaper.com/feed/",
+      "outlet": "Richfield Reaper",
+      "category": "Local",
+      "city": null,
+      "region": "Utah",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

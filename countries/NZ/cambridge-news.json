@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Cambridge News",
+  "id": "cambridge-news",
+  "feeds": [
+    {
+      "url": "https://www.cambridgenews.nz/feed/",
+      "outlet": "Cambridge News",
+      "category": "Local",
+      "city": "Cambridge",
+      "region": "Waikato",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

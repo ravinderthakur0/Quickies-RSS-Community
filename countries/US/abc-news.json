@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "ABC News",
+  "id": "abc-news",
+  "feeds": [
+    {
+      "url": "https://abcnews.go.com/abcnews/usheadlines",
+      "outlet": "ABC News US",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

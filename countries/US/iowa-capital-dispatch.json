@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Iowa Capital Dispatch",
+  "id": "iowa-capital-dispatch",
+  "feeds": [
+    {
+      "url": "https://iowacapitaldispatch.com/feed/",
+      "outlet": "Iowa Capital Dispatch",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

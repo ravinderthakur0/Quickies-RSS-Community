@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Business Standard",
+  "id": "business-standard",
+  "feeds": [
+    {
+      "url": "https://www.business-standard.com/rss/home_page_top_stories.rss",
+      "outlet": "Business Standard India",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.business-standard.com/rss/markets-106.rss",
+      "outlet": "Business Standard Markets",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.business-standard.com/rss/latest.rss",
+      "outlet": "Business Standard Latest",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

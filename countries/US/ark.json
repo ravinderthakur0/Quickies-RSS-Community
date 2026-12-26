@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Ark",
+  "id": "ark",
+  "feeds": [
+    {
+      "url": "https://www.thearknewspaper.com/blog-feed.xml",
+      "outlet": "Ark",
+      "category": "Local",
+      "city": null,
+      "region": "California",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

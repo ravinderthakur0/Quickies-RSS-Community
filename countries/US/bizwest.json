@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "BizWest",
+  "id": "bizwest",
+  "feeds": [
+    {
+      "url": "https://bizwest.com/feed/",
+      "outlet": "BizWest",
+      "category": "Local",
+      "city": null,
+      "region": "Colorado",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Mother Jones",
+  "id": "mother-jones",
+  "feeds": [
+    {
+      "url": "https://www.motherjones.com/feed/",
+      "outlet": "Mother Jones",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

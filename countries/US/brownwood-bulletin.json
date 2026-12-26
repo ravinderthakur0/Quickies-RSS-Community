@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Brownwood Bulletin",
+  "id": "brownwood-bulletin",
+  "feeds": [
+    {
+      "url": "https://www.brownwoodtx.com/feed/",
+      "outlet": "Brownwood Bulletin",
+      "category": "Local",
+      "city": null,
+      "region": "Texas",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

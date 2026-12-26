@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Cold Spring Record",
+  "id": "cold-spring-record",
+  "feeds": [
+    {
+      "url": "https://csrecord.net/index.php/feed/",
+      "outlet": "Cold Spring Record",
+      "category": "Local",
+      "city": null,
+      "region": "Minnesota",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

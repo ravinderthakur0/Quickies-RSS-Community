@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "The Sydney Morning Herald",
+  "id": "the-sydney-morning-herald",
+  "feeds": [
+    {
+      "url": "https://www.smh.com.au/rss/feed.xml",
+      "outlet": "Sydney Morning Herald",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.smh.com.au/rss/national.xml",
+      "outlet": "SMH National",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.smh.com.au/rss/world.xml",
+      "outlet": "SMH World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.smh.com.au/rss/politics/federal.xml",
+      "outlet": "SMH Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.smh.com.au/rss/business.xml",
+      "outlet": "SMH Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.smh.com.au/rss/technology.xml",
+      "outlet": "SMH Technology",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.smh.com.au/rss/sport.xml",
+      "outlet": "SMH Sport",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.smh.com.au/rss/lifestyle.xml",
+      "outlet": "SMH Lifestyle",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.smh.com.au/rss/property.xml",
+      "outlet": "SMH Property",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.smh.com.au/rss/national/nsw.xml",
+      "outlet": "SMH Sydney",
+      "category": "Local",
+      "city": "Sydney",
+      "region": "New South Wales",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

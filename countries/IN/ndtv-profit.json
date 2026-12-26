@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "NDTV Profit",
+  "id": "ndtv-profit",
+  "feeds": [
+    {
+      "url": "https://feeds.feedburner.com/ndtvprofit-latest",
+      "outlet": "NDTV Profit",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

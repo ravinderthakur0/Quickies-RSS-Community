@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Greenpeace Aotearoa",
+  "id": "greenpeace-aotearoa",
+  "feeds": [
+    {
+      "url": "https://www.greenpeace.org/aotearoa/feed/",
+      "outlet": "Greenpeace Aotearoa",
+      "category": "Environment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

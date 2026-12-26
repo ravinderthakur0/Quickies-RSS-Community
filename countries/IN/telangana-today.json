@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Telangana Today",
+  "id": "telangana-today",
+  "feeds": [
+    {
+      "url": "https://telanganatoday.com/feed",
+      "outlet": "Telangana Today",
+      "category": "Local",
+      "city": "Hyderabad",
+      "region": "Telangana",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

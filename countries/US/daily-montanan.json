@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Daily Montanan",
+  "id": "daily-montanan",
+  "feeds": [
+    {
+      "url": "https://dailymontanan.com/feed/",
+      "outlet": "Daily Montanan",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

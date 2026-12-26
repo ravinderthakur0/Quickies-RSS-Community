@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "The Better India",
+  "id": "the-better-india",
+  "feeds": [
+    {
+      "url": "https://www.thebetterindia.com/feed/",
+      "outlet": "The Better India",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

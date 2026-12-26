@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Liverpool Echo",
+  "id": "liverpool-echo",
+  "feeds": [
+    {
+      "url": "https://www.liverpoolecho.co.uk/?service=rss",
+      "outlet": "Liverpool Echo",
+      "category": "Local",
+      "city": "Liverpool",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

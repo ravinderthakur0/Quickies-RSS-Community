@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Daily Mississippian",
+  "id": "daily-mississippian",
+  "feeds": [
+    {
+      "url": "https://thedmonline.com/feed/",
+      "outlet": "Daily Mississippian",
+      "category": "Local",
+      "city": null,
+      "region": "Mississippi",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

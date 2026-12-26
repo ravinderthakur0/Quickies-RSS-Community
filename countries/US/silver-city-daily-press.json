@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Silver City Daily Press",
+  "id": "silver-city-daily-press",
+  "feeds": [
+    {
+      "url": "https://www.scdailypress.com/silvercitydailypress/news/feed/",
+      "outlet": "Silver City Daily Press",
+      "category": "Local",
+      "city": null,
+      "region": "New Mexico",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

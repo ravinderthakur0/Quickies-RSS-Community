@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "The Canary",
+  "id": "the-canary",
+  "feeds": [
+    {
+      "url": "https://www.thecanary.co/feed/",
+      "outlet": "The Canary",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

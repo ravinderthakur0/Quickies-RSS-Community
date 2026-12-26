@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Franklin Journal",
+  "id": "franklin-journal",
+  "feeds": [
+    {
+      "url": "https://www.sunjournal.com/weeklies/the-franklin-journal/feed/",
+      "outlet": "Franklin Journal",
+      "category": "Local",
+      "city": null,
+      "region": "Maine",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

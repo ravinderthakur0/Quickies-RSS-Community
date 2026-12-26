@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Grist",
+  "id": "grist",
+  "feeds": [
+    {
+      "url": "https://grist.org/feed/",
+      "outlet": "Grist",
+      "category": "Environment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

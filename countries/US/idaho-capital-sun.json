@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Idaho Capital Sun",
+  "id": "idaho-capital-sun",
+  "feeds": [
+    {
+      "url": "https://idahocapitalsun.com/feed/localFeed",
+      "outlet": "Idaho Capital Sun",
+      "category": "Local",
+      "city": null,
+      "region": "Idaho",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

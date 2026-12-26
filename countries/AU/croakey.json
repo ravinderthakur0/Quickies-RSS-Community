@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Croakey",
+  "id": "croakey",
+  "feeds": [
+    {
+      "url": "https://www.croakey.org/feed/",
+      "outlet": "Croakey",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

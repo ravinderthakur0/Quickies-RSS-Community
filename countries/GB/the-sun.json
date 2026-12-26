@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "The Sun",
+  "id": "the-sun",
+  "feeds": [
+    {
+      "url": "https://www.thesun.co.uk/feed/",
+      "outlet": "The Sun",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

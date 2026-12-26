@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Berkeley Observer",
+  "id": "berkeley-observer",
+  "feeds": [
+    {
+      "url": "https://berkeleyobserver.com/feed/",
+      "outlet": "Berkeley Observer",
+      "category": "Local",
+      "city": null,
+      "region": "South Carolina",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Courier-Wedge",
+  "id": "courier-wedge",
+  "feeds": [
+    {
+      "url": "https://gmdmedia.net/rss.xml",
+      "outlet": "Courier-Wedge",
+      "category": "Local",
+      "city": null,
+      "region": "Wisconsin",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Bon Appetit",
+  "id": "bon-appetit",
+  "feeds": [
+    {
+      "url": "https://www.bonappetit.com/feed/rss",
+      "outlet": "Bon Appetit",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

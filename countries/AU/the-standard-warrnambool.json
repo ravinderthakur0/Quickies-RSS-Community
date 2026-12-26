@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "The Standard Warrnambool",
+  "id": "the-standard-warrnambool",
+  "feeds": [
+    {
+      "url": "https://www.standard.net.au/rss.xml",
+      "outlet": "The Standard Warrnambool",
+      "category": "Local",
+      "city": "Warrnambool",
+      "region": "Victoria",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Badger Herald",
+  "id": "badger-herald",
+  "feeds": [
+    {
+      "url": "https://badgerherald.com/feed/",
+      "outlet": "Badger Herald",
+      "category": "Local",
+      "city": null,
+      "region": "Wisconsin",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "ESPNcricinfo India",
+  "id": "espncricinfo-india",
+  "feeds": [
+    {
+      "url": "https://www.espncricinfo.com/rss/content/story/feeds/6.xml",
+      "outlet": "ESPNcricinfo India",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Reason",
+  "id": "reason",
+  "feeds": [
+    {
+      "url": "https://reason.com/feed/",
+      "outlet": "Reason",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

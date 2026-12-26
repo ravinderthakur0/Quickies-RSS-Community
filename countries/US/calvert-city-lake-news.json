@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Calvert City Lake News",
+  "id": "calvert-city-lake-news",
+  "feeds": [
+    {
+      "url": "https://www.thelakenews.com/feed/",
+      "outlet": "Calvert City Lake News",
+      "category": "Local",
+      "city": null,
+      "region": "Kentucky",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

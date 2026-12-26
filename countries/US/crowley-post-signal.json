@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Crowley Post-Signal",
+  "id": "crowley-post-signal",
+  "feeds": [
+    {
+      "url": "https://www.crowleypostsignal.com/rss.xml",
+      "outlet": "Crowley Post-Signal",
+      "category": "Local",
+      "city": null,
+      "region": "Louisiana",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

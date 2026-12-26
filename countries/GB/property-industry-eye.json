@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Property Industry Eye",
+  "id": "property-industry-eye",
+  "feeds": [
+    {
+      "url": "https://propertyindustryeye.com/feed/",
+      "outlet": "Property Industry Eye",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

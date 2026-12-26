@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Brownsville Herald",
+  "id": "brownsville-herald",
+  "feeds": [
+    {
+      "url": "https://myrgv.com/feed/",
+      "outlet": "Brownsville Herald",
+      "category": "Local",
+      "city": null,
+      "region": "Texas",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

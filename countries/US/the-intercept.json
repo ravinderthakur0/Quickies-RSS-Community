@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "The Intercept",
+  "id": "the-intercept",
+  "feeds": [
+    {
+      "url": "https://theintercept.com/feed/",
+      "outlet": "The Intercept",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

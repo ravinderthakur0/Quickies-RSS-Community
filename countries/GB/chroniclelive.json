@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "ChronicleLive",
+  "id": "chroniclelive",
+  "feeds": [
+    {
+      "url": "https://www.chroniclelive.co.uk/?service=rss",
+      "outlet": "ChronicleLive",
+      "category": "Local",
+      "city": "Newcastle",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

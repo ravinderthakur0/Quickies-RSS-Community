@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Daily Ardmoreite",
+  "id": "daily-ardmoreite",
+  "feeds": [
+    {
+      "url": "https://www.ardmoreite.com/feed/",
+      "outlet": "Daily Ardmoreite",
+      "category": "Local",
+      "city": null,
+      "region": "Oklahoma",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

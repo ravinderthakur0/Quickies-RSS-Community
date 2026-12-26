@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Belleville-Area Independent",
+  "id": "belleville-area-independent",
+  "feeds": [
+    {
+      "url": "https://bellevilleareaindependent.com/feed/",
+      "outlet": "Belleville-Area Independent",
+      "category": "Local",
+      "city": null,
+      "region": "Michigan",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

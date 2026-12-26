@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Virginia Mercury",
+  "id": "virginia-mercury",
+  "feeds": [
+    {
+      "url": "https://virginiamercury.com/feed/",
+      "outlet": "Virginia Mercury",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

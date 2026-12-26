@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "ABC News",
+  "id": "abc-news",
+  "feeds": [
+    {
+      "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
+      "outlet": "ABC News Australia",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+      "outlet": "ABC News Just In",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/45910/rss.xml",
+      "outlet": "ABC News National",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/1534/rss.xml",
+      "outlet": "ABC News Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/51892/rss.xml",
+      "outlet": "ABC News Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/45924/rss.xml",
+      "outlet": "ABC News Technology",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/45914/rss.xml",
+      "outlet": "ABC Environment",
+      "category": "Environment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/45934/rss.xml",
+      "outlet": "ABC News WA",
+      "category": "Local",
+      "city": "Perth",
+      "region": "Western Australia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/10719986/rss.xml",
+      "outlet": "ABC News - Top",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/46182/rss.xml",
+      "outlet": "ABC News - National",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/104217382/rss.xml",
+      "outlet": "ABC News - World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/104217372/rss.xml",
+      "outlet": "ABC News - Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/1274/rss.xml",
+      "outlet": "ABC News - Science",
+      "category": "Science",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.abc.net.au/news/feed/52498/rss.xml",
+      "outlet": "ABC Health",
+      "category": "Health",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

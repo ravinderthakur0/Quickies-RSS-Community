@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Maine Morning Star",
+  "id": "maine-morning-star",
+  "feeds": [
+    {
+      "url": "https://mainemorningstar.com/feed/",
+      "outlet": "Maine Morning Star",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

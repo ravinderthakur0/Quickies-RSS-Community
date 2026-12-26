@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Nation.Cymru",
+  "id": "nation-cymru",
+  "feeds": [
+    {
+      "url": "https://nation.cymru/feed/",
+      "outlet": "Nation.Cymru",
+      "category": "Local",
+      "city": "Cardiff",
+      "region": "Wales",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

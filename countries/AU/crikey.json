@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Crikey",
+  "id": "crikey",
+  "feeds": [
+    {
+      "url": "https://www.crikey.com.au/feed/",
+      "outlet": "Crikey",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

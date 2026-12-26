@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "The Narwhal",
+  "id": "the-narwhal",
+  "feeds": [
+    {
+      "url": "https://thenarwhal.ca/feed/",
+      "outlet": "The Narwhal",
+      "category": "Environment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

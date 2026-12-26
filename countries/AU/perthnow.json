@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "PerthNow",
+  "id": "perthnow",
+  "feeds": [
+    {
+      "url": "https://www.perthnow.com.au/rss",
+      "outlet": "PerthNow",
+      "category": "Local",
+      "city": "Perth",
+      "region": "Western Australia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

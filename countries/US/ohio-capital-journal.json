@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Ohio Capital Journal",
+  "id": "ohio-capital-journal",
+  "feeds": [
+    {
+      "url": "https://ohiocapitaljournal.com/feed/",
+      "outlet": "Ohio Capital Journal",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

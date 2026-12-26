@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Augusta Free Press",
+  "id": "augusta-free-press",
+  "feeds": [
+    {
+      "url": "https://augustafreepress.com/feed/",
+      "outlet": "Augusta Free Press",
+      "category": "Local",
+      "city": null,
+      "region": "Virginia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

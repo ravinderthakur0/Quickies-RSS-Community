@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "The Standard",
+  "id": "the-standard",
+  "feeds": [
+    {
+      "url": "https://thestandard.org.nz/feed/",
+      "outlet": "The Standard",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

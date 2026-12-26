@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "The West Australian",
+  "id": "the-west-australian",
+  "feeds": [
+    {
+      "url": "https://thewest.com.au/rss",
+      "outlet": "The West Australian",
+      "category": "Local",
+      "city": "Perth",
+      "region": "Western Australia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

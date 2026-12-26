@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Grant County Beat",
+  "id": "grant-county-beat",
+  "feeds": [
+    {
+      "url": "https://www.grantcountybeat.com/?format=feed&type=atom",
+      "outlet": "Grant County Beat",
+      "category": "Local",
+      "city": null,
+      "region": "New Mexico",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

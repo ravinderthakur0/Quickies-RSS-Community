@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Clarke County Democrat",
+  "id": "clarke-county-democrat",
+  "feeds": [
+    {
+      "url": "https://www.clarkecountydemocrat.com/feed/",
+      "outlet": "Clarke County Democrat",
+      "category": "Local",
+      "city": null,
+      "region": "Alabama",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

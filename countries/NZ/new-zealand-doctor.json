@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "New Zealand Doctor",
+  "id": "new-zealand-doctor",
+  "feeds": [
+    {
+      "url": "https://www.nzdoctor.co.nz/rss.xml",
+      "outlet": "New Zealand Doctor",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

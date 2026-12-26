@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "ABP Live India",
+  "id": "abp-live-india",
+  "feeds": [
+    {
+      "url": "https://news.abplive.com/news/india/feed",
+      "outlet": "ABP Live India",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Braxton Citizens' News",
+  "id": "braxton-citizens-news",
+  "feeds": [
+    {
+      "url": "https://www.wvnews.com/search/?f=rss&t=article&c=braxtonnews&l=50&s=start_time&sd=desc",
+      "outlet": "Braxton Citizens' News",
+      "category": "Local",
+      "city": null,
+      "region": "West Virginia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

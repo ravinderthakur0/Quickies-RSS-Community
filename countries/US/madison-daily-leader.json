@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Madison Daily Leader",
+  "id": "madison-daily-leader",
+  "feeds": [
+    {
+      "url": "https://www.madisondailyleader.com/index.rss",
+      "outlet": "Madison Daily Leader",
+      "category": "Local",
+      "city": null,
+      "region": "South Dakota",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

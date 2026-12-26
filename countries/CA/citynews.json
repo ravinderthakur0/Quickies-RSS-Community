@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "CityNews",
+  "id": "citynews",
+  "feeds": [
+    {
+      "url": "https://toronto.citynews.ca/feed/",
+      "outlet": "CityNews Toronto",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://vancouver.citynews.ca/category/local/feed/",
+      "outlet": "CityNews Vancouver (Local)",
+      "category": "Local",
+      "city": "Vancouver",
+      "region": "British Columbia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://winnipeg.citynews.ca/feed/",
+      "outlet": "CityNews Winnipeg",
+      "category": "Local",
+      "city": null,
+      "region": "Manitoba",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://halifax.citynews.ca/feed/",
+      "outlet": "CityNews Halifax",
+      "category": "Local",
+      "city": null,
+      "region": "Nova Scotia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

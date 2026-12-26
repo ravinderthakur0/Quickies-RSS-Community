@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Rhode Island Current",
+  "id": "rhode-island-current",
+  "feeds": [
+    {
+      "url": "https://rhodeislandcurrent.com/feed/",
+      "outlet": "Rhode Island Current",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "WAtoday",
+  "id": "watoday",
+  "feeds": [
+    {
+      "url": "https://www.watoday.com.au/rss/business.xml",
+      "outlet": "WAtoday Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.watoday.com.au/rss/sport.xml",
+      "outlet": "WAtoday Sport",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.watoday.com.au/rss/feed.xml",
+      "outlet": "WAtoday",
+      "category": "Local",
+      "city": "Perth",
+      "region": "Western Australia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

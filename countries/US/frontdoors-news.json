@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Frontdoors News",
+  "id": "frontdoors-news",
+  "feeds": [
+    {
+      "url": "https://frontdoorsmedia.com/feed/",
+      "outlet": "Frontdoors News",
+      "category": "Local",
+      "city": null,
+      "region": "Arizona",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

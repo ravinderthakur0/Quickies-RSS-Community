@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "The Border Watch",
+  "id": "the-border-watch",
+  "feeds": [
+    {
+      "url": "https://borderwatch.com.au/feed/",
+      "outlet": "The Border Watch",
+      "category": "Local",
+      "city": "Mount Gambier",
+      "region": "South Australia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

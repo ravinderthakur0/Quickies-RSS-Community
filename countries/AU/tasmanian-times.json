@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Tasmanian Times",
+  "id": "tasmanian-times",
+  "feeds": [
+    {
+      "url": "https://tasmaniantimes.com/feed/",
+      "outlet": "Tasmanian Times",
+      "category": "Local",
+      "city": "Hobart",
+      "region": "Tasmania",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

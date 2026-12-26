@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "BusinessDesk",
+  "id": "businessdesk",
+  "feeds": [
+    {
+      "url": "https://businessdesk.co.nz/feed",
+      "outlet": "BusinessDesk",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

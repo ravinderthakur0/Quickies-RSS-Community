@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "name": "India",
+  "publishers": [
+    {
+      "id": "abp-live-india",
+      "name": "ABP Live India",
+      "feedCount": 1,
+      "file": "countries/IN/abp-live-india.json"
+    },
+    {
+      "id": "bollywood-hungama",
+      "name": "Bollywood Hungama",
+      "feedCount": 1,
+      "file": "countries/IN/bollywood-hungama.json"
+    },
+    {
+      "id": "business-standard",
+      "name": "Business Standard",
+      "feedCount": 3,
+      "file": "countries/IN/business-standard.json"
+    },
+    {
+      "id": "dainik-bhaskar-hindi",
+      "name": "Dainik Bhaskar Hindi",
+      "feedCount": 1,
+      "file": "countries/IN/dainik-bhaskar-hindi.json"
+    },
+    {
+      "id": "divya-bhaskar-gujarati",
+      "name": "Divya Bhaskar Gujarati",
+      "feedCount": 1,
+      "file": "countries/IN/divya-bhaskar-gujarati.json"
+    },
+    {
+      "id": "economic-times",
+      "name": "Economic Times",
+      "feedCount": 3,
+      "file": "countries/IN/economic-times.json"
+    },
+    {
+      "id": "espncricinfo-india",
+      "name": "ESPNcricinfo India",
+      "feedCount": 1,
+      "file": "countries/IN/espncricinfo-india.json"
+    },
+    {
+      "id": "frontline",
+      "name": "Frontline",
+      "feedCount": 1,
+      "file": "countries/IN/frontline.json"
+    },
+    {
+      "id": "greater-kashmir",
+      "name": "Greater Kashmir",
+      "feedCount": 1,
+      "file": "countries/IN/greater-kashmir.json"
+    },
+    {
+      "id": "hindustan-times",
+      "name": "Hindustan Times",
+      "feedCount": 26,
+      "file": "countries/IN/hindustan-times.json"
+    },
+    {
+      "id": "inc42",
+      "name": "Inc42",
+      "feedCount": 1,
+      "file": "countries/IN/inc42.json"
+    },
+    {
+      "id": "india-today",
+      "name": "India Today",
+      "feedCount": 4,
+      "file": "countries/IN/india-today.json"
+    },
+    {
+      "id": "indian-defence-review",
+      "name": "Indian Defence Review",
+      "feedCount": 1,
+      "file": "countries/IN/indian-defence-review.json"
+    },
+    {
+      "id": "indian-express",
+      "name": "Indian Express",
+      "feedCount": 93,
+      "file": "countries/IN/indian-express.json"
+    },
+    {
+      "id": "kanal",
+      "name": "Kanal",
+      "feedCount": 6,
+      "file": "countries/IN/kanal.json"
+    },
+    {
+      "id": "mathrubhumi-malayalam",
+      "name": "Mathrubhumi Malayalam",
+      "feedCount": 1,
+      "file": "countries/IN/mathrubhumi-malayalam.json"
+    },
+    {
+      "id": "medianama",
+      "name": "MediaNama",
+      "feedCount": 1,
+      "file": "countries/IN/medianama.json"
+    },
+    {
+      "id": "mid-day-mumbai",
+      "name": "Mid-Day Mumbai",
+      "feedCount": 1,
+      "file": "countries/IN/mid-day-mumbai.json"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "feedCount": 5,
+      "file": "countries/IN/mint.json"
+    },
+    {
+      "id": "ndtv-profit",
+      "name": "NDTV Profit",
+      "feedCount": 1,
+      "file": "countries/IN/ndtv-profit.json"
+    },
+    {
+      "id": "onmanorama",
+      "name": "Onmanorama",
+      "feedCount": 2,
+      "file": "countries/IN/onmanorama.json"
+    },
+    {
+      "id": "rbi-press-releases",
+      "name": "RBI Press Releases",
+      "feedCount": 1,
+      "file": "countries/IN/rbi-press-releases.json"
+    },
+    {
+      "id": "scroll-articles",
+      "name": "Scroll Articles",
+      "feedCount": 1,
+      "file": "countries/IN/scroll-articles.json"
+    },
+    {
+      "id": "supreme-court-livelaw",
+      "name": "Supreme Court / LiveLaw",
+      "feedCount": 1,
+      "file": "countries/IN/supreme-court-livelaw.json"
+    },
+    {
+      "id": "telangana-today",
+      "name": "Telangana Today",
+      "feedCount": 1,
+      "file": "countries/IN/telangana-today.json"
+    },
+    {
+      "id": "the-better-india",
+      "name": "The Better India",
+      "feedCount": 1,
+      "file": "countries/IN/the-better-india.json"
+    },
+    {
+      "id": "the-hindu",
+      "name": "The Hindu",
+      "feedCount": 24,
+      "file": "countries/IN/the-hindu.json"
+    },
+    {
+      "id": "times-of-india",
+      "name": "Times of India",
+      "feedCount": 47,
+      "file": "countries/IN/times-of-india.json"
+    },
+    {
+      "id": "vogue-india",
+      "name": "Vogue India",
+      "feedCount": 1,
+      "file": "countries/IN/vogue-india.json"
+    },
+    {
+      "id": "yourstory",
+      "name": "YourStory",
+      "feedCount": 1,
+      "file": "countries/IN/yourstory.json"
+    }
+  ]
+}

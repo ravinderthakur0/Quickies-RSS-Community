@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "StopPress NZ",
+  "id": "stoppress-nz",
+  "feeds": [
+    {
+      "url": "https://stoppress.co.nz/feed/",
+      "outlet": "StopPress NZ",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Variety",
+  "id": "variety",
+  "feeds": [
+    {
+      "url": "https://variety.com/feed/",
+      "outlet": "Variety",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

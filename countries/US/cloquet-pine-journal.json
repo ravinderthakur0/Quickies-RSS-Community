@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Cloquet Pine Journal",
+  "id": "cloquet-pine-journal",
+  "feeds": [
+    {
+      "url": "https://www.pinejournal.com/index.rss",
+      "outlet": "Cloquet Pine Journal",
+      "category": "Local",
+      "city": null,
+      "region": "Minnesota",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

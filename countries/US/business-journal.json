@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Business Journal",
+  "id": "business-journal",
+  "feeds": [
+    {
+      "url": "https://businessjournaldaily.com/feed/",
+      "outlet": "Business Journal",
+      "category": "Local",
+      "city": null,
+      "region": "Ohio",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

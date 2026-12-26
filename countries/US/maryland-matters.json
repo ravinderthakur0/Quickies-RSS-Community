@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Maryland Matters",
+  "id": "maryland-matters",
+  "feeds": [
+    {
+      "url": "https://marylandmatters.org/feed/",
+      "outlet": "Maryland Matters",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

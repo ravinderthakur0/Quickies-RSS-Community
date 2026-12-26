@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Deerfield Valley News",
+  "id": "deerfield-valley-news",
+  "feeds": [
+    {
+      "url": "https://www.deerfieldvalleynews.org/rss.xml",
+      "outlet": "Deerfield Valley News",
+      "category": "Local",
+      "city": null,
+      "region": "Vermont",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

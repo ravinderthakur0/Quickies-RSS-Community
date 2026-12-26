@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Arizona Range News",
+  "id": "arizona-range-news",
+  "feeds": [
+    {
+      "url": "https://www.myheraldreview.com/search/?f=rss&t=article&c=news/willcox&l=50&s=start_time&sd=desc",
+      "outlet": "Arizona Range News",
+      "category": "Local",
+      "city": null,
+      "region": "Arizona",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

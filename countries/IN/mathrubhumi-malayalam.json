@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Mathrubhumi Malayalam",
+  "id": "mathrubhumi-malayalam",
+  "feeds": [
+    {
+      "url": "https://www.mathrubhumi.com/rss",
+      "outlet": "Mathrubhumi Malayalam",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

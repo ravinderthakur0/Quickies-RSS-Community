@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Belfast Telegraph",
+  "id": "belfast-telegraph",
+  "feeds": [
+    {
+      "url": "https://www.belfasttelegraph.co.uk/rss",
+      "outlet": "Belfast Telegraph",
+      "category": "Local",
+      "city": "Belfast",
+      "region": "Northern Ireland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

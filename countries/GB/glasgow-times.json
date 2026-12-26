@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Glasgow Times",
+  "id": "glasgow-times",
+  "feeds": [
+    {
+      "url": "https://www.glasgowtimes.co.uk/news/rss/",
+      "outlet": "Glasgow Times",
+      "category": "Local",
+      "city": "Glasgow",
+      "region": "Scotland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

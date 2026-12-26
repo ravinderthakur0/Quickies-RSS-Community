@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Daily News",
+  "id": "daily-news",
+  "feeds": [
+    {
+      "url": "https://www.wellingtondailynews.com/feed/",
+      "outlet": "Daily News",
+      "category": "Local",
+      "city": null,
+      "region": "Kansas",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Utah News Dispatch",
+  "id": "utah-news-dispatch",
+  "feeds": [
+    {
+      "url": "https://utahnewsdispatch.com/feed/",
+      "outlet": "Utah News Dispatch",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

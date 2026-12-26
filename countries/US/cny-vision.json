@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "CNY Vision",
+  "id": "cny-vision",
+  "feeds": [
+    {
+      "url": "https://www.cnyvision.com/blog-feed.xml",
+      "outlet": "CNY Vision",
+      "category": "Local",
+      "city": null,
+      "region": "New York",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

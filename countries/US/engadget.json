@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Engadget",
+  "id": "engadget",
+  "feeds": [
+    {
+      "url": "https://www.engadget.com/rss.xml",
+      "outlet": "Engadget",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

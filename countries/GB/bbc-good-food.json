@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "BBC Good Food",
+  "id": "bbc-good-food",
+  "feeds": [
+    {
+      "url": "https://www.bbcgoodfood.com/feed",
+      "outlet": "BBC Good Food",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

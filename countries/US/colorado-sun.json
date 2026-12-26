@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Colorado Sun",
+  "id": "colorado-sun",
+  "feeds": [
+    {
+      "url": "https://coloradosun.com/feed/",
+      "outlet": "Colorado Sun",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

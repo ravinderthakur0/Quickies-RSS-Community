@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "STAT",
+  "id": "stat",
+  "feeds": [
+    {
+      "url": "https://www.statnews.com/feed/",
+      "outlet": "STAT",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

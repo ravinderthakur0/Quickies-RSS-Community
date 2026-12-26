@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Economic Times",
+  "id": "economic-times",
+  "feeds": [
+    {
+      "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
+      "outlet": "Economic Times Markets",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://realty.economictimes.indiatimes.com/rss/topstories",
+      "outlet": "Economic Times Real Estate",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://economictimes.indiatimes.com/nri/rssfeeds/7771250.cms",
+      "outlet": "Economic Times NRI",
+      "category": "Immigration",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

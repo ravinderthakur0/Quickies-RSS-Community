@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Ennis Madisonian",
+  "id": "ennis-madisonian",
+  "feeds": [
+    {
+      "url": "https://www.madisoniannews.com/rss.xml",
+      "outlet": "Ennis Madisonian",
+      "category": "Local",
+      "city": null,
+      "region": "Montana",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,1423 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "name": "USA",
+  "publishers": [
+    {
+      "id": "abc-news",
+      "name": "ABC News",
+      "feedCount": 1,
+      "file": "countries/US/abc-news.json"
+    },
+    {
+      "id": "advance",
+      "name": "Advance",
+      "feedCount": 1,
+      "file": "countries/US/advance.json"
+    },
+    {
+      "id": "advance-titan",
+      "name": "Advance-Titan",
+      "feedCount": 1,
+      "file": "countries/US/advance-titan.json"
+    },
+    {
+      "id": "advertiser-democrat",
+      "name": "Advertiser Democrat",
+      "feedCount": 1,
+      "file": "countries/US/advertiser-democrat.json"
+    },
+    {
+      "id": "ag-week",
+      "name": "Ag Week",
+      "feedCount": 1,
+      "file": "countries/US/ag-week.json"
+    },
+    {
+      "id": "aiken-standard",
+      "name": "Aiken Standard",
+      "feedCount": 1,
+      "file": "countries/US/aiken-standard.json"
+    },
+    {
+      "id": "akron-com",
+      "name": "Akron.com",
+      "feedCount": 1,
+      "file": "countries/US/akron-com.json"
+    },
+    {
+      "id": "alabama-reflector",
+      "name": "Alabama Reflector",
+      "feedCount": 1,
+      "file": "countries/US/alabama-reflector.json"
+    },
+    {
+      "id": "alaska-beacon",
+      "name": "Alaska Beacon",
+      "feedCount": 1,
+      "file": "countries/US/alaska-beacon.json"
+    },
+    {
+      "id": "albion-news",
+      "name": "Albion News",
+      "feedCount": 1,
+      "file": "countries/US/albion-news.json"
+    },
+    {
+      "id": "alexandria-times",
+      "name": "Alexandria Times",
+      "feedCount": 1,
+      "file": "countries/US/alexandria-times.json"
+    },
+    {
+      "id": "alice-echo-news",
+      "name": "Alice Echo-News",
+      "feedCount": 1,
+      "file": "countries/US/alice-echo-news.json"
+    },
+    {
+      "id": "american-press",
+      "name": "American Press",
+      "feedCount": 1,
+      "file": "countries/US/american-press.json"
+    },
+    {
+      "id": "americus-times-recorder",
+      "name": "Americus Times Recorder",
+      "feedCount": 1,
+      "file": "countries/US/americus-times-recorder.json"
+    },
+    {
+      "id": "anna-maria-island-sun",
+      "name": "Anna Maria Island Sun",
+      "feedCount": 1,
+      "file": "countries/US/anna-maria-island-sun.json"
+    },
+    {
+      "id": "antrim-review",
+      "name": "Antrim Review",
+      "feedCount": 1,
+      "file": "countries/US/antrim-review.json"
+    },
+    {
+      "id": "apalachicola-times",
+      "name": "Apalachicola Times",
+      "feedCount": 1,
+      "file": "countries/US/apalachicola-times.json"
+    },
+    {
+      "id": "arab-american-news",
+      "name": "Arab American News",
+      "feedCount": 1,
+      "file": "countries/US/arab-american-news.json"
+    },
+    {
+      "id": "architectural-digest",
+      "name": "Architectural Digest",
+      "feedCount": 1,
+      "file": "countries/US/architectural-digest.json"
+    },
+    {
+      "id": "arenac-county-independent",
+      "name": "Arenac County Independent",
+      "feedCount": 1,
+      "file": "countries/US/arenac-county-independent.json"
+    },
+    {
+      "id": "arizona-mirror",
+      "name": "Arizona Mirror",
+      "feedCount": 1,
+      "file": "countries/US/arizona-mirror.json"
+    },
+    {
+      "id": "arizona-newspapers-association",
+      "name": "Arizona Newspapers Association",
+      "feedCount": 1,
+      "file": "countries/US/arizona-newspapers-association.json"
+    },
+    {
+      "id": "arizona-range-news",
+      "name": "Arizona Range News",
+      "feedCount": 1,
+      "file": "countries/US/arizona-range-news.json"
+    },
+    {
+      "id": "ark",
+      "name": "Ark",
+      "feedCount": 1,
+      "file": "countries/US/ark.json"
+    },
+    {
+      "id": "arkansas-advocate",
+      "name": "Arkansas Advocate",
+      "feedCount": 1,
+      "file": "countries/US/arkansas-advocate.json"
+    },
+    {
+      "id": "ars-technica",
+      "name": "Ars Technica",
+      "feedCount": 1,
+      "file": "countries/US/ars-technica.json"
+    },
+    {
+      "id": "ashland-daily-tidings",
+      "name": "Ashland Daily Tidings",
+      "feedCount": 1,
+      "file": "countries/US/ashland-daily-tidings.json"
+    },
+    {
+      "id": "aspen-times",
+      "name": "Aspen Times",
+      "feedCount": 1,
+      "file": "countries/US/aspen-times.json"
+    },
+    {
+      "id": "associated-press-via-feedx",
+      "name": "Associated Press (via FeedX)",
+      "feedCount": 1,
+      "file": "countries/US/associated-press-via-feedx.json"
+    },
+    {
+      "id": "atchison-county-mail",
+      "name": "Atchison County Mail",
+      "feedCount": 1,
+      "file": "countries/US/atchison-county-mail.json"
+    },
+    {
+      "id": "athens-news-courier",
+      "name": "Athens News Courier",
+      "feedCount": 1,
+      "file": "countries/US/athens-news-courier.json"
+    },
+    {
+      "id": "augusta-free-press",
+      "name": "Augusta Free Press",
+      "feedCount": 1,
+      "file": "countries/US/augusta-free-press.json"
+    },
+    {
+      "id": "axios",
+      "name": "Axios",
+      "feedCount": 1,
+      "file": "countries/US/axios.json"
+    },
+    {
+      "id": "badger-herald",
+      "name": "Badger Herald",
+      "feedCount": 1,
+      "file": "countries/US/badger-herald.json"
+    },
+    {
+      "id": "bainbridge-post-searchlight",
+      "name": "Bainbridge Post-Searchlight",
+      "feedCount": 1,
+      "file": "countries/US/bainbridge-post-searchlight.json"
+    },
+    {
+      "id": "baker-city-herald",
+      "name": "Baker City Herald",
+      "feedCount": 1,
+      "file": "countries/US/baker-city-herald.json"
+    },
+    {
+      "id": "bakersfield-californian",
+      "name": "Bakersfield Californian",
+      "feedCount": 1,
+      "file": "countries/US/bakersfield-californian.json"
+    },
+    {
+      "id": "balita",
+      "name": "Balita",
+      "feedCount": 1,
+      "file": "countries/US/balita.json"
+    },
+    {
+      "id": "baltimore-times",
+      "name": "Baltimore Times",
+      "feedCount": 1,
+      "file": "countries/US/baltimore-times.json"
+    },
+    {
+      "id": "bates-county-live",
+      "name": "Bates County Live",
+      "feedCount": 1,
+      "file": "countries/US/bates-county-live.json"
+    },
+    {
+      "id": "baxley-news-banner",
+      "name": "Baxley News-Banner",
+      "feedCount": 1,
+      "file": "countries/US/baxley-news-banner.json"
+    },
+    {
+      "id": "bayside-gazette",
+      "name": "Bayside Gazette",
+      "feedCount": 1,
+      "file": "countries/US/bayside-gazette.json"
+    },
+    {
+      "id": "bellefontaine-examiner",
+      "name": "Bellefontaine Examiner",
+      "feedCount": 1,
+      "file": "countries/US/bellefontaine-examiner.json"
+    },
+    {
+      "id": "belleville-area-independent",
+      "name": "Belleville-Area Independent",
+      "feedCount": 1,
+      "file": "countries/US/belleville-area-independent.json"
+    },
+    {
+      "id": "bend-weekly",
+      "name": "Bend Weekly",
+      "feedCount": 1,
+      "file": "countries/US/bend-weekly.json"
+    },
+    {
+      "id": "bent-county-democrat",
+      "name": "Bent County Democrat",
+      "feedCount": 1,
+      "file": "countries/US/bent-county-democrat.json"
+    },
+    {
+      "id": "berkeley-observer",
+      "name": "Berkeley Observer",
+      "feedCount": 1,
+      "file": "countries/US/berkeley-observer.json"
+    },
+    {
+      "id": "bethel-citizen",
+      "name": "Bethel Citizen",
+      "feedCount": 1,
+      "file": "countries/US/bethel-citizen.json"
+    },
+    {
+      "id": "birmingham-times",
+      "name": "Birmingham Times",
+      "feedCount": 1,
+      "file": "countries/US/birmingham-times.json"
+    },
+    {
+      "id": "biztimes",
+      "name": "BizTimes",
+      "feedCount": 1,
+      "file": "countries/US/biztimes.json"
+    },
+    {
+      "id": "bizwest",
+      "name": "BizWest",
+      "feedCount": 1,
+      "file": "countries/US/bizwest.json"
+    },
+    {
+      "id": "blue-mountain-eagle",
+      "name": "Blue Mountain Eagle",
+      "feedCount": 1,
+      "file": "countries/US/blue-mountain-eagle.json"
+    },
+    {
+      "id": "boerne-star",
+      "name": "Boerne Star",
+      "feedCount": 1,
+      "file": "countries/US/boerne-star.json"
+    },
+    {
+      "id": "bon-appetit",
+      "name": "Bon Appetit",
+      "feedCount": 1,
+      "file": "countries/US/bon-appetit.json"
+    },
+    {
+      "id": "boone-county-journal",
+      "name": "Boone County Journal",
+      "feedCount": 1,
+      "file": "countries/US/boone-county-journal.json"
+    },
+    {
+      "id": "border-report",
+      "name": "Border Report",
+      "feedCount": 1,
+      "file": "countries/US/border-report.json"
+    },
+    {
+      "id": "boston-irish-reporter",
+      "name": "Boston Irish Reporter",
+      "feedCount": 1,
+      "file": "countries/US/boston-irish-reporter.json"
+    },
+    {
+      "id": "boston-online",
+      "name": "Boston Online",
+      "feedCount": 1,
+      "file": "countries/US/boston-online.json"
+    },
+    {
+      "id": "box-elder-news-journal",
+      "name": "Box Elder News Journal",
+      "feedCount": 1,
+      "file": "countries/US/box-elder-news-journal.json"
+    },
+    {
+      "id": "bradford-era",
+      "name": "Bradford Era",
+      "feedCount": 1,
+      "file": "countries/US/bradford-era.json"
+    },
+    {
+      "id": "brainerd-daily-dispatch",
+      "name": "Brainerd Daily Dispatch",
+      "feedCount": 1,
+      "file": "countries/US/brainerd-daily-dispatch.json"
+    },
+    {
+      "id": "braxton-citizens-news",
+      "name": "Braxton Citizens' News",
+      "feedCount": 1,
+      "file": "countries/US/braxton-citizens-news.json"
+    },
+    {
+      "id": "bronx-times",
+      "name": "Bronx Times",
+      "feedCount": 1,
+      "file": "countries/US/bronx-times.json"
+    },
+    {
+      "id": "brooklyn-daily",
+      "name": "Brooklyn Daily",
+      "feedCount": 1,
+      "file": "countries/US/brooklyn-daily.json"
+    },
+    {
+      "id": "brownsville-herald",
+      "name": "Brownsville Herald",
+      "feedCount": 1,
+      "file": "countries/US/brownsville-herald.json"
+    },
+    {
+      "id": "brownwood-bulletin",
+      "name": "Brownwood Bulletin",
+      "feedCount": 1,
+      "file": "countries/US/brownwood-bulletin.json"
+    },
+    {
+      "id": "bulletin-monitor",
+      "name": "Bulletin Monitor",
+      "feedCount": 1,
+      "file": "countries/US/bulletin-monitor.json"
+    },
+    {
+      "id": "business-journal",
+      "name": "Business Journal",
+      "feedCount": 1,
+      "file": "countries/US/business-journal.json"
+    },
+    {
+      "id": "business-lexington",
+      "name": "Business Lexington",
+      "feedCount": 1,
+      "file": "countries/US/business-lexington.json"
+    },
+    {
+      "id": "business-times",
+      "name": "Business Times",
+      "feedCount": 1,
+      "file": "countries/US/business-times.json"
+    },
+    {
+      "id": "caledonia-argus",
+      "name": "Caledonia Argus",
+      "feedCount": 1,
+      "file": "countries/US/caledonia-argus.json"
+    },
+    {
+      "id": "call-news",
+      "name": "Call News",
+      "feedCount": 1,
+      "file": "countries/US/call-news.json"
+    },
+    {
+      "id": "calmatters",
+      "name": "CalMatters",
+      "feedCount": 1,
+      "file": "countries/US/calmatters.json"
+    },
+    {
+      "id": "calvert-city-lake-news",
+      "name": "Calvert City Lake News",
+      "feedCount": 1,
+      "file": "countries/US/calvert-city-lake-news.json"
+    },
+    {
+      "id": "cape-cod-chronicle",
+      "name": "Cape Cod Chronicle",
+      "feedCount": 1,
+      "file": "countries/US/cape-cod-chronicle.json"
+    },
+    {
+      "id": "capitol-hill-times",
+      "name": "Capitol Hill Times",
+      "feedCount": 1,
+      "file": "countries/US/capitol-hill-times.json"
+    },
+    {
+      "id": "carthage-courier",
+      "name": "Carthage Courier",
+      "feedCount": 1,
+      "file": "countries/US/carthage-courier.json"
+    },
+    {
+      "id": "catoctin-banner",
+      "name": "Catoctin Banner",
+      "feedCount": 1,
+      "file": "countries/US/catoctin-banner.json"
+    },
+    {
+      "id": "cbs-sports",
+      "name": "CBS Sports",
+      "feedCount": 1,
+      "file": "countries/US/cbs-sports.json"
+    },
+    {
+      "id": "central-virginian-news",
+      "name": "Central Virginian News",
+      "feedCount": 1,
+      "file": "countries/US/central-virginian-news.json"
+    },
+    {
+      "id": "charles-city-press",
+      "name": "Charles City Press",
+      "feedCount": 1,
+      "file": "countries/US/charles-city-press.json"
+    },
+    {
+      "id": "charleston-city-paper",
+      "name": "Charleston City Paper",
+      "feedCount": 1,
+      "file": "countries/US/charleston-city-paper.json"
+    },
+    {
+      "id": "charlestown-patriot-bridge",
+      "name": "Charlestown Patriot-Bridge",
+      "feedCount": 1,
+      "file": "countries/US/charlestown-patriot-bridge.json"
+    },
+    {
+      "id": "cheney-free-press",
+      "name": "Cheney Free Press",
+      "feedCount": 1,
+      "file": "countries/US/cheney-free-press.json"
+    },
+    {
+      "id": "cheraw-chronicle",
+      "name": "Cheraw Chronicle",
+      "feedCount": 1,
+      "file": "countries/US/cheraw-chronicle.json"
+    },
+    {
+      "id": "chilkat-valley-news",
+      "name": "Chilkat Valley News",
+      "feedCount": 1,
+      "file": "countries/US/chilkat-valley-news.json"
+    },
+    {
+      "id": "chinook-observer",
+      "name": "Chinook Observer",
+      "feedCount": 1,
+      "file": "countries/US/chinook-observer.json"
+    },
+    {
+      "id": "citizen-tribune",
+      "name": "Citizen Tribune",
+      "feedCount": 1,
+      "file": "countries/US/citizen-tribune.json"
+    },
+    {
+      "id": "clarke-county-democrat",
+      "name": "Clarke County Democrat",
+      "feedCount": 1,
+      "file": "countries/US/clarke-county-democrat.json"
+    },
+    {
+      "id": "clay-county-times-democrat",
+      "name": "Clay County Times Democrat",
+      "feedCount": 1,
+      "file": "countries/US/clay-county-times-democrat.json"
+    },
+    {
+      "id": "clinton-courier",
+      "name": "Clinton Courier",
+      "feedCount": 1,
+      "file": "countries/US/clinton-courier.json"
+    },
+    {
+      "id": "cloquet-pine-journal",
+      "name": "Cloquet Pine Journal",
+      "feedCount": 1,
+      "file": "countries/US/cloquet-pine-journal.json"
+    },
+    {
+      "id": "cny-vision",
+      "name": "CNY Vision",
+      "feedCount": 1,
+      "file": "countries/US/cny-vision.json"
+    },
+    {
+      "id": "cold-spring-record",
+      "name": "Cold Spring Record",
+      "feedCount": 1,
+      "file": "countries/US/cold-spring-record.json"
+    },
+    {
+      "id": "colorado-sun",
+      "name": "Colorado Sun",
+      "feedCount": 1,
+      "file": "countries/US/colorado-sun.json"
+    },
+    {
+      "id": "columbus-post",
+      "name": "Columbus Post",
+      "feedCount": 1,
+      "file": "countries/US/columbus-post.json"
+    },
+    {
+      "id": "constitution-tribune",
+      "name": "Constitution-Tribune",
+      "feedCount": 1,
+      "file": "countries/US/constitution-tribune.json"
+    },
+    {
+      "id": "copiah-county-courier",
+      "name": "Copiah County Courier",
+      "feedCount": 1,
+      "file": "countries/US/copiah-county-courier.json"
+    },
+    {
+      "id": "cordova-times",
+      "name": "Cordova Times",
+      "feedCount": 1,
+      "file": "countries/US/cordova-times.json"
+    },
+    {
+      "id": "courier-wedge",
+      "name": "Courier-Wedge",
+      "feedCount": 1,
+      "file": "countries/US/courier-wedge.json"
+    },
+    {
+      "id": "crittenden-press",
+      "name": "Crittenden Press",
+      "feedCount": 1,
+      "file": "countries/US/crittenden-press.json"
+    },
+    {
+      "id": "crowley-post-signal",
+      "name": "Crowley Post-Signal",
+      "feedCount": 1,
+      "file": "countries/US/crowley-post-signal.json"
+    },
+    {
+      "id": "ctnow",
+      "name": "CTNow",
+      "feedCount": 1,
+      "file": "countries/US/ctnow.json"
+    },
+    {
+      "id": "daily-ardmoreite",
+      "name": "Daily Ardmoreite",
+      "feedCount": 1,
+      "file": "countries/US/daily-ardmoreite.json"
+    },
+    {
+      "id": "daily-leader",
+      "name": "Daily Leader",
+      "feedCount": 1,
+      "file": "countries/US/daily-leader.json"
+    },
+    {
+      "id": "daily-mississippian",
+      "name": "Daily Mississippian",
+      "feedCount": 1,
+      "file": "countries/US/daily-mississippian.json"
+    },
+    {
+      "id": "daily-montanan",
+      "name": "Daily Montanan",
+      "feedCount": 1,
+      "file": "countries/US/daily-montanan.json"
+    },
+    {
+      "id": "daily-news",
+      "name": "Daily News",
+      "feedCount": 1,
+      "file": "countries/US/daily-news.json"
+    },
+    {
+      "id": "daily-republic",
+      "name": "Daily Republic",
+      "feedCount": 1,
+      "file": "countries/US/daily-republic.json"
+    },
+    {
+      "id": "daily-sparks-tribune",
+      "name": "Daily Sparks Tribune",
+      "feedCount": 1,
+      "file": "countries/US/daily-sparks-tribune.json"
+    },
+    {
+      "id": "deadline",
+      "name": "Deadline",
+      "feedCount": 1,
+      "file": "countries/US/deadline.json"
+    },
+    {
+      "id": "deerfield-valley-news",
+      "name": "Deerfield Valley News",
+      "feedCount": 1,
+      "file": "countries/US/deerfield-valley-news.json"
+    },
+    {
+      "id": "defense-news",
+      "name": "Defense News",
+      "feedCount": 1,
+      "file": "countries/US/defense-news.json"
+    },
+    {
+      "id": "deming-headlight",
+      "name": "Deming Headlight",
+      "feedCount": 1,
+      "file": "countries/US/deming-headlight.json"
+    },
+    {
+      "id": "deseret-news",
+      "name": "Deseret News",
+      "feedCount": 1,
+      "file": "countries/US/deseret-news.json"
+    },
+    {
+      "id": "dewitt-era-enterprise",
+      "name": "DeWitt Era Enterprise",
+      "feedCount": 1,
+      "file": "countries/US/dewitt-era-enterprise.json"
+    },
+    {
+      "id": "diamondback",
+      "name": "Diamondback",
+      "feedCount": 1,
+      "file": "countries/US/diamondback.json"
+    },
+    {
+      "id": "dodge-city-daily-globe",
+      "name": "Dodge City Daily Globe",
+      "feedCount": 1,
+      "file": "countries/US/dodge-city-daily-globe.json"
+    },
+    {
+      "id": "douglas-county-post-gazette",
+      "name": "Douglas County Post-Gazette",
+      "feedCount": 1,
+      "file": "countries/US/douglas-county-post-gazette.json"
+    },
+    {
+      "id": "dsu-bluehawks",
+      "name": "DSU BlueHawks",
+      "feedCount": 1,
+      "file": "countries/US/dsu-bluehawks.json"
+    },
+    {
+      "id": "eastern-news",
+      "name": "Eastern News",
+      "feedCount": 1,
+      "file": "countries/US/eastern-news.json"
+    },
+    {
+      "id": "el-dorado-times",
+      "name": "El Dorado Times",
+      "feedCount": 1,
+      "file": "countries/US/el-dorado-times.json"
+    },
+    {
+      "id": "el-reno-tribune",
+      "name": "El Reno Tribune",
+      "feedCount": 1,
+      "file": "countries/US/el-reno-tribune.json"
+    },
+    {
+      "id": "elizabethton-star",
+      "name": "Elizabethton Star",
+      "feedCount": 1,
+      "file": "countries/US/elizabethton-star.json"
+    },
+    {
+      "id": "ely-daily-times",
+      "name": "Ely Daily Times",
+      "feedCount": 1,
+      "file": "countries/US/ely-daily-times.json"
+    },
+    {
+      "id": "emmons-county-record",
+      "name": "Emmons County Record",
+      "feedCount": 1,
+      "file": "countries/US/emmons-county-record.json"
+    },
+    {
+      "id": "engadget",
+      "name": "Engadget",
+      "feedCount": 1,
+      "file": "countries/US/engadget.json"
+    },
+    {
+      "id": "ennis-madisonian",
+      "name": "Ennis Madisonian",
+      "feedCount": 1,
+      "file": "countries/US/ennis-madisonian.json"
+    },
+    {
+      "id": "enterprise-record",
+      "name": "Enterprise-Record",
+      "feedCount": 1,
+      "file": "countries/US/enterprise-record.json"
+    },
+    {
+      "id": "eureka-sentinel",
+      "name": "Eureka Sentinel",
+      "feedCount": 1,
+      "file": "countries/US/eureka-sentinel.json"
+    },
+    {
+      "id": "faulk-county-record",
+      "name": "Faulk County Record",
+      "feedCount": 1,
+      "file": "countries/US/faulk-county-record.json"
+    },
+    {
+      "id": "florida-phoenix",
+      "name": "Florida Phoenix",
+      "feedCount": 1,
+      "file": "countries/US/florida-phoenix.json"
+    },
+    {
+      "id": "forbes",
+      "name": "Forbes",
+      "feedCount": 1,
+      "file": "countries/US/forbes.json"
+    },
+    {
+      "id": "fox-news",
+      "name": "Fox News",
+      "feedCount": 1,
+      "file": "countries/US/fox-news.json"
+    },
+    {
+      "id": "franklin-journal",
+      "name": "Franklin Journal",
+      "feedCount": 1,
+      "file": "countries/US/franklin-journal.json"
+    },
+    {
+      "id": "free-press",
+      "name": "Free Press",
+      "feedCount": 1,
+      "file": "countries/US/free-press.json"
+    },
+    {
+      "id": "frontdoors-news",
+      "name": "Frontdoors News",
+      "feedCount": 1,
+      "file": "countries/US/frontdoors-news.json"
+    },
+    {
+      "id": "fulton-county-news",
+      "name": "Fulton County News",
+      "feedCount": 1,
+      "file": "countries/US/fulton-county-news.json"
+    },
+    {
+      "id": "georgia-recorder",
+      "name": "Georgia Recorder",
+      "feedCount": 1,
+      "file": "countries/US/georgia-recorder.json"
+    },
+    {
+      "id": "glasgow-courier",
+      "name": "Glasgow Courier",
+      "feedCount": 1,
+      "file": "countries/US/glasgow-courier.json"
+    },
+    {
+      "id": "grand-coulee-star",
+      "name": "Grand Coulee Star",
+      "feedCount": 1,
+      "file": "countries/US/grand-coulee-star.json"
+    },
+    {
+      "id": "grand-forks-herald",
+      "name": "Grand Forks Herald",
+      "feedCount": 1,
+      "file": "countries/US/grand-forks-herald.json"
+    },
+    {
+      "id": "grant-county-beat",
+      "name": "Grant County Beat",
+      "feedCount": 1,
+      "file": "countries/US/grant-county-beat.json"
+    },
+    {
+      "id": "green-river-star",
+      "name": "Green River Star",
+      "feedCount": 1,
+      "file": "countries/US/green-river-star.json"
+    },
+    {
+      "id": "grist",
+      "name": "Grist",
+      "feedCount": 1,
+      "file": "countries/US/grist.json"
+    },
+    {
+      "id": "helena-world",
+      "name": "Helena World",
+      "feedCount": 1,
+      "file": "countries/US/helena-world.json"
+    },
+    {
+      "id": "herald-of-randolph",
+      "name": "Herald of Randolph",
+      "feedCount": 1,
+      "file": "countries/US/herald-of-randolph.json"
+    },
+    {
+      "id": "hickman-voice-news",
+      "name": "Hickman Voice News",
+      "feedCount": 1,
+      "file": "countries/US/hickman-voice-news.json"
+    },
+    {
+      "id": "idaho-capital-sun",
+      "name": "Idaho Capital Sun",
+      "feedCount": 1,
+      "file": "countries/US/idaho-capital-sun.json"
+    },
+    {
+      "id": "indiana-capital-chronicle",
+      "name": "Indiana Capital Chronicle",
+      "feedCount": 1,
+      "file": "countries/US/indiana-capital-chronicle.json"
+    },
+    {
+      "id": "intertown-record",
+      "name": "Intertown Record",
+      "feedCount": 1,
+      "file": "countries/US/intertown-record.json"
+    },
+    {
+      "id": "iowa-capital-dispatch",
+      "name": "Iowa Capital Dispatch",
+      "feedCount": 1,
+      "file": "countries/US/iowa-capital-dispatch.json"
+    },
+    {
+      "id": "jamestown-press",
+      "name": "Jamestown Press",
+      "feedCount": 1,
+      "file": "countries/US/jamestown-press.json"
+    },
+    {
+      "id": "jewish-community-voice",
+      "name": "Jewish Community Voice",
+      "feedCount": 1,
+      "file": "countries/US/jewish-community-voice.json"
+    },
+    {
+      "id": "journal-tribune",
+      "name": "Journal Tribune",
+      "feedCount": 1,
+      "file": "countries/US/journal-tribune.json"
+    },
+    {
+      "id": "kansas-reflector",
+      "name": "Kansas Reflector",
+      "feedCount": 1,
+      "file": "countries/US/kansas-reflector.json"
+    },
+    {
+      "id": "kentucky-lantern",
+      "name": "Kentucky Lantern",
+      "feedCount": 1,
+      "file": "countries/US/kentucky-lantern.json"
+    },
+    {
+      "id": "kff-health-news",
+      "name": "KFF Health News",
+      "feedCount": 1,
+      "file": "countries/US/kff-health-news.json"
+    },
+    {
+      "id": "la-voz-hispana-de-ct",
+      "name": "La Voz Hispana de CT",
+      "feedCount": 1,
+      "file": "countries/US/la-voz-hispana-de-ct.json"
+    },
+    {
+      "id": "las-vegas-sun",
+      "name": "Las Vegas Sun",
+      "feedCount": 1,
+      "file": "countries/US/las-vegas-sun.json"
+    },
+    {
+      "id": "lennox-independent",
+      "name": "Lennox Independent",
+      "feedCount": 1,
+      "file": "countries/US/lennox-independent.json"
+    },
+    {
+      "id": "londonderry-times",
+      "name": "Londonderry Times",
+      "feedCount": 1,
+      "file": "countries/US/londonderry-times.json"
+    },
+    {
+      "id": "louisiana-illuminator",
+      "name": "Louisiana Illuminator",
+      "feedCount": 1,
+      "file": "countries/US/louisiana-illuminator.json"
+    },
+    {
+      "id": "madison-daily-leader",
+      "name": "Madison Daily Leader",
+      "feedCount": 1,
+      "file": "countries/US/madison-daily-leader.json"
+    },
+    {
+      "id": "maine-morning-star",
+      "name": "Maine Morning Star",
+      "feedCount": 1,
+      "file": "countries/US/maine-morning-star.json"
+    },
+    {
+      "id": "marketwatch",
+      "name": "MarketWatch",
+      "feedCount": 1,
+      "file": "countries/US/marketwatch.json"
+    },
+    {
+      "id": "maryland-matters",
+      "name": "Maryland Matters",
+      "feedCount": 1,
+      "file": "countries/US/maryland-matters.json"
+    },
+    {
+      "id": "michigan-advance",
+      "name": "Michigan Advance",
+      "feedCount": 1,
+      "file": "countries/US/michigan-advance.json"
+    },
+    {
+      "id": "midweek",
+      "name": "MidWeek",
+      "feedCount": 1,
+      "file": "countries/US/midweek.json"
+    },
+    {
+      "id": "minnpost",
+      "name": "MinnPost",
+      "feedCount": 1,
+      "file": "countries/US/minnpost.json"
+    },
+    {
+      "id": "missouri-independent",
+      "name": "Missouri Independent",
+      "feedCount": 1,
+      "file": "countries/US/missouri-independent.json"
+    },
+    {
+      "id": "mit-technology-review",
+      "name": "MIT Technology Review",
+      "feedCount": 1,
+      "file": "countries/US/mit-technology-review.json"
+    },
+    {
+      "id": "morgan-messenger",
+      "name": "Morgan Messenger",
+      "feedCount": 1,
+      "file": "countries/US/morgan-messenger.json"
+    },
+    {
+      "id": "mother-jones",
+      "name": "Mother Jones",
+      "feedCount": 1,
+      "file": "countries/US/mother-jones.json"
+    },
+    {
+      "id": "muncie-voice",
+      "name": "Muncie Voice",
+      "feedCount": 1,
+      "file": "countries/US/muncie-voice.json"
+    },
+    {
+      "id": "nasa-breaking-news",
+      "name": "NASA Breaking News",
+      "feedCount": 1,
+      "file": "countries/US/nasa-breaking-news.json"
+    },
+    {
+      "id": "nbc-news",
+      "name": "NBC News",
+      "feedCount": 1,
+      "file": "countries/US/nbc-news.json"
+    },
+    {
+      "id": "nebraska-examiner",
+      "name": "Nebraska Examiner",
+      "feedCount": 1,
+      "file": "countries/US/nebraska-examiner.json"
+    },
+    {
+      "id": "nevada-current",
+      "name": "Nevada Current",
+      "feedCount": 1,
+      "file": "countries/US/nevada-current.json"
+    },
+    {
+      "id": "new-hampshire-bulletin",
+      "name": "New Hampshire Bulletin",
+      "feedCount": 1,
+      "file": "countries/US/new-hampshire-bulletin.json"
+    },
+    {
+      "id": "new-hampshire-business-review",
+      "name": "New Hampshire Business Review",
+      "feedCount": 1,
+      "file": "countries/US/new-hampshire-business-review.json"
+    },
+    {
+      "id": "new-jersey-monitor",
+      "name": "New Jersey Monitor",
+      "feedCount": 1,
+      "file": "countries/US/new-jersey-monitor.json"
+    },
+    {
+      "id": "new-york-post",
+      "name": "New York Post",
+      "feedCount": 1,
+      "file": "countries/US/new-york-post.json"
+    },
+    {
+      "id": "newport-this-week",
+      "name": "Newport This Week",
+      "feedCount": 1,
+      "file": "countries/US/newport-this-week.json"
+    },
+    {
+      "id": "njbiz",
+      "name": "NJBIZ",
+      "feedCount": 1,
+      "file": "countries/US/njbiz.json"
+    },
+    {
+      "id": "nome-nugget",
+      "name": "Nome Nugget",
+      "feedCount": 1,
+      "file": "countries/US/nome-nugget.json"
+    },
+    {
+      "id": "north-dakota-monitor",
+      "name": "North Dakota Monitor",
+      "feedCount": 1,
+      "file": "countries/US/north-dakota-monitor.json"
+    },
+    {
+      "id": "northern-wyoming-daily-news",
+      "name": "Northern Wyoming Daily News",
+      "feedCount": 1,
+      "file": "countries/US/northern-wyoming-daily-news.json"
+    },
+    {
+      "id": "npr",
+      "name": "NPR",
+      "feedCount": 7,
+      "file": "countries/US/npr.json"
+    },
+    {
+      "id": "observer-tribune",
+      "name": "Observer Tribune",
+      "feedCount": 1,
+      "file": "countries/US/observer-tribune.json"
+    },
+    {
+      "id": "ohio-capital-journal",
+      "name": "Ohio Capital Journal",
+      "feedCount": 1,
+      "file": "countries/US/ohio-capital-journal.json"
+    },
+    {
+      "id": "oklahoma-voice",
+      "name": "Oklahoma Voice",
+      "feedCount": 1,
+      "file": "countries/US/oklahoma-voice.json"
+    },
+    {
+      "id": "oregon-capital-chronicle",
+      "name": "Oregon Capital Chronicle",
+      "feedCount": 1,
+      "file": "countries/US/oregon-capital-chronicle.json"
+    },
+    {
+      "id": "pathfinder",
+      "name": "Pathfinder",
+      "feedCount": 1,
+      "file": "countries/US/pathfinder.json"
+    },
+    {
+      "id": "pbs-newshour",
+      "name": "PBS NewsHour",
+      "feedCount": 3,
+      "file": "countries/US/pbs-newshour.json"
+    },
+    {
+      "id": "pennsylvania-capital-star",
+      "name": "Pennsylvania Capital-Star",
+      "feedCount": 1,
+      "file": "countries/US/pennsylvania-capital-star.json"
+    },
+    {
+      "id": "petersburg-pilot",
+      "name": "Petersburg Pilot",
+      "feedCount": 1,
+      "file": "countries/US/petersburg-pilot.json"
+    },
+    {
+      "id": "politico",
+      "name": "Politico",
+      "feedCount": 1,
+      "file": "countries/US/politico.json"
+    },
+    {
+      "id": "progress-news",
+      "name": "Progress News",
+      "feedCount": 1,
+      "file": "countries/US/progress-news.json"
+    },
+    {
+      "id": "propublica",
+      "name": "ProPublica",
+      "feedCount": 1,
+      "file": "countries/US/propublica.json"
+    },
+    {
+      "id": "reason",
+      "name": "Reason",
+      "feedCount": 1,
+      "file": "countries/US/reason.json"
+    },
+    {
+      "id": "redfin-news",
+      "name": "Redfin News",
+      "feedCount": 1,
+      "file": "countries/US/redfin-news.json"
+    },
+    {
+      "id": "rhode-island-current",
+      "name": "Rhode Island Current",
+      "feedCount": 1,
+      "file": "countries/US/rhode-island-current.json"
+    },
+    {
+      "id": "richfield-reaper",
+      "name": "Richfield Reaper",
+      "feedCount": 1,
+      "file": "countries/US/richfield-reaper.json"
+    },
+    {
+      "id": "rocket-miner",
+      "name": "Rocket Miner",
+      "feedCount": 1,
+      "file": "countries/US/rocket-miner.json"
+    },
+    {
+      "id": "rocket-courier",
+      "name": "Rocket-Courier",
+      "feedCount": 1,
+      "file": "countries/US/rocket-courier.json"
+    },
+    {
+      "id": "salt-lake-tribune",
+      "name": "Salt Lake Tribune",
+      "feedCount": 1,
+      "file": "countries/US/salt-lake-tribune.json"
+    },
+    {
+      "id": "santa-fe-reporter",
+      "name": "Santa Fe Reporter",
+      "feedCount": 1,
+      "file": "countries/US/santa-fe-reporter.json"
+    },
+    {
+      "id": "sheridan-media",
+      "name": "Sheridan Media",
+      "feedCount": 1,
+      "file": "countries/US/sheridan-media.json"
+    },
+    {
+      "id": "silver-city-daily-press",
+      "name": "Silver City Daily Press",
+      "feedCount": 1,
+      "file": "countries/US/silver-city-daily-press.json"
+    },
+    {
+      "id": "source-new-mexico",
+      "name": "Source New Mexico",
+      "feedCount": 1,
+      "file": "countries/US/source-new-mexico.json"
+    },
+    {
+      "id": "south-dakota-searchlight",
+      "name": "South Dakota Searchlight",
+      "feedCount": 1,
+      "file": "countries/US/south-dakota-searchlight.json"
+    },
+    {
+      "id": "stat",
+      "name": "STAT",
+      "feedCount": 1,
+      "file": "countries/US/stat.json"
+    },
+    {
+      "id": "tennessee-lookout",
+      "name": "Tennessee Lookout",
+      "feedCount": 1,
+      "file": "countries/US/tennessee-lookout.json"
+    },
+    {
+      "id": "the-atlantic",
+      "name": "The Atlantic",
+      "feedCount": 1,
+      "file": "countries/US/the-atlantic.json"
+    },
+    {
+      "id": "the-conversation-us",
+      "name": "The Conversation US",
+      "feedCount": 1,
+      "file": "countries/US/the-conversation-us.json"
+    },
+    {
+      "id": "the-hill",
+      "name": "The Hill",
+      "feedCount": 1,
+      "file": "countries/US/the-hill.json"
+    },
+    {
+      "id": "the-intercept",
+      "name": "The Intercept",
+      "feedCount": 1,
+      "file": "countries/US/the-intercept.json"
+    },
+    {
+      "id": "the-new-york-times",
+      "name": "The New York Times",
+      "feedCount": 10,
+      "file": "countries/US/the-new-york-times.json"
+    },
+    {
+      "id": "the-picket",
+      "name": "The Picket",
+      "feedCount": 1,
+      "file": "countries/US/the-picket.json"
+    },
+    {
+      "id": "the-review",
+      "name": "The Review",
+      "feedCount": 1,
+      "file": "countries/US/the-review.json"
+    },
+    {
+      "id": "the-texas-tribune",
+      "name": "The Texas Tribune",
+      "feedCount": 1,
+      "file": "countries/US/the-texas-tribune.json"
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "feedCount": 1,
+      "file": "countries/US/the-verge.json"
+    },
+    {
+      "id": "time",
+      "name": "Time",
+      "feedCount": 1,
+      "file": "countries/US/time.json"
+    },
+    {
+      "id": "utah-news-dispatch",
+      "name": "Utah News Dispatch",
+      "feedCount": 1,
+      "file": "countries/US/utah-news-dispatch.json"
+    },
+    {
+      "id": "valley-reporter",
+      "name": "Valley Reporter",
+      "feedCount": 1,
+      "file": "countries/US/valley-reporter.json"
+    },
+    {
+      "id": "variety",
+      "name": "Variety",
+      "feedCount": 1,
+      "file": "countries/US/variety.json"
+    },
+    {
+      "id": "virginia-mercury",
+      "name": "Virginia Mercury",
+      "feedCount": 1,
+      "file": "countries/US/virginia-mercury.json"
+    },
+    {
+      "id": "vogue",
+      "name": "Vogue",
+      "feedCount": 1,
+      "file": "countries/US/vogue.json"
+    },
+    {
+      "id": "vox",
+      "name": "Vox",
+      "feedCount": 1,
+      "file": "countries/US/vox.json"
+    },
+    {
+      "id": "vtdigger",
+      "name": "VTDigger",
+      "feedCount": 1,
+      "file": "countries/US/vtdigger.json"
+    },
+    {
+      "id": "washington-state-standard",
+      "name": "Washington State Standard",
+      "feedCount": 1,
+      "file": "countries/US/washington-state-standard.json"
+    },
+    {
+      "id": "wired",
+      "name": "Wired",
+      "feedCount": 1,
+      "file": "countries/US/wired.json"
+    },
+    {
+      "id": "wisconsin-examiner",
+      "name": "Wisconsin Examiner",
+      "feedCount": 1,
+      "file": "countries/US/wisconsin-examiner.json"
+    },
+    {
+      "id": "wish-tv",
+      "name": "WISH-TV",
+      "feedCount": 1,
+      "file": "countries/US/wish-tv.json"
+    },
+    {
+      "id": "yahoo-sports",
+      "name": "Yahoo Sports",
+      "feedCount": 1,
+      "file": "countries/US/yahoo-sports.json"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Free Press",
+  "id": "free-press",
+  "feeds": [
+    {
+      "url": "https://usmfreepress.org/feed/",
+      "outlet": "Free Press",
+      "category": "Local",
+      "city": null,
+      "region": "Maine",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

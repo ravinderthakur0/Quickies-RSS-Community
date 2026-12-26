@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Baker City Herald",
+  "id": "baker-city-herald",
+  "feeds": [
+    {
+      "url": "https://bakercityherald.com/feed/",
+      "outlet": "Baker City Herald",
+      "category": "Local",
+      "city": null,
+      "region": "Oregon",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

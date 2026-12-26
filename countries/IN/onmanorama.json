@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Onmanorama",
+  "id": "onmanorama",
+  "feeds": [
+    {
+      "url": "https://www.onmanorama.com/news/kerala.feeds.onmrss.xml",
+      "outlet": "Onmanorama Kerala",
+      "category": "Local",
+      "city": "Kochi",
+      "region": "Kerala",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.onmanorama.com/news/india.feeds.onmrss.xml",
+      "outlet": "Onmanorama India",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

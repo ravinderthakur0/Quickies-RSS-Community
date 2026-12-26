@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Charles City Press",
+  "id": "charles-city-press",
+  "feeds": [
+    {
+      "url": "https://www.charlescitypress.com/feed/",
+      "outlet": "Charles City Press",
+      "category": "Local",
+      "city": null,
+      "region": "Iowa",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

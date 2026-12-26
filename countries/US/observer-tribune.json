@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Observer Tribune",
+  "id": "observer-tribune",
+  "feeds": [
+    {
+      "url": "https://www.newjerseyhills.com/search/?f=rss&t=article&c=observer-tribune&l=50&s=start_time&sd=desc",
+      "outlet": "Observer Tribune",
+      "category": "Local",
+      "city": null,
+      "region": "New Jersey",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "name": "New Zealand",
+  "publishers": [
+    {
+      "id": "1news",
+      "name": "1News",
+      "feedCount": 1,
+      "file": "countries/NZ/1news.json"
+    },
+    {
+      "id": "bay-of-plenty-times",
+      "name": "Bay of Plenty Times",
+      "feedCount": 1,
+      "file": "countries/NZ/bay-of-plenty-times.json"
+    },
+    {
+      "id": "businessdesk",
+      "name": "BusinessDesk",
+      "feedCount": 1,
+      "file": "countries/NZ/businessdesk.json"
+    },
+    {
+      "id": "cambridge-news",
+      "name": "Cambridge News",
+      "feedCount": 1,
+      "file": "countries/NZ/cambridge-news.json"
+    },
+    {
+      "id": "concrete-playground-akl",
+      "name": "Concrete Playground AKL",
+      "feedCount": 1,
+      "file": "countries/NZ/concrete-playground-akl.json"
+    },
+    {
+      "id": "good-returns-nz",
+      "name": "Good Returns NZ",
+      "feedCount": 1,
+      "file": "countries/NZ/good-returns-nz.json"
+    },
+    {
+      "id": "greenpeace-aotearoa",
+      "name": "Greenpeace Aotearoa",
+      "feedCount": 1,
+      "file": "countries/NZ/greenpeace-aotearoa.json"
+    },
+    {
+      "id": "hawke-s-bay-today",
+      "name": "Hawke's Bay Today",
+      "feedCount": 1,
+      "file": "countries/NZ/hawke-s-bay-today.json"
+    },
+    {
+      "id": "new-zealand-doctor",
+      "name": "New Zealand Doctor",
+      "feedCount": 1,
+      "file": "countries/NZ/new-zealand-doctor.json"
+    },
+    {
+      "id": "new-zealand-police",
+      "name": "New Zealand Police",
+      "feedCount": 1,
+      "file": "countries/NZ/new-zealand-police.json"
+    },
+    {
+      "id": "newsroom-nz",
+      "name": "Newsroom NZ",
+      "feedCount": 2,
+      "file": "countries/NZ/newsroom-nz.json"
+    },
+    {
+      "id": "nz-herald",
+      "name": "NZ Herald",
+      "feedCount": 10,
+      "file": "countries/NZ/nz-herald.json"
+    },
+    {
+      "id": "nz-manufacturer",
+      "name": "NZ Manufacturer",
+      "feedCount": 1,
+      "file": "countries/NZ/nz-manufacturer.json"
+    },
+    {
+      "id": "planet-rugby-nz",
+      "name": "Planet Rugby NZ",
+      "feedCount": 1,
+      "file": "countries/NZ/planet-rugby-nz.json"
+    },
+    {
+      "id": "rotorua-daily-post",
+      "name": "Rotorua Daily Post",
+      "feedCount": 1,
+      "file": "countries/NZ/rotorua-daily-post.json"
+    },
+    {
+      "id": "rural-news-group",
+      "name": "Rural News Group",
+      "feedCount": 1,
+      "file": "countries/NZ/rural-news-group.json"
+    },
+    {
+      "id": "science-media-centre-nz",
+      "name": "Science Media Centre NZ",
+      "feedCount": 1,
+      "file": "countries/NZ/science-media-centre-nz.json"
+    },
+    {
+      "id": "stoppress-nz",
+      "name": "StopPress NZ",
+      "feedCount": 1,
+      "file": "countries/NZ/stoppress-nz.json"
+    },
+    {
+      "id": "stuff",
+      "name": "Stuff",
+      "feedCount": 1,
+      "file": "countries/NZ/stuff.json"
+    },
+    {
+      "id": "the-conversation",
+      "name": "The Conversation",
+      "feedCount": 3,
+      "file": "countries/NZ/the-conversation.json"
+    },
+    {
+      "id": "the-kaka",
+      "name": "The Kaka",
+      "feedCount": 1,
+      "file": "countries/NZ/the-kaka.json"
+    },
+    {
+      "id": "the-post",
+      "name": "The Post",
+      "feedCount": 1,
+      "file": "countries/NZ/the-post.json"
+    },
+    {
+      "id": "the-press",
+      "name": "The Press",
+      "feedCount": 1,
+      "file": "countries/NZ/the-press.json"
+    },
+    {
+      "id": "the-standard",
+      "name": "The Standard",
+      "feedCount": 1,
+      "file": "countries/NZ/the-standard.json"
+    },
+    {
+      "id": "waikato-times",
+      "name": "Waikato Times",
+      "feedCount": 1,
+      "file": "countries/NZ/waikato-times.json"
+    },
+    {
+      "id": "whatsoninvers",
+      "name": "WhatsonInvers",
+      "feedCount": 1,
+      "file": "countries/NZ/whatsoninvers.json"
+    }
+  ]
+}

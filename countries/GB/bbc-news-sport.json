@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "BBC News & Sport",
+  "id": "bbc-news-sport",
+  "feeds": [
+    {
+      "url": "https://feeds.bbci.co.uk/news/rss.xml",
+      "outlet": "BBC News Top Stories",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
+      "outlet": "BBC News UK",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "outlet": "BBC News World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
+      "outlet": "BBC News Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "outlet": "BBC News Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+      "outlet": "BBC News Technology",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+      "outlet": "BBC News Science",
+      "category": "Science",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+      "outlet": "BBC Sport",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+      "outlet": "BBC Sport Football",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
+      "outlet": "BBC Sport Cricket",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/sport/rugby-union/rss.xml",
+      "outlet": "BBC Sport Rugby Union",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+      "outlet": "BBC Entertainment & Arts",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/health/rss.xml",
+      "outlet": "BBC News Health",
+      "category": "Health",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
+      "outlet": "BBC News London",
+      "category": "Local",
+      "city": "London",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/sussex/rss.xml",
+      "outlet": "BBC News Sussex",
+      "category": "Local",
+      "city": "Brighton",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/oxford/rss.xml",
+      "outlet": "BBC News Oxford",
+      "category": "Local",
+      "city": "Oxford",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/berkshire/rss.xml",
+      "outlet": "BBC News Berkshire",
+      "category": "Local",
+      "city": "Reading",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/hampshire/rss.xml",
+      "outlet": "BBC News Hampshire",
+      "category": "Local",
+      "city": "Southampton",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/kent/rss.xml",
+      "outlet": "BBC News Kent",
+      "category": "Local",
+      "city": "Canterbury",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml",
+      "outlet": "BBC News Manchester",
+      "category": "Local",
+      "city": "Manchester",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/merseyside/rss.xml",
+      "outlet": "BBC News Merseyside",
+      "category": "Local",
+      "city": "Liverpool",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/lancashire/rss.xml",
+      "outlet": "BBC News Lancashire",
+      "category": "Local",
+      "city": "Preston",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/cumbria/rss.xml",
+      "outlet": "BBC News Cumbria",
+      "category": "Local",
+      "city": "Carlisle",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml",
+      "outlet": "BBC News Birmingham",
+      "category": "Local",
+      "city": "Birmingham",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/nottingham/rss.xml",
+      "outlet": "BBC News Nottingham",
+      "category": "Local",
+      "city": "Nottingham",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/leicester/rss.xml",
+      "outlet": "BBC News Leicester",
+      "category": "Local",
+      "city": "Leicester",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/coventry_and_warwickshire/rss.xml",
+      "outlet": "BBC News Coventry",
+      "category": "Local",
+      "city": "Coventry",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/tyne/rss.xml",
+      "outlet": "BBC News Tyne & Wear",
+      "category": "Local",
+      "city": "Newcastle",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/bristol/rss.xml",
+      "outlet": "BBC News Bristol",
+      "category": "Local",
+      "city": "Bristol",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/devon/rss.xml",
+      "outlet": "BBC News Devon",
+      "category": "Local",
+      "city": "Exeter",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/cornwall/rss.xml",
+      "outlet": "BBC News Cornwall",
+      "category": "Local",
+      "city": "Truro",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/cambridgeshire/rss.xml",
+      "outlet": "BBC News Cambridgeshire",
+      "category": "Local",
+      "city": "Cambridge",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/england/norfolk/rss.xml",
+      "outlet": "BBC News Norfolk",
+      "category": "Local",
+      "city": "Norwich",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
+      "outlet": "BBC News Scotland",
+      "category": "Local",
+      "city": "Edinburgh",
+      "region": "Scotland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/scotland/highlands_and_islands/rss.xml",
+      "outlet": "BBC Highlands & Islands",
+      "category": "Local",
+      "city": "Inverness",
+      "region": "Scotland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
+      "outlet": "BBC News Wales",
+      "category": "Local",
+      "city": "Cardiff",
+      "region": "Wales",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/wales/south_west_wales/rss.xml",
+      "outlet": "BBC South West Wales",
+      "category": "Local",
+      "city": "Swansea",
+      "region": "Wales",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/wales/north_east_wales/rss.xml",
+      "outlet": "BBC North East Wales",
+      "category": "Local",
+      "city": "Wrexham",
+      "region": "Wales",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
+      "outlet": "BBC News Northern Ireland",
+      "category": "Local",
+      "city": "Belfast",
+      "region": "Northern Ireland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/education/rss.xml",
+      "outlet": "BBC News Education",
+      "category": "Education",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.bbci.co.uk/news/business/economy/rss.xml",
+      "outlet": "BBC Business Economy",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

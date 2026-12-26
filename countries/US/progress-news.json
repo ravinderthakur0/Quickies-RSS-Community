@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Progress News",
+  "id": "progress-news",
+  "feeds": [
+    {
+      "url": "https://www.myprogressnews.com/blog-feed.xml",
+      "outlet": "Progress News",
+      "category": "Local",
+      "city": null,
+      "region": "Pennsylvania",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

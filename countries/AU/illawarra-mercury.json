@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Illawarra Mercury",
+  "id": "illawarra-mercury",
+  "feeds": [
+    {
+      "url": "https://www.illawarramercury.com.au/rss.xml",
+      "outlet": "Illawarra Mercury",
+      "category": "Local",
+      "city": "Wollongong",
+      "region": "New South Wales",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

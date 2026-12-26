@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Manchester Evening News",
+  "id": "manchester-evening-news",
+  "feeds": [
+    {
+      "url": "https://www.manchestereveningnews.co.uk/?service=rss",
+      "outlet": "Manchester Evening News",
+      "category": "Local",
+      "city": "Manchester",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

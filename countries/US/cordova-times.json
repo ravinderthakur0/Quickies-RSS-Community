@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Cordova Times",
+  "id": "cordova-times",
+  "feeds": [
+    {
+      "url": "https://thecordovatimes.com/feed/",
+      "outlet": "Cordova Times",
+      "category": "Local",
+      "city": null,
+      "region": "Alaska",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

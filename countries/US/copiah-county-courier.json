@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Copiah County Courier",
+  "id": "copiah-county-courier",
+  "feeds": [
+    {
+      "url": "https://www.copiahmonitor.com/feed/",
+      "outlet": "Copiah County Courier",
+      "category": "Local",
+      "city": null,
+      "region": "Mississippi",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

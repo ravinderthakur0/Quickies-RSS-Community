@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "VOCM",
+  "id": "vocm",
+  "feeds": [
+    {
+      "url": "https://vocm.com/feed/",
+      "outlet": "VOCM",
+      "category": "Local",
+      "city": null,
+      "region": "Newfoundland and Labrador",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

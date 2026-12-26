@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Muncie Voice",
+  "id": "muncie-voice",
+  "feeds": [
+    {
+      "url": "https://muncievoice.com/feed/",
+      "outlet": "Muncie Voice",
+      "category": "Local",
+      "city": null,
+      "region": "Indiana",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

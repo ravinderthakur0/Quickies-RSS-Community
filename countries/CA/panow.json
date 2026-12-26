@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "paNOW",
+  "id": "panow",
+  "feeds": [
+    {
+      "url": "https://panow.com/feed/",
+      "outlet": "paNOW",
+      "category": "Local",
+      "city": null,
+      "region": "Saskatchewan",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "The Mandarin",
+  "id": "the-mandarin",
+  "feeds": [
+    {
+      "url": "https://www.themandarin.com.au/feed/",
+      "outlet": "The Mandarin",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

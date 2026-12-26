@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Alaska Beacon",
+  "id": "alaska-beacon",
+  "feeds": [
+    {
+      "url": "https://alaskabeacon.com/feed/",
+      "outlet": "Alaska Beacon",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

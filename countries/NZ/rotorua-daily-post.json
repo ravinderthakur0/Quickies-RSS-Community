@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Rotorua Daily Post",
+  "id": "rotorua-daily-post",
+  "feeds": [
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/rotorua-daily-post/?outputType=xml",
+      "outlet": "Rotorua Daily Post",
+      "category": "Local",
+      "city": "Rotorua",
+      "region": "Bay of Plenty",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

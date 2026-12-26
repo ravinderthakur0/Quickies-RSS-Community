@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "BristolLive",
+  "id": "bristollive",
+  "feeds": [
+    {
+      "url": "https://www.bristolpost.co.uk/?service=rss",
+      "outlet": "BristolLive",
+      "category": "Local",
+      "city": "Bristol",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "YourStory",
+  "id": "yourstory",
+  "feeds": [
+    {
+      "url": "https://yourstory.com/feed",
+      "outlet": "YourStory",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

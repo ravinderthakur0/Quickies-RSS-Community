@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Country Life",
+  "id": "country-life",
+  "feeds": [
+    {
+      "url": "https://www.countrylife.co.uk/feed",
+      "outlet": "Country Life",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

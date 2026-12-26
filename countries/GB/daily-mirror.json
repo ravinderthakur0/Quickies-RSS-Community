@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Daily Mirror",
+  "id": "daily-mirror",
+  "feeds": [
+    {
+      "url": "https://www.mirror.co.uk/?service=rss",
+      "outlet": "Daily Mirror",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Free Movement UK",
+  "id": "free-movement-uk",
+  "feeds": [
+    {
+      "url": "https://freemovement.org.uk/feed/",
+      "outlet": "Free Movement UK",
+      "category": "Immigration",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

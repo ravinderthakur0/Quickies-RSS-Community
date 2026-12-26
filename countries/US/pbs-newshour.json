@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "PBS NewsHour",
+  "id": "pbs-newshour",
+  "feeds": [
+    {
+      "url": "https://www.pbs.org/newshour/feeds/rss/nation",
+      "outlet": "PBS NewsHour Nation",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.pbs.org/newshour/feeds/rss/politics",
+      "outlet": "PBS NewsHour Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+      "outlet": "PBS NewsHour",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

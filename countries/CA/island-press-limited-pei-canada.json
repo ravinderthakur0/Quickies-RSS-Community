@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "Island Press Limited (PEI Canada)",
+  "id": "island-press-limited-pei-canada",
+  "feeds": [
+    {
+      "url": "https://www.peicanada.com/search/?f=rss",
+      "outlet": "Island Press Limited (PEI Canada)",
+      "category": "Local",
+      "city": null,
+      "region": "Prince Edward Island",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

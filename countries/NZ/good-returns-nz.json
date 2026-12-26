@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Good Returns NZ",
+  "id": "good-returns-nz",
+  "feeds": [
+    {
+      "url": "https://www.goodreturns.co.nz/rss/news.xml",
+      "outlet": "Good Returns NZ",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

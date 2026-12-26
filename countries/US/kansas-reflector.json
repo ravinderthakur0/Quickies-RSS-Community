@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Kansas Reflector",
+  "id": "kansas-reflector",
+  "feeds": [
+    {
+      "url": "https://kansasreflector.com/feed/",
+      "outlet": "Kansas Reflector",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

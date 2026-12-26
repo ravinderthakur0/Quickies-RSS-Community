@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "ZDNet Australia",
+  "id": "zdnet-australia",
+  "feeds": [
+    {
+      "url": "https://www.zdnet.com/topic/australia/rss.xml",
+      "outlet": "ZDNet Australia",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

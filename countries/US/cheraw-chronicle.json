@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Cheraw Chronicle",
+  "id": "cheraw-chronicle",
+  "feeds": [
+    {
+      "url": "https://www.thecherawchronicle.com/feed/",
+      "outlet": "Cheraw Chronicle",
+      "category": "Local",
+      "city": null,
+      "region": "South Carolina",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

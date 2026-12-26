@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Americus Times Recorder",
+  "id": "americus-times-recorder",
+  "feeds": [
+    {
+      "url": "https://americustimesrecorder.com/feed/",
+      "outlet": "Americus Times Recorder",
+      "category": "Local",
+      "city": null,
+      "region": "Georgia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

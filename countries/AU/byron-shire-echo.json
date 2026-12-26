@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Byron Shire Echo",
+  "id": "byron-shire-echo",
+  "feeds": [
+    {
+      "url": "https://www.echo.net.au/feed/",
+      "outlet": "Byron Shire Echo",
+      "category": "Local",
+      "city": "Byron Bay",
+      "region": "New South Wales",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

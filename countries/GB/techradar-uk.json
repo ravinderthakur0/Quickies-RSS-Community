@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "TechRadar UK",
+  "id": "techradar-uk",
+  "feeds": [
+    {
+      "url": "https://www.techradar.com/rss",
+      "outlet": "TechRadar UK",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

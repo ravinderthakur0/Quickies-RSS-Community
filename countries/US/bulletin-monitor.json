@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Bulletin Monitor",
+  "id": "bulletin-monitor",
+  "feeds": [
+    {
+      "url": "https://www.ameliamonitor.com/feed/",
+      "outlet": "Bulletin Monitor",
+      "category": "Local",
+      "city": null,
+      "region": "Virginia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

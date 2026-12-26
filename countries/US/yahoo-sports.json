@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Yahoo Sports",
+  "id": "yahoo-sports",
+  "feeds": [
+    {
+      "url": "https://sports.yahoo.com/rss/",
+      "outlet": "Yahoo Sports",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

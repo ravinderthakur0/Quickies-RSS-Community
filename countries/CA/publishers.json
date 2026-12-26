@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "name": "Canada",
+  "publishers": [
+    {
+      "id": "bc-gov-news",
+      "name": "BC Gov News",
+      "feedCount": 1,
+      "file": "countries/CA/bc-gov-news.json"
+    },
+    {
+      "id": "cbc-news",
+      "name": "CBC News",
+      "feedCount": 31,
+      "file": "countries/CA/cbc-news.json"
+    },
+    {
+      "id": "citynews",
+      "name": "CityNews",
+      "feedCount": 4,
+      "file": "countries/CA/citynews.json"
+    },
+    {
+      "id": "ckrw-the-rush",
+      "name": "CKRW – The Rush",
+      "feedCount": 1,
+      "file": "countries/CA/ckrw-the-rush.json"
+    },
+    {
+      "id": "ctv-news",
+      "name": "CTV News",
+      "feedCount": 2,
+      "file": "countries/CA/ctv-news.json"
+    },
+    {
+      "id": "financial-post",
+      "name": "Financial Post",
+      "feedCount": 1,
+      "file": "countries/CA/financial-post.json"
+    },
+    {
+      "id": "global-news",
+      "name": "Global News",
+      "feedCount": 23,
+      "file": "countries/CA/global-news.json"
+    },
+    {
+      "id": "halifax-examiner",
+      "name": "Halifax Examiner",
+      "feedCount": 1,
+      "file": "countries/CA/halifax-examiner.json"
+    },
+    {
+      "id": "island-press-limited-pei-canada",
+      "name": "Island Press Limited (PEI Canada)",
+      "feedCount": 1,
+      "file": "countries/CA/island-press-limited-pei-canada.json"
+    },
+    {
+      "id": "journal-m-tro",
+      "name": "Journal Métro",
+      "feedCount": 1,
+      "file": "countries/CA/journal-m-tro.json"
+    },
+    {
+      "id": "my-true-north-now",
+      "name": "My True North Now",
+      "feedCount": 1,
+      "file": "countries/CA/my-true-north-now.json"
+    },
+    {
+      "id": "national-post",
+      "name": "National Post",
+      "feedCount": 1,
+      "file": "countries/CA/national-post.json"
+    },
+    {
+      "id": "nunatsiaq-news",
+      "name": "Nunatsiaq News",
+      "feedCount": 1,
+      "file": "countries/CA/nunatsiaq-news.json"
+    },
+    {
+      "id": "panow",
+      "name": "paNOW",
+      "feedCount": 1,
+      "file": "countries/CA/panow.json"
+    },
+    {
+      "id": "storeys",
+      "name": "STOREYS",
+      "feedCount": 1,
+      "file": "countries/CA/storeys.json"
+    },
+    {
+      "id": "the-globe-and-mail",
+      "name": "The Globe and Mail",
+      "feedCount": 10,
+      "file": "countries/CA/the-globe-and-mail.json"
+    },
+    {
+      "id": "the-narwhal",
+      "name": "The Narwhal",
+      "feedCount": 1,
+      "file": "countries/CA/the-narwhal.json"
+    },
+    {
+      "id": "the-tyee",
+      "name": "The Tyee",
+      "feedCount": 1,
+      "file": "countries/CA/the-tyee.json"
+    },
+    {
+      "id": "vocm",
+      "name": "VOCM",
+      "feedCount": 1,
+      "file": "countries/CA/vocm.json"
+    }
+  ]
+}

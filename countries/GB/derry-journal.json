@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Derry Journal",
+  "id": "derry-journal",
+  "feeds": [
+    {
+      "url": "https://www.derryjournal.com/rss",
+      "outlet": "Derry Journal",
+      "category": "Local",
+      "city": "Derry",
+      "region": "Northern Ireland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

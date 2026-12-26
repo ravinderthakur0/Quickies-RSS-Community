@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "The Courier Ballarat",
+  "id": "the-courier-ballarat",
+  "feeds": [
+    {
+      "url": "https://www.thecourier.com.au/rss.xml",
+      "outlet": "The Courier Ballarat",
+      "category": "Local",
+      "city": "Ballarat",
+      "region": "Victoria",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Glasgow Courier",
+  "id": "glasgow-courier",
+  "feeds": [
+    {
+      "url": "https://www.glasgowcourier.com/rss",
+      "outlet": "Glasgow Courier",
+      "category": "Local",
+      "city": null,
+      "region": "Montana",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "The Verge",
+  "id": "the-verge",
+  "feeds": [
+    {
+      "url": "https://www.theverge.com/rss/index.xml",
+      "outlet": "The Verge",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

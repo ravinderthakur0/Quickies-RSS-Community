@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "The Post",
+  "id": "the-post",
+  "feeds": [
+    {
+      "url": "https://www.thepost.co.nz/rss",
+      "outlet": "The Post",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

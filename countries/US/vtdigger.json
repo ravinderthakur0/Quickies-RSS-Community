@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "VTDigger",
+  "id": "vtdigger",
+  "feeds": [
+    {
+      "url": "https://vtdigger.org/feed/",
+      "outlet": "VTDigger",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

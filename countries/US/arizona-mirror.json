@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Arizona Mirror",
+  "id": "arizona-mirror",
+  "feeds": [
+    {
+      "url": "https://azmirror.com/feed/",
+      "outlet": "Arizona Mirror",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

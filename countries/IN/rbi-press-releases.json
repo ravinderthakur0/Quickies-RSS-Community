@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "RBI Press Releases",
+  "id": "rbi-press-releases",
+  "feeds": [
+    {
+      "url": "https://www.rbi.org.in/pressreleases_rss.xml",
+      "outlet": "RBI Press Releases",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Tennessee Lookout",
+  "id": "tennessee-lookout",
+  "feeds": [
+    {
+      "url": "https://tennesseelookout.com/feed/",
+      "outlet": "Tennessee Lookout",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

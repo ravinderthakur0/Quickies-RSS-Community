@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Alabama Reflector",
+  "id": "alabama-reflector",
+  "feeds": [
+    {
+      "url": "https://alabamareflector.com/feed/",
+      "outlet": "Alabama Reflector",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

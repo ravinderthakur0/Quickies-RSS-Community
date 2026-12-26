@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Fulton County News",
+  "id": "fulton-county-news",
+  "feeds": [
+    {
+      "url": "https://www.fultoncountynews.com/feed/",
+      "outlet": "Fulton County News",
+      "category": "Local",
+      "city": null,
+      "region": "Pennsylvania",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

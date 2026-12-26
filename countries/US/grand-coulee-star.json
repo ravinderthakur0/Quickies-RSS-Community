@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Grand Coulee Star",
+  "id": "grand-coulee-star",
+  "feeds": [
+    {
+      "url": "https://www.grandcoulee.com/rss",
+      "outlet": "Grand Coulee Star",
+      "category": "Local",
+      "city": null,
+      "region": "Washington",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

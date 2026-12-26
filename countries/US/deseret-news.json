@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Deseret News",
+  "id": "deseret-news",
+  "feeds": [
+    {
+      "url": "https://www.deseret.com/rss/latest.rss",
+      "outlet": "Deseret News",
+      "category": "Local",
+      "city": null,
+      "region": "Utah",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

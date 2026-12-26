@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Concrete Playground",
+  "id": "concrete-playground",
+  "feeds": [
+    {
+      "url": "https://concreteplayground.com/sydney/feed",
+      "outlet": "Concrete Playground",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

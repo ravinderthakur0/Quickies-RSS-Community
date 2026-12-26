@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Douglas County Post-Gazette",
+  "id": "douglas-county-post-gazette",
+  "feeds": [
+    {
+      "url": "https://www.dcpostgazette.com/feed/",
+      "outlet": "Douglas County Post-Gazette",
+      "category": "Local",
+      "city": null,
+      "region": "Nebraska",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

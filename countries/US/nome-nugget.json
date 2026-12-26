@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Nome Nugget",
+  "id": "nome-nugget",
+  "feeds": [
+    {
+      "url": "https://www.nomenugget.net/rss.xml",
+      "outlet": "Nome Nugget",
+      "category": "Local",
+      "city": null,
+      "region": "Alaska",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

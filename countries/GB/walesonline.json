@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "WalesOnline",
+  "id": "walesonline",
+  "feeds": [
+    {
+      "url": "https://www.walesonline.co.uk/?service=rss",
+      "outlet": "WalesOnline",
+      "category": "Local",
+      "city": "Cardiff",
+      "region": "Wales",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

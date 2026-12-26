@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Newsroom NZ",
+  "id": "newsroom-nz",
+  "feeds": [
+    {
+      "url": "https://newsroom.co.nz/feed/",
+      "outlet": "Newsroom NZ",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://newsroom.co.nz/category/politics/feed/",
+      "outlet": "Newsroom Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

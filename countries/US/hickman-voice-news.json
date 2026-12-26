@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Hickman Voice News",
+  "id": "hickman-voice-news",
+  "feeds": [
+    {
+      "url": "https://www.voicenewsnebraska.com/feed/",
+      "outlet": "Hickman Voice News",
+      "category": "Local",
+      "city": null,
+      "region": "Nebraska",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

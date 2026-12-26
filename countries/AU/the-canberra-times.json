@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "The Canberra Times",
+  "id": "the-canberra-times",
+  "feeds": [
+    {
+      "url": "https://www.canberratimes.com.au/rss.xml",
+      "outlet": "The Canberra Times",
+      "category": "Local",
+      "city": "Canberra",
+      "region": "Australian Capital Territory",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

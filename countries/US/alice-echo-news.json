@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Alice Echo-News",
+  "id": "alice-echo-news",
+  "feeds": [
+    {
+      "url": "https://www.alicetx.com/feed/",
+      "outlet": "Alice Echo-News",
+      "category": "Local",
+      "city": null,
+      "region": "Texas",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

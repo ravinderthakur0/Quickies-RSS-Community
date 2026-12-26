@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Londonist",
+  "id": "londonist",
+  "feeds": [
+    {
+      "url": "https://londonist.com/feed",
+      "outlet": "Londonist",
+      "category": "Local",
+      "city": "London",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

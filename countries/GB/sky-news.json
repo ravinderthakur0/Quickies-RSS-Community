@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Sky News",
+  "id": "sky-news",
+  "feeds": [
+    {
+      "url": "https://feeds.skynews.com/feeds/rss/home.xml",
+      "outlet": "Sky News Home",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.skynews.com/feeds/rss/uk.xml",
+      "outlet": "Sky News UK",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+      "outlet": "Sky News World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.skynews.com/feeds/rss/politics.xml",
+      "outlet": "Sky News Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.skynews.com/feeds/rss/business.xml",
+      "outlet": "Sky News Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.skynews.com/feeds/rss/technology.xml",
+      "outlet": "Sky News Technology",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.skynews.com/feeds/rss/entertainment.xml",
+      "outlet": "Sky News Entertainment",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

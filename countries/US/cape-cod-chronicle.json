@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Cape Cod Chronicle",
+  "id": "cape-cod-chronicle",
+  "feeds": [
+    {
+      "url": "https://capecodchronicle.com/feed.atom",
+      "outlet": "Cape Cod Chronicle",
+      "category": "Local",
+      "city": null,
+      "region": "Massachusetts",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "ProPublica",
+  "id": "propublica",
+  "feeds": [
+    {
+      "url": "https://www.propublica.org/feeds/propublica/main",
+      "outlet": "ProPublica",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Journal Tribune",
+  "id": "journal-tribune",
+  "feeds": [
+    {
+      "url": "https://blackwelljournaltribune.net/feed.atom",
+      "outlet": "Journal Tribune",
+      "category": "Local",
+      "city": null,
+      "region": "Oklahoma",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

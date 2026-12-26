@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Aspen Times",
+  "id": "aspen-times",
+  "feeds": [
+    {
+      "url": "https://www.aspentimes.com/feed/",
+      "outlet": "Aspen Times",
+      "category": "Local",
+      "city": null,
+      "region": "Colorado",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

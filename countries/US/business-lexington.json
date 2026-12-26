@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Business Lexington",
+  "id": "business-lexington",
+  "feeds": [
+    {
+      "url": "https://smileypete.com/business/index.rss",
+      "outlet": "Business Lexington",
+      "category": "Local",
+      "city": null,
+      "region": "Kentucky",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

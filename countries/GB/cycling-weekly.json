@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Cycling Weekly",
+  "id": "cycling-weekly",
+  "feeds": [
+    {
+      "url": "https://www.cyclingweekly.com/feeds/all",
+      "outlet": "Cycling Weekly",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

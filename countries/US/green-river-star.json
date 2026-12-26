@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Green River Star",
+  "id": "green-river-star",
+  "feeds": [
+    {
+      "url": "https://www.greenriverstar.com/rss",
+      "outlet": "Green River Star",
+      "category": "Local",
+      "city": null,
+      "region": "Wyoming",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

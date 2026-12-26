@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Inc42",
+  "id": "inc42",
+  "feeds": [
+    {
+      "url": "https://inc42.com/feed/",
+      "outlet": "Inc42",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

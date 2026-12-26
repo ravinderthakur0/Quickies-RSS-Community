@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Architectural Digest",
+  "id": "architectural-digest",
+  "feeds": [
+    {
+      "url": "https://www.architecturaldigest.com/feed/rss",
+      "outlet": "Architectural Digest",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

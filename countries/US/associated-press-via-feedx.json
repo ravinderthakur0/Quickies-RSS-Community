@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Associated Press (via FeedX)",
+  "id": "associated-press-via-feedx",
+  "feeds": [
+    {
+      "url": "https://feedx.net/rss/ap.xml",
+      "outlet": "Associated Press Top News",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

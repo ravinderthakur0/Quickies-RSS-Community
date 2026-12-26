@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Forbes",
+  "id": "forbes",
+  "feeds": [
+    {
+      "url": "https://www.forbes.com/business/feed/",
+      "outlet": "Forbes Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

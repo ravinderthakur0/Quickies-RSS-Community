@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Elizabethton Star",
+  "id": "elizabethton-star",
+  "feeds": [
+    {
+      "url": "https://elizabethton.com/feed/",
+      "outlet": "Elizabethton Star",
+      "category": "Local",
+      "city": null,
+      "region": "Tennessee",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

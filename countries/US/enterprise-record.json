@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Enterprise-Record",
+  "id": "enterprise-record",
+  "feeds": [
+    {
+      "url": "https://ourdavie.com/feed/",
+      "outlet": "Enterprise-Record",
+      "category": "Local",
+      "city": null,
+      "region": "North Carolina",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

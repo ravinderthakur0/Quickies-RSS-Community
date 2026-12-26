@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Bent County Democrat",
+  "id": "bent-county-democrat",
+  "feeds": [
+    {
+      "url": "https://www.bcdemocratonline.com/feed/",
+      "outlet": "Bent County Democrat",
+      "category": "Local",
+      "city": null,
+      "region": "Colorado",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

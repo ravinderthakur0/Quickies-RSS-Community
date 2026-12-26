@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Morgan Messenger",
+  "id": "morgan-messenger",
+  "feeds": [
+    {
+      "url": "https://www.morganmessenger.com/feed/",
+      "outlet": "Morgan Messenger",
+      "category": "Local",
+      "city": null,
+      "region": "West Virginia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

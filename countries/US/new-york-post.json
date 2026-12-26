@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "New York Post",
+  "id": "new-york-post",
+  "feeds": [
+    {
+      "url": "https://nypost.com/us-news/feed/",
+      "outlet": "New York Post",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

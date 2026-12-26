@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Arab American News",
+  "id": "arab-american-news",
+  "feeds": [
+    {
+      "url": "https://arabamericannews.com/feed/",
+      "outlet": "Arab American News",
+      "category": "Local",
+      "city": null,
+      "region": "Michigan",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

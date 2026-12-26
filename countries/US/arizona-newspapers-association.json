@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Arizona Newspapers Association",
+  "id": "arizona-newspapers-association",
+  "feeds": [
+    {
+      "url": "https://azmedia.org/feed/",
+      "outlet": "Arizona Newspapers Association",
+      "category": "Local",
+      "city": null,
+      "region": "Arizona",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

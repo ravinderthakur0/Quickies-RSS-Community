@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "My True North Now",
+  "id": "my-true-north-now",
+  "feeds": [
+    {
+      "url": "https://www.mynorthnow.com/feed/",
+      "outlet": "My True North Now",
+      "category": "Local",
+      "city": null,
+      "region": "Northwest Territories",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "This is Money",
+  "id": "this-is-money",
+  "feeds": [
+    {
+      "url": "https://www.thisismoney.co.uk/money/index.rss",
+      "outlet": "This is Money",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Boerne Star",
+  "id": "boerne-star",
+  "feeds": [
+    {
+      "url": "https://www.boernestar.com/rss/articles",
+      "outlet": "Boerne Star",
+      "category": "Local",
+      "city": null,
+      "region": "Texas",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

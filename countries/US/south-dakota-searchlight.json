@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "South Dakota Searchlight",
+  "id": "south-dakota-searchlight",
+  "feeds": [
+    {
+      "url": "https://southdakotasearchlight.com/feed/",
+      "outlet": "South Dakota Searchlight",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

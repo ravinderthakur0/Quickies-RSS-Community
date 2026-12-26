@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Bethel Citizen",
+  "id": "bethel-citizen",
+  "feeds": [
+    {
+      "url": "https://www.sunjournal.com/weeklies/the-bethel-citizen/feed/",
+      "outlet": "Bethel Citizen",
+      "category": "Local",
+      "city": null,
+      "region": "Maine",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

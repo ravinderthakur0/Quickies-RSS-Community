@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Mint",
+  "id": "mint",
+  "feeds": [
+    {
+      "url": "https://www.livemint.com/rss/news",
+      "outlet": "Mint",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.livemint.com/rss/politics",
+      "outlet": "Mint Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.livemint.com/rss/markets",
+      "outlet": "Mint Markets",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.livemint.com/rss/companies",
+      "outlet": "Mint Companies",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.livemint.com/rss/opinion",
+      "outlet": "Mint Opinion",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

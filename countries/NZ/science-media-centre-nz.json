@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Science Media Centre NZ",
+  "id": "science-media-centre-nz",
+  "feeds": [
+    {
+      "url": "https://www.sciencemediacentre.co.nz/feed/",
+      "outlet": "Science Media Centre NZ",
+      "category": "Science",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

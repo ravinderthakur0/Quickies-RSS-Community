@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Daily Sparks Tribune",
+  "id": "daily-sparks-tribune",
+  "feeds": [
+    {
+      "url": "https://sparkstrib.com/feed/",
+      "outlet": "Daily Sparks Tribune",
+      "category": "Local",
+      "city": null,
+      "region": "Nevada",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

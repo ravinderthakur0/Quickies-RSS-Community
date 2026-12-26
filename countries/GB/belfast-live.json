@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Belfast Live",
+  "id": "belfast-live",
+  "feeds": [
+    {
+      "url": "https://www.belfastlive.co.uk/?service=rss",
+      "outlet": "Belfast Live",
+      "category": "Local",
+      "city": "Belfast",
+      "region": "Northern Ireland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

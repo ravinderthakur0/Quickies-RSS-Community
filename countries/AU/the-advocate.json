@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "The Advocate",
+  "id": "the-advocate",
+  "feeds": [
+    {
+      "url": "https://www.theadvocate.com.au/rss.xml",
+      "outlet": "The Advocate",
+      "category": "Local",
+      "city": "Burnie",
+      "region": "Tasmania",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Bronx Times",
+  "id": "bronx-times",
+  "feeds": [
+    {
+      "url": "https://www.bxtimes.com/feed/",
+      "outlet": "Bronx Times",
+      "category": "Local",
+      "city": null,
+      "region": "New York",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

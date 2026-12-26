@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "The Conversation",
+  "id": "the-conversation",
+  "feeds": [
+    {
+      "url": "https://theconversation.com/nz/articles.atom",
+      "outlet": "The Conversation NZ",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://theconversation.com/nz/education/articles.atom",
+      "outlet": "The Conversation NZ Education",
+      "category": "Education",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://theconversation.com/nz/health/articles.atom",
+      "outlet": "The Conversation NZ Health",
+      "category": "Health",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

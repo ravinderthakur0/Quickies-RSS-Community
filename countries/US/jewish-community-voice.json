@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Jewish Community Voice",
+  "id": "jewish-community-voice",
+  "feeds": [
+    {
+      "url": "https://www.jewishvoicesnj.org/feed/",
+      "outlet": "Jewish Community Voice",
+      "category": "Local",
+      "city": null,
+      "region": "New Jersey",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

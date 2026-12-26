@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "The Press",
+  "id": "the-press",
+  "feeds": [
+    {
+      "url": "https://www.thepress.co.nz/rss",
+      "outlet": "The Press",
+      "category": "Local",
+      "city": "Christchurch",
+      "region": "Canterbury",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

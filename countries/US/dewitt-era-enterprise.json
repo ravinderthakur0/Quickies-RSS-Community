@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "DeWitt Era Enterprise",
+  "id": "dewitt-era-enterprise",
+  "feeds": [
+    {
+      "url": "https://dewitt-ee.com/feed.atom",
+      "outlet": "DeWitt Era Enterprise",
+      "category": "Local",
+      "city": null,
+      "region": "Arkansas",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

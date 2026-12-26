@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "BC Gov News",
+  "id": "bc-gov-news",
+  "feeds": [
+    {
+      "url": "https://news.gov.bc.ca/feed",
+      "outlet": "BC Gov News",
+      "category": "Local",
+      "city": null,
+      "region": "British Columbia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

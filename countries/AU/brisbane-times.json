@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Brisbane Times",
+  "id": "brisbane-times",
+  "feeds": [
+    {
+      "url": "https://www.brisbanetimes.com.au/rss/feed.xml",
+      "outlet": "Brisbane Times",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.brisbanetimes.com.au/rss/business.xml",
+      "outlet": "Brisbane Times Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.brisbanetimes.com.au/rss/sport.xml",
+      "outlet": "Brisbane Times Sport",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.brisbanetimes.com.au/rss/national/queensland.xml",
+      "outlet": "Brisbane Times QLD",
+      "category": "Local",
+      "city": "Brisbane",
+      "region": "Queensland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

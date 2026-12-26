@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Ely Daily Times",
+  "id": "ely-daily-times",
+  "feeds": [
+    {
+      "url": "https://elynews.com/feed/",
+      "outlet": "Ely Daily Times",
+      "category": "Local",
+      "city": null,
+      "region": "Nevada",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

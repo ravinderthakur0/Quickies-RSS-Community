@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "NME",
+  "id": "nme",
+  "feeds": [
+    {
+      "url": "https://www.nme.com/feed",
+      "outlet": "NME",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

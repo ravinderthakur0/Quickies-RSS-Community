@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Atchison County Mail",
+  "id": "atchison-county-mail",
+  "feeds": [
+    {
+      "url": "https://farmerpublishing.com/feed/",
+      "outlet": "Atchison County Mail",
+      "category": "Local",
+      "city": null,
+      "region": "Missouri",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

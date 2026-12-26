@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Ars Technica",
+  "id": "ars-technica",
+  "feeds": [
+    {
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "outlet": "Ars Technica",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

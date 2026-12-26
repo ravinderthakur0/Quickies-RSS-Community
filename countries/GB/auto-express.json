@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Auto Express",
+  "id": "auto-express",
+  "feeds": [
+    {
+      "url": "https://www.autoexpress.co.uk/rss",
+      "outlet": "Auto Express",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Supreme Court / LiveLaw",
+  "id": "supreme-court-livelaw",
+  "feeds": [
+    {
+      "url": "https://www.livelaw.in/google_feeds.xml",
+      "outlet": "Supreme Court / LiveLaw",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

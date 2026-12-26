@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "CTV News",
+  "id": "ctv-news",
+  "feeds": [
+    {
+      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml",
+      "outlet": "CTV News",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/canada/?outputType=xml",
+      "outlet": "CTV News",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

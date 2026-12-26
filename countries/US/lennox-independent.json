@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Lennox Independent",
+  "id": "lennox-independent",
+  "feeds": [
+    {
+      "url": "https://www.lennoxnews.com/blog-feed.xml",
+      "outlet": "Lennox Independent",
+      "category": "Local",
+      "city": null,
+      "region": "South Dakota",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

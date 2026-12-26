@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Antrim Review",
+  "id": "antrim-review",
+  "feeds": [
+    {
+      "url": "https://www.antrimreview.net/rss.xml",
+      "outlet": "Antrim Review",
+      "category": "Local",
+      "city": null,
+      "region": "Michigan",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

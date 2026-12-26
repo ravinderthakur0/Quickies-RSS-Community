@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "name": "United Kingdom",
+  "publishers": [
+    {
+      "id": "auto-express",
+      "name": "Auto Express",
+      "feedCount": 1,
+      "file": "countries/GB/auto-express.json"
+    },
+    {
+      "id": "bbc-good-food",
+      "name": "BBC Good Food",
+      "feedCount": 1,
+      "file": "countries/GB/bbc-good-food.json"
+    },
+    {
+      "id": "bbc-news-sport",
+      "name": "BBC News & Sport",
+      "feedCount": 41,
+      "file": "countries/GB/bbc-news-sport.json"
+    },
+    {
+      "id": "belfast-live",
+      "name": "Belfast Live",
+      "feedCount": 1,
+      "file": "countries/GB/belfast-live.json"
+    },
+    {
+      "id": "belfast-telegraph",
+      "name": "Belfast Telegraph",
+      "feedCount": 1,
+      "file": "countries/GB/belfast-telegraph.json"
+    },
+    {
+      "id": "birminghamlive",
+      "name": "BirminghamLive",
+      "feedCount": 1,
+      "file": "countries/GB/birminghamlive.json"
+    },
+    {
+      "id": "bristollive",
+      "name": "BristolLive",
+      "feedCount": 1,
+      "file": "countries/GB/bristollive.json"
+    },
+    {
+      "id": "byline-times",
+      "name": "Byline Times",
+      "feedCount": 1,
+      "file": "countries/GB/byline-times.json"
+    },
+    {
+      "id": "chroniclelive",
+      "name": "ChronicleLive",
+      "feedCount": 1,
+      "file": "countries/GB/chroniclelive.json"
+    },
+    {
+      "id": "city-a-m",
+      "name": "City A.M.",
+      "feedCount": 1,
+      "file": "countries/GB/city-a-m.json"
+    },
+    {
+      "id": "country-life",
+      "name": "Country Life",
+      "feedCount": 1,
+      "file": "countries/GB/country-life.json"
+    },
+    {
+      "id": "cycling-weekly",
+      "name": "Cycling Weekly",
+      "feedCount": 1,
+      "file": "countries/GB/cycling-weekly.json"
+    },
+    {
+      "id": "daily-mirror",
+      "name": "Daily Mirror",
+      "feedCount": 1,
+      "file": "countries/GB/daily-mirror.json"
+    },
+    {
+      "id": "daily-record",
+      "name": "Daily Record",
+      "feedCount": 1,
+      "file": "countries/GB/daily-record.json"
+    },
+    {
+      "id": "derry-journal",
+      "name": "Derry Journal",
+      "feedCount": 1,
+      "file": "countries/GB/derry-journal.json"
+    },
+    {
+      "id": "digital-spy",
+      "name": "Digital Spy",
+      "feedCount": 1,
+      "file": "countries/GB/digital-spy.json"
+    },
+    {
+      "id": "edinburgh-live",
+      "name": "Edinburgh Live",
+      "feedCount": 1,
+      "file": "countries/GB/edinburgh-live.json"
+    },
+    {
+      "id": "evening-standard",
+      "name": "Evening Standard",
+      "feedCount": 1,
+      "file": "countries/GB/evening-standard.json"
+    },
+    {
+      "id": "financial-times",
+      "name": "Financial Times",
+      "feedCount": 1,
+      "file": "countries/GB/financial-times.json"
+    },
+    {
+      "id": "free-movement-uk",
+      "name": "Free Movement UK",
+      "feedCount": 1,
+      "file": "countries/GB/free-movement-uk.json"
+    },
+    {
+      "id": "glasgow-times",
+      "name": "Glasgow Times",
+      "feedCount": 1,
+      "file": "countries/GB/glasgow-times.json"
+    },
+    {
+      "id": "huffpost-uk",
+      "name": "HuffPost UK",
+      "feedCount": 1,
+      "file": "countries/GB/huffpost-uk.json"
+    },
+    {
+      "id": "liverpool-echo",
+      "name": "Liverpool Echo",
+      "feedCount": 1,
+      "file": "countries/GB/liverpool-echo.json"
+    },
+    {
+      "id": "londonist",
+      "name": "Londonist",
+      "feedCount": 1,
+      "file": "countries/GB/londonist.json"
+    },
+    {
+      "id": "manchester-evening-news",
+      "name": "Manchester Evening News",
+      "feedCount": 1,
+      "file": "countries/GB/manchester-evening-news.json"
+    },
+    {
+      "id": "mylondon",
+      "name": "MyLondon",
+      "feedCount": 1,
+      "file": "countries/GB/mylondon.json"
+    },
+    {
+      "id": "nation-cymru",
+      "name": "Nation.Cymru",
+      "feedCount": 1,
+      "file": "countries/GB/nation-cymru.json"
+    },
+    {
+      "id": "nme",
+      "name": "NME",
+      "feedCount": 1,
+      "file": "countries/GB/nme.json"
+    },
+    {
+      "id": "novara-media",
+      "name": "Novara Media",
+      "feedCount": 1,
+      "file": "countries/GB/novara-media.json"
+    },
+    {
+      "id": "press-gazette",
+      "name": "Press Gazette",
+      "feedCount": 1,
+      "file": "countries/GB/press-gazette.json"
+    },
+    {
+      "id": "property-industry-eye",
+      "name": "Property Industry Eye",
+      "feedCount": 1,
+      "file": "countries/GB/property-industry-eye.json"
+    },
+    {
+      "id": "sky-news",
+      "name": "Sky News",
+      "feedCount": 7,
+      "file": "countries/GB/sky-news.json"
+    },
+    {
+      "id": "sky-sports-news",
+      "name": "Sky Sports News",
+      "feedCount": 1,
+      "file": "countries/GB/sky-sports-news.json"
+    },
+    {
+      "id": "talksport",
+      "name": "talkSPORT",
+      "feedCount": 1,
+      "file": "countries/GB/talksport.json"
+    },
+    {
+      "id": "techradar-uk",
+      "name": "TechRadar UK",
+      "feedCount": 1,
+      "file": "countries/GB/techradar-uk.json"
+    },
+    {
+      "id": "the-canary",
+      "name": "The Canary",
+      "feedCount": 1,
+      "file": "countries/GB/the-canary.json"
+    },
+    {
+      "id": "the-conversation-uk",
+      "name": "The Conversation UK",
+      "feedCount": 1,
+      "file": "countries/GB/the-conversation-uk.json"
+    },
+    {
+      "id": "the-independent",
+      "name": "The Independent",
+      "feedCount": 5,
+      "file": "countries/GB/the-independent.json"
+    },
+    {
+      "id": "the-irish-news",
+      "name": "The Irish News",
+      "feedCount": 1,
+      "file": "countries/GB/the-irish-news.json"
+    },
+    {
+      "id": "the-register",
+      "name": "The Register",
+      "feedCount": 1,
+      "file": "countries/GB/the-register.json"
+    },
+    {
+      "id": "the-sun",
+      "name": "The Sun",
+      "feedCount": 1,
+      "file": "countries/GB/the-sun.json"
+    },
+    {
+      "id": "this-is-money",
+      "name": "This is Money",
+      "feedCount": 1,
+      "file": "countries/GB/this-is-money.json"
+    },
+    {
+      "id": "walesonline",
+      "name": "WalesOnline",
+      "feedCount": 1,
+      "file": "countries/GB/walesonline.json"
+    }
+  ]
+}

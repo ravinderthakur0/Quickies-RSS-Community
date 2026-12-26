@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "The Hindu",
+  "id": "the-hindu",
+  "feeds": [
+    {
+      "url": "https://www.thehindu.com/feeder/default.rss",
+      "outlet": "The Hindu",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "outlet": "The Hindu National",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "outlet": "The Hindu International",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/business/feeder/default.rss",
+      "outlet": "The Hindu Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
+      "outlet": "The Hindu Tech",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
+      "outlet": "The Hindu Science",
+      "category": "Science",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/sport/feeder/default.rss",
+      "outlet": "The Hindu Sport",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/entertainment/feeder/default.rss",
+      "outlet": "The Hindu Entertainment",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/life-and-style/feeder/default.rss",
+      "outlet": "The Hindu Life & Style",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/sci-tech/health/feeder/default.rss",
+      "outlet": "The Hindu Health",
+      "category": "Health",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/opinion/feeder/default.rss",
+      "outlet": "The Hindu Opinion",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss",
+      "outlet": "The Hindu Environment",
+      "category": "Environment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/education/feeder/default.rss",
+      "outlet": "The Hindu Education",
+      "category": "Education",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Delhi/feeder/default.rss",
+      "outlet": "The Hindu Delhi",
+      "category": "Local",
+      "city": "New Delhi",
+      "region": "Delhi",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/mumbai/feeder/default.rss",
+      "outlet": "The Hindu Mumbai",
+      "category": "Local",
+      "city": "Mumbai",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/bangalore/feeder/default.rss",
+      "outlet": "The Hindu Bengaluru",
+      "category": "Local",
+      "city": "Bengaluru",
+      "region": "Karnataka",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/chennai/feeder/default.rss",
+      "outlet": "The Hindu Chennai",
+      "category": "Local",
+      "city": "Chennai",
+      "region": "Tamil Nadu",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/feeder/default.rss",
+      "outlet": "The Hindu Coimbatore",
+      "category": "Local",
+      "city": "Coimbatore",
+      "region": "Tamil Nadu",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/feeder/default.rss",
+      "outlet": "The Hindu Hyderabad",
+      "category": "Local",
+      "city": "Hyderabad",
+      "region": "Telangana",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/kolkata/feeder/default.rss",
+      "outlet": "The Hindu Kolkata",
+      "category": "Local",
+      "city": "Kolkata",
+      "region": "West Bengal",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Kochi/feeder/default.rss",
+      "outlet": "The Hindu Kochi",
+      "category": "Local",
+      "city": "Kochi",
+      "region": "Kerala",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Thiruvananthapuram/feeder/default.rss",
+      "outlet": "The Hindu Thiruvananthapuram",
+      "category": "Local",
+      "city": "Thiruvananthapuram",
+      "region": "Kerala",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/Visakhapatnam/feeder/default.rss",
+      "outlet": "The Hindu Visakhapatnam",
+      "category": "Local",
+      "city": "Visakhapatnam",
+      "region": "Andhra Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.thehindu.com/news/cities/puducherry/feeder/default.rss",
+      "outlet": "The Hindu",
+      "category": "Local",
+      "city": "Puducherry",
+      "region": "Puducherry",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "NZ Herald",
+  "id": "nz-herald",
+  "feeds": [
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/curated/78/?outputType=xml",
+      "outlet": "NZ Herald",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/nz/?outputType=xml",
+      "outlet": "NZ Herald National",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/world/?outputType=xml",
+      "outlet": "NZ Herald World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/business/?outputType=xml",
+      "outlet": "NZ Herald Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/sport/?outputType=xml",
+      "outlet": "NZ Herald Sport",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/entertainment/?outputType=xml",
+      "outlet": "NZ Herald Entertainment",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/lifestyle/?outputType=xml",
+      "outlet": "NZ Herald Lifestyle",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/nz/auckland/?outputType=xml",
+      "outlet": "NZ Herald Auckland",
+      "category": "Local",
+      "city": "Auckland",
+      "region": "Auckland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/travel/?outputType=xml",
+      "outlet": "NZ Herald Travel",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/viva/?outputType=xml",
+      "outlet": "NZ Herald Viva",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

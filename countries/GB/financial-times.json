@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Financial Times",
+  "id": "financial-times",
+  "feeds": [
+    {
+      "url": "https://www.ft.com/rss/home/uk",
+      "outlet": "Financial Times",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

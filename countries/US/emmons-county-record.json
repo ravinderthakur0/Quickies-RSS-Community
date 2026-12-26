@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Emmons County Record",
+  "id": "emmons-county-record",
+  "feeds": [
+    {
+      "url": "https://www.ecrecord.com/feed/",
+      "outlet": "Emmons County Record",
+      "category": "Local",
+      "city": null,
+      "region": "North Dakota",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

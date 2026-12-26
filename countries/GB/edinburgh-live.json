@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Edinburgh Live",
+  "id": "edinburgh-live",
+  "feeds": [
+    {
+      "url": "https://www.edinburghlive.co.uk/?service=rss",
+      "outlet": "Edinburgh Live",
+      "category": "Local",
+      "city": "Edinburgh",
+      "region": "Scotland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

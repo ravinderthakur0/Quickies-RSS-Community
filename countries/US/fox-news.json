@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Fox News",
+  "id": "fox-news",
+  "feeds": [
+    {
+      "url": "https://moxie.foxnews.com/google-publisher/us.xml",
+      "outlet": "Fox News",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

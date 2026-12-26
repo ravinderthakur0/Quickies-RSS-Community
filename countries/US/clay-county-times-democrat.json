@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Clay County Times Democrat",
+  "id": "clay-county-times-democrat",
+  "feeds": [
+    {
+      "url": "https://www.cctimesdemocrat.com/feed/",
+      "outlet": "Clay County Times Democrat",
+      "category": "Local",
+      "city": null,
+      "region": "Arkansas",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

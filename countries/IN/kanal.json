@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Kanal",
+  "id": "kanal",
+  "feeds": [
+    {
+      "url": "https://thekanal.in/en-IN/feeds/category/general/rss.xml",
+      "outlet": "Kanal en-IN general",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://thekanal.in/en-IN/feeds/category/sector/finance-78320/rss.xml",
+      "outlet": "Kanal en-IN finance-78320",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://thekanal.in/en-IN/feeds/category/sector/finance-78320/banking-7203/rss.xml",
+      "outlet": "Kanal en-IN banking-7203",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://thekanal.in/ta-IN/feeds/category/general/rss.xml",
+      "outlet": "Kanal ta-IN general",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://thekanal.in/ta-IN/feeds/category/sector/finance-78320/rss.xml",
+      "outlet": "Kanal ta-IN finance-78320",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://thekanal.in/ta-IN/feeds/category/sector/finance-78320/banking-7203/rss.xml",
+      "outlet": "Kanal ta-IN banking-7203",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

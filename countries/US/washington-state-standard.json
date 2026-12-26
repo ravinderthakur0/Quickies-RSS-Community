@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Washington State Standard",
+  "id": "washington-state-standard",
+  "feeds": [
+    {
+      "url": "https://washingtonstatestandard.com/feed/",
+      "outlet": "Washington State Standard",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

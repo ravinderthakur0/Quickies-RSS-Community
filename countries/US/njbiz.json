@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "NJBIZ",
+  "id": "njbiz",
+  "feeds": [
+    {
+      "url": "https://njbiz.com/feed/",
+      "outlet": "NJBIZ",
+      "category": "Local",
+      "city": null,
+      "region": "New Jersey",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

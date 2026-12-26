@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Advertiser Democrat",
+  "id": "advertiser-democrat",
+  "feeds": [
+    {
+      "url": "https://www.sunjournal.com/weeklies/advertiser-democrat/feed/",
+      "outlet": "Advertiser Democrat",
+      "category": "Local",
+      "city": null,
+      "region": "Maine",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

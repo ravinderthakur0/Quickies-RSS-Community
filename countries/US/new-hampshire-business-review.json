@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "New Hampshire Business Review",
+  "id": "new-hampshire-business-review",
+  "feeds": [
+    {
+      "url": "https://www.nhbr.com/feed/",
+      "outlet": "New Hampshire Business Review",
+      "category": "Local",
+      "city": null,
+      "region": "New Hampshire",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

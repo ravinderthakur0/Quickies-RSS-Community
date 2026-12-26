@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Baxley News-Banner",
+  "id": "baxley-news-banner",
+  "feeds": [
+    {
+      "url": "https://www.baxleynewsbanner.com/feed/",
+      "outlet": "Baxley News-Banner",
+      "category": "Local",
+      "city": null,
+      "region": "Georgia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

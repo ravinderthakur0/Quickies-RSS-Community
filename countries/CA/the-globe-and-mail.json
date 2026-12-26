@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "The Globe and Mail",
+  "id": "the-globe-and-mail",
+  "feeds": [
+    {
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/",
+      "outlet": "The Globe and Mail",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/world/",
+      "outlet": "The Globe and Mail",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/politics/",
+      "outlet": "The Globe and Mail",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/",
+      "outlet": "The Globe and Mail",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/investing/personal-finance/",
+      "outlet": "The Globe and Mail",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/real-estate/",
+      "outlet": "The Globe and Mail",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/drive/",
+      "outlet": "The Globe and Mail",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/life/",
+      "outlet": "The Globe and Mail",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/opinion/",
+      "outlet": "The Globe and Mail",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/sports/",
+      "outlet": "The Globe and Mail",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

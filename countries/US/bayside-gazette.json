@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Bayside Gazette",
+  "id": "bayside-gazette",
+  "feeds": [
+    {
+      "url": "https://baysideoc.net/feed/",
+      "outlet": "Bayside Gazette",
+      "category": "Local",
+      "city": null,
+      "region": "Maryland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

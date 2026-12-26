@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Eastern News",
+  "id": "eastern-news",
+  "feeds": [
+    {
+      "url": "https://www.dailyeasternnews.com/feed/",
+      "outlet": "Eastern News",
+      "category": "Local",
+      "city": null,
+      "region": "Illinois",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

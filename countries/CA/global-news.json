@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "Global News",
+  "id": "global-news",
+  "feeds": [
+    {
+      "url": "https://globalnews.ca/feed/",
+      "outlet": "Global News",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/canada/feed/",
+      "outlet": "Global News",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/politics/feed/",
+      "outlet": "Global News",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/money/feed/",
+      "outlet": "Global News",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/tech/feed/",
+      "outlet": "Global News",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/environment/feed/",
+      "outlet": "Global News",
+      "category": "Environment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/health/feed/",
+      "outlet": "Global News",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/lifestyle/feed/",
+      "outlet": "Global News",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/entertainment/feed/",
+      "outlet": "Global News",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/sports/feed/",
+      "outlet": "Global News",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/edmonton/feed/",
+      "outlet": "Global News Edmonton",
+      "category": "Local",
+      "city": null,
+      "region": "Alberta",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/calgary/feed/",
+      "outlet": "Global News Calgary",
+      "category": "Local",
+      "city": "Calgary",
+      "region": "Alberta",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/lethbridge/feed/",
+      "outlet": "Global News Lethbridge",
+      "category": "Local",
+      "city": "Lethbridge",
+      "region": "Alberta",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/bc/feed/",
+      "outlet": "Global News BC",
+      "category": "Local",
+      "city": null,
+      "region": "British Columbia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/okanagan/feed/",
+      "outlet": "Global News Okanagan",
+      "category": "Local",
+      "city": "Kelowna / Okanagan",
+      "region": "British Columbia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/winnipeg/feed/",
+      "outlet": "Global News Winnipeg",
+      "category": "Local",
+      "city": null,
+      "region": "Manitoba",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/new-brunswick/feed/",
+      "outlet": "Global News New Brunswick",
+      "category": "Local",
+      "city": null,
+      "region": "New Brunswick",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/halifax/feed/",
+      "outlet": "Global News Halifax",
+      "category": "Local",
+      "city": null,
+      "region": "Nova Scotia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/ottawa/feed/",
+      "outlet": "Global News Ottawa",
+      "category": "Local",
+      "city": null,
+      "region": "Ontario",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/peterborough/feed/",
+      "outlet": "Global News Peterborough",
+      "category": "Local",
+      "city": "Peterborough",
+      "region": "Ontario",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/toronto/feed/",
+      "outlet": "Global News Toronto",
+      "category": "Local",
+      "city": "Toronto",
+      "region": "Ontario",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/montreal/feed/",
+      "outlet": "Global News Montreal",
+      "category": "Local",
+      "city": null,
+      "region": "Quebec",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://globalnews.ca/regina/feed/",
+      "outlet": "Global News Regina",
+      "category": "Local",
+      "city": null,
+      "region": "Saskatchewan",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

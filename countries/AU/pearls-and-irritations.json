@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Pearls and Irritations",
+  "id": "pearls-and-irritations",
+  "feeds": [
+    {
+      "url": "https://johnmenadue.com/feed/",
+      "outlet": "Pearls and Irritations",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

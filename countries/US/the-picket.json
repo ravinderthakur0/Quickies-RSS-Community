@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "The Picket",
+  "id": "the-picket",
+  "feeds": [
+    {
+      "url": "https://supicket.com/feed/",
+      "outlet": "The Picket",
+      "category": "Local",
+      "city": null,
+      "region": "West Virginia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

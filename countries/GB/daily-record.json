@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Daily Record",
+  "id": "daily-record",
+  "feeds": [
+    {
+      "url": "https://www.dailyrecord.co.uk/news/?service=rss",
+      "outlet": "Daily Record",
+      "category": "Local",
+      "city": "Glasgow",
+      "region": "Scotland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

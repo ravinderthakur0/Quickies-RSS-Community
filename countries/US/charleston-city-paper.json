@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Charleston City Paper",
+  "id": "charleston-city-paper",
+  "feeds": [
+    {
+      "url": "https://charlestoncitypaper.com/feed/",
+      "outlet": "Charleston City Paper",
+      "category": "Local",
+      "city": null,
+      "region": "South Carolina",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

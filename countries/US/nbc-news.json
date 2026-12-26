@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "NBC News",
+  "id": "nbc-news",
+  "feeds": [
+    {
+      "url": "https://feeds.nbcnews.com/nbcnews/public/news",
+      "outlet": "NBC News",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

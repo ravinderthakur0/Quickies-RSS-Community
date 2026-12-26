@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Business Times",
+  "id": "business-times",
+  "feeds": [
+    {
+      "url": "https://thebusinesstimes.com/feed/",
+      "outlet": "Business Times",
+      "category": "Local",
+      "city": null,
+      "region": "Colorado",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

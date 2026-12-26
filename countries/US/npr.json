@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "NPR",
+  "id": "npr",
+  "feeds": [
+    {
+      "url": "https://feeds.npr.org/1003/rss.xml",
+      "outlet": "NPR National",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "outlet": "NPR World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "outlet": "NPR Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.npr.org/1006/rss.xml",
+      "outlet": "NPR Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.npr.org/1007/rss.xml",
+      "outlet": "NPR Science",
+      "category": "Science",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.npr.org/510355/podcast.xml",
+      "outlet": "NPR Life Kit",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://feeds.npr.org/1128/rss.xml",
+      "outlet": "NPR Health",
+      "category": "Health",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

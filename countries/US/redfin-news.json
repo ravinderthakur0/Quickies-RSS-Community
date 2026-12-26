@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Redfin News",
+  "id": "redfin-news",
+  "feeds": [
+    {
+      "url": "https://www.redfin.com/news/feed/",
+      "outlet": "Redfin News",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

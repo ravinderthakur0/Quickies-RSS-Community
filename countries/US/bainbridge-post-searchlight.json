@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Bainbridge Post-Searchlight",
+  "id": "bainbridge-post-searchlight",
+  "feeds": [
+    {
+      "url": "https://thepostsearchlight.com/feed/",
+      "outlet": "Bainbridge Post-Searchlight",
+      "category": "Local",
+      "city": null,
+      "region": "Georgia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

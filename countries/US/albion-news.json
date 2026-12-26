@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Albion News",
+  "id": "albion-news",
+  "feeds": [
+    {
+      "url": "https://www.albionnewsonline.com/rss.xml",
+      "outlet": "Albion News",
+      "category": "Local",
+      "city": null,
+      "region": "Nebraska",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

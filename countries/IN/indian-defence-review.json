@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Indian Defence Review",
+  "id": "indian-defence-review",
+  "feeds": [
+    {
+      "url": "https://www.indiandefencereview.com/feed/",
+      "outlet": "Indian Defence Review",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

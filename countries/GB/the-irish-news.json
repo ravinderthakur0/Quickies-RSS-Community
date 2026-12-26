@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "The Irish News",
+  "id": "the-irish-news",
+  "feeds": [
+    {
+      "url": "https://www.irishnews.com/arc/outboundfeeds/rss/",
+      "outlet": "The Irish News",
+      "category": "Local",
+      "city": "Belfast",
+      "region": "Northern Ireland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

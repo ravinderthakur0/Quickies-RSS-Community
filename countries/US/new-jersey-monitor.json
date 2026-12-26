@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "New Jersey Monitor",
+  "id": "new-jersey-monitor",
+  "feeds": [
+    {
+      "url": "https://newjerseymonitor.com/feed/",
+      "outlet": "New Jersey Monitor",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "New Zealand Police",
+  "id": "new-zealand-police",
+  "feeds": [
+    {
+      "url": "https://www.police.govt.nz/rss/news",
+      "outlet": "New Zealand Police",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Charlestown Patriot-Bridge",
+  "id": "charlestown-patriot-bridge",
+  "feeds": [
+    {
+      "url": "https://charlestownbridge.com/feed/",
+      "outlet": "Charlestown Patriot-Bridge",
+      "category": "Local",
+      "city": null,
+      "region": "Massachusetts",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

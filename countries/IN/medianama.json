@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "MediaNama",
+  "id": "medianama",
+  "feeds": [
+    {
+      "url": "https://www.medianama.com/feed/",
+      "outlet": "MediaNama",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Planet Rugby NZ",
+  "id": "planet-rugby-nz",
+  "feeds": [
+    {
+      "url": "https://www.planetrugby.com/feed",
+      "outlet": "Planet Rugby NZ",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

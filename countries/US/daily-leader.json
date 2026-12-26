@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Daily Leader",
+  "id": "daily-leader",
+  "feeds": [
+    {
+      "url": "https://dailyleader.com/feed/",
+      "outlet": "Daily Leader",
+      "category": "Local",
+      "city": null,
+      "region": "Mississippi",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

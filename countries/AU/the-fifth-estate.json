@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "The Fifth Estate",
+  "id": "the-fifth-estate",
+  "feeds": [
+    {
+      "url": "https://thefifthestate.com.au/feed/",
+      "outlet": "The Fifth Estate",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

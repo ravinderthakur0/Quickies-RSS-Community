@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Jamestown Press",
+  "id": "jamestown-press",
+  "feeds": [
+    {
+      "url": "https://www.jamestownpress.com/feed/",
+      "outlet": "Jamestown Press",
+      "category": "Local",
+      "city": null,
+      "region": "Rhode Island",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

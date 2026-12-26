@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "American Press",
+  "id": "american-press",
+  "feeds": [
+    {
+      "url": "https://americanpress.com/feed/",
+      "outlet": "American Press",
+      "category": "Local",
+      "city": null,
+      "region": "Louisiana",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Kentucky Lantern",
+  "id": "kentucky-lantern",
+  "feeds": [
+    {
+      "url": "https://kentuckylantern.com/feed/",
+      "outlet": "Kentucky Lantern",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Salt Lake Tribune",
+  "id": "salt-lake-tribune",
+  "feeds": [
+    {
+      "url": "https://www.sltrib.com/arc/outboundfeeds/rss/?outputType=xml",
+      "outlet": "Salt Lake Tribune",
+      "category": "Local",
+      "city": null,
+      "region": "Utah",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

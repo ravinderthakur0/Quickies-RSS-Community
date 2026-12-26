@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Nebraska Examiner",
+  "id": "nebraska-examiner",
+  "feeds": [
+    {
+      "url": "https://nebraskaexaminer.com/feed/",
+      "outlet": "Nebraska Examiner",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

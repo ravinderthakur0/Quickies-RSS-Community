@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Apalachicola Times",
+  "id": "apalachicola-times",
+  "feeds": [
+    {
+      "url": "https://franklincounty.news/feed/",
+      "outlet": "Apalachicola Times",
+      "category": "Local",
+      "city": null,
+      "region": "Florida",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

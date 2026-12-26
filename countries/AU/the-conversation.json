@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "The Conversation",
+  "id": "the-conversation",
+  "feeds": [
+    {
+      "url": "https://theconversation.com/au/articles.atom",
+      "outlet": "The Conversation AU",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://theconversation.com/au/health/articles.atom",
+      "outlet": "The Conversation AU Health",
+      "category": "Health",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://theconversation.com/au/education/articles.atom",
+      "outlet": "The Conversation AU Education",
+      "category": "Education",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

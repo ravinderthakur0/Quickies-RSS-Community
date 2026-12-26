@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Herald of Randolph",
+  "id": "herald-of-randolph",
+  "feeds": [
+    {
+      "url": "https://www.ourherald.com/feed/",
+      "outlet": "Herald of Randolph",
+      "category": "Local",
+      "city": null,
+      "region": "Vermont",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

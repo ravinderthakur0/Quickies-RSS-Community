@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Deming Headlight",
+  "id": "deming-headlight",
+  "feeds": [
+    {
+      "url": "https://www.demingheadlight.com/feed/",
+      "outlet": "Deming Headlight",
+      "category": "Local",
+      "city": null,
+      "region": "New Mexico",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

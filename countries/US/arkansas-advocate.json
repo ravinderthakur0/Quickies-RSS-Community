@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Arkansas Advocate",
+  "id": "arkansas-advocate",
+  "feeds": [
+    {
+      "url": "https://arkansasadvocate.com/feed/",
+      "outlet": "Arkansas Advocate",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Londonderry Times",
+  "id": "londonderry-times",
+  "feeds": [
+    {
+      "url": "https://londonderrytimes.net/feed/",
+      "outlet": "Londonderry Times",
+      "category": "Local",
+      "city": null,
+      "region": "New Hampshire",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Times of India",
+  "id": "times-of-india",
+  "feeds": [
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+      "outlet": "Times of India Top Stories",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
+      "outlet": "Times of India India",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "outlet": "Times of India World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms",
+      "outlet": "Times of India Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/66949542.cms",
+      "outlet": "Times of India Tech",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128672765.cms",
+      "outlet": "Times of India Science",
+      "category": "Science",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/4719148.cms",
+      "outlet": "Times of India Sports",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/54829575.cms",
+      "outlet": "Times of India Cricket",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms",
+      "outlet": "Times of India Entertainment",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/2886704.cms",
+      "outlet": "Times of India Life & Style",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3908999.cms",
+      "outlet": "Times of India Health",
+      "category": "Health",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/913168846.cms",
+      "outlet": "Times of India Education",
+      "category": "Education",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/7098551.cms",
+      "outlet": "Times of India NRI",
+      "category": "Immigration",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms",
+      "outlet": "Times of India Delhi",
+      "category": "Local",
+      "city": "New Delhi",
+      "region": "Delhi",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128838597.cms",
+      "outlet": "Times of India Mumbai",
+      "category": "Local",
+      "city": "Mumbai",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128821991.cms",
+      "outlet": "Times of India Pune",
+      "category": "Local",
+      "city": "Pune",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/442002.cms",
+      "outlet": "Times of India Nagpur",
+      "category": "Local",
+      "city": "Nagpur",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128833038.cms",
+      "outlet": "Times of India Bengaluru",
+      "category": "Local",
+      "city": "Bengaluru",
+      "region": "Karnataka",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/2950623.cms",
+      "outlet": "Times of India Chennai",
+      "category": "Local",
+      "city": "Chennai",
+      "region": "Tamil Nadu",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128816011.cms",
+      "outlet": "Times of India Hyderabad",
+      "category": "Local",
+      "city": "Hyderabad",
+      "region": "Telangana",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128830821.cms",
+      "outlet": "Times of India Kolkata",
+      "category": "Local",
+      "city": "Kolkata",
+      "region": "West Bengal",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128821153.cms",
+      "outlet": "Times of India Ahmedabad",
+      "category": "Local",
+      "city": "Ahmedabad",
+      "region": "Gujarat",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3942660.cms",
+      "outlet": "Times of India Surat",
+      "category": "Local",
+      "city": "Surat",
+      "region": "Gujarat",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3012544.cms",
+      "outlet": "Times of India Jaipur",
+      "category": "Local",
+      "city": "Jaipur",
+      "region": "Rajasthan",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128819658.cms",
+      "outlet": "Times of India Lucknow",
+      "category": "Local",
+      "city": "Lucknow",
+      "region": "Uttar Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128816762.cms",
+      "outlet": "Times of India Chandigarh",
+      "category": "Local",
+      "city": "Chandigarh",
+      "region": "Chandigarh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3942695.cms",
+      "outlet": "Times of India Bhopal",
+      "category": "Local",
+      "city": "Bhopal",
+      "region": "Madhya Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3942690.cms",
+      "outlet": "Times of India Indore",
+      "category": "Local",
+      "city": "Indore",
+      "region": "Madhya Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128817995.cms",
+      "outlet": "Times of India Patna",
+      "category": "Local",
+      "city": "Patna",
+      "region": "Bihar",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/4118215.cms",
+      "outlet": "Times of India Bhubaneswar",
+      "category": "Local",
+      "city": "Bhubaneswar",
+      "region": "Odisha",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/4118245.cms",
+      "outlet": "Times of India Guwahati",
+      "category": "Local",
+      "city": "Guwahati",
+      "region": "Assam",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3012535.cms",
+      "outlet": "Times of India Goa",
+      "category": "Local",
+      "city": "Panaji",
+      "region": "Goa",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/6547154.cms",
+      "outlet": "Times of India Gurugram",
+      "category": "Local",
+      "city": "Gurugram",
+      "region": "Haryana",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/8021716.cms",
+      "outlet": "Times of India Noida",
+      "category": "Local",
+      "city": "Noida",
+      "region": "Uttar Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3831863.cms",
+      "outlet": "Times of India Thane",
+      "category": "Local",
+      "city": "Thane",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/4118235.cms",
+      "outlet": "Times of India Bhubaneswar",
+      "category": "Local",
+      "city": "Bhubaneswar",
+      "region": "Odisha",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3947060.cms",
+      "outlet": "Times of India Prayagraj",
+      "category": "Local",
+      "city": "Prayagraj",
+      "region": "Uttar Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3947067.cms",
+      "outlet": "Times of India Kanpur",
+      "category": "Local",
+      "city": "Kanpur",
+      "region": "Uttar Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3947071.cms",
+      "outlet": "Times of India Varanasi",
+      "category": "Local",
+      "city": "Varanasi",
+      "region": "Uttar Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3947051.cms",
+      "outlet": "Times of India Ludhiana",
+      "category": "Local",
+      "city": "Ludhiana",
+      "region": "Punjab",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/7503091.cms",
+      "outlet": "Times of India Coimbatore",
+      "category": "Local",
+      "city": "Coimbatore",
+      "region": "Tamil Nadu",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/878156304.cms",
+      "outlet": "Times of India Thiruvananthapuram",
+      "category": "Local",
+      "city": "Thiruvananthapuram",
+      "region": "Kerala",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3942693.cms",
+      "outlet": "Times of India Mysuru",
+      "category": "Local",
+      "city": "Mysuru",
+      "region": "Karnataka",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/3942663.cms",
+      "outlet": "Times of India Rajkot",
+      "category": "Local",
+      "city": "Rajkot",
+      "region": "Gujarat",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/2647163.cms",
+      "outlet": "Times of India Environment",
+      "category": "Environment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/74317216.cms",
+      "outlet": "Times of India Auto",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/65857041.cms",
+      "outlet": "Times of India Astrology",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Florida Phoenix",
+  "id": "florida-phoenix",
+  "feeds": [
+    {
+      "url": "https://floridaphoenix.com/feed/",
+      "outlet": "Florida Phoenix",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

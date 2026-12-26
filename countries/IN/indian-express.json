@@ -1,0 +1,845 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Indian Express",
+  "id": "indian-express",
+  "feeds": [
+    {
+      "url": "https://indianexpress.com/feed/",
+      "outlet": "Indian Express",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/india/feed/",
+      "outlet": "Indian Express India",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/world/feed/",
+      "outlet": "Indian Express World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/political-pulse/feed/",
+      "outlet": "Indian Express Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/technology/feed/",
+      "outlet": "Indian Express Technology",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/sports/feed/",
+      "outlet": "Indian Express Sports",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/entertainment/feed/",
+      "outlet": "Indian Express Entertainment",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/lifestyle/feed/",
+      "outlet": "Indian Express Lifestyle",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/lifestyle/health/feed/",
+      "outlet": "Indian Express Health",
+      "category": "Health",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/opinion/feed/",
+      "outlet": "Indian Express Opinion",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/education/feed/",
+      "outlet": "Indian Express Education",
+      "category": "Education",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/delhi/feed/",
+      "outlet": "Indian Express Delhi",
+      "category": "Local",
+      "city": "New Delhi",
+      "region": "Delhi",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/mumbai/feed/",
+      "outlet": "Indian Express Mumbai",
+      "category": "Local",
+      "city": "Mumbai",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/pune/feed/",
+      "outlet": "Indian Express Pune",
+      "category": "Local",
+      "city": "Pune",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/bangalore/feed/",
+      "outlet": "Indian Express Bengaluru",
+      "category": "Local",
+      "city": "Bengaluru",
+      "region": "Karnataka",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/kolkata/feed/",
+      "outlet": "Indian Express Kolkata",
+      "category": "Local",
+      "city": "Kolkata",
+      "region": "West Bengal",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/ahmedabad/feed/",
+      "outlet": "Indian Express Ahmedabad",
+      "category": "Local",
+      "city": "Ahmedabad",
+      "region": "Gujarat",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/lucknow/feed/",
+      "outlet": "Indian Express Lucknow",
+      "category": "Local",
+      "city": "Lucknow",
+      "region": "Uttar Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/chandigarh/feed/",
+      "outlet": "Indian Express Chandigarh",
+      "category": "Local",
+      "city": "Chandigarh",
+      "region": "Chandigarh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/amritsar/feed/",
+      "outlet": "Indian Express Amritsar",
+      "category": "Local",
+      "city": "Amritsar",
+      "region": "Punjab",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/baroda/feed/",
+      "outlet": "Indian Express Vadodara",
+      "category": "Local",
+      "city": "Vadodara",
+      "region": "Gujarat",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/bhopal/feed/",
+      "outlet": "Indian Express Bhopal",
+      "category": "Local",
+      "city": "Bhopal",
+      "region": "Madhya Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/bhubaneswar/feed/",
+      "outlet": "Indian Express Bhubaneswar",
+      "category": "Local",
+      "city": "Bhubaneswar",
+      "region": "Odisha",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/chennai/feed/",
+      "outlet": "Indian Express Chennai",
+      "category": "Local",
+      "city": "Chennai",
+      "region": "Tamil Nadu",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/hyderabad/feed/",
+      "outlet": "Indian Express Hyderabad",
+      "category": "Local",
+      "city": "Hyderabad",
+      "region": "Telangana",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/jaipur/feed/",
+      "outlet": "Indian Express Jaipur",
+      "category": "Local",
+      "city": "Jaipur",
+      "region": "Rajasthan",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/jalandhar/feed/",
+      "outlet": "Indian Express Jalandhar",
+      "category": "Local",
+      "city": "Jalandhar",
+      "region": "Punjab",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/jammu/feed/",
+      "outlet": "Indian Express Jammu",
+      "category": "Local",
+      "city": "Jammu",
+      "region": "Jammu and Kashmir",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/ludhiana/feed/",
+      "outlet": "Indian Express Ludhiana",
+      "category": "Local",
+      "city": "Ludhiana",
+      "region": "Punjab",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/mangaluru/feed/",
+      "outlet": "Indian Express Mangaluru",
+      "category": "Local",
+      "city": "Mangaluru",
+      "region": "Karnataka",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/mysuru/feed/",
+      "outlet": "Indian Express Mysuru",
+      "category": "Local",
+      "city": "Mysuru",
+      "region": "Karnataka",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/nagpur/feed/",
+      "outlet": "Indian Express Nagpur",
+      "category": "Local",
+      "city": "Nagpur",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/nashik/feed/",
+      "outlet": "Indian Express Nashik",
+      "category": "Local",
+      "city": "Nashik",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/cities/navi-mumbai/feed/",
+      "outlet": "Indian Express Navi Mumbai",
+      "category": "Local",
+      "city": "Navi Mumbai",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/north-east-india/arunachal-pradesh/feed/",
+      "outlet": "Indian Express Arunachal Pradesh",
+      "category": "Local",
+      "city": null,
+      "region": "Arunachal Pradesh",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/north-east-india/assam/feed/",
+      "outlet": "Indian Express Assam",
+      "category": "Local",
+      "city": null,
+      "region": "Assam",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/north-east-india/manipur/feed/",
+      "outlet": "Indian Express Manipur",
+      "category": "Local",
+      "city": null,
+      "region": "Manipur",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/north-east-india/meghalaya/feed/",
+      "outlet": "Indian Express Meghalaya",
+      "category": "Local",
+      "city": null,
+      "region": "Meghalaya",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/north-east-india/mizoram/feed/",
+      "outlet": "Indian Express Mizoram",
+      "category": "Local",
+      "city": null,
+      "region": "Mizoram",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/north-east-india/nagaland/feed/",
+      "outlet": "Indian Express Nagaland",
+      "category": "Local",
+      "city": null,
+      "region": "Nagaland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/india/kerala/feed/",
+      "outlet": "Indian Express Kerala",
+      "category": "Local",
+      "city": null,
+      "region": "Kerala",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/business/feed/",
+      "outlet": "Indian Express Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/business/aviation/feed/",
+      "outlet": "Indian Express Aviation",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/business/banking-and-finance/feed/",
+      "outlet": "Indian Express Banking And Finance",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/business/budget/feed/",
+      "outlet": "Indian Express Budget",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/business/commodities/feed/",
+      "outlet": "Indian Express Commodities",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/business/companies/feed/",
+      "outlet": "Indian Express Companies",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/business/economy/feed/",
+      "outlet": "Indian Express Economy",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/business/market/feed/",
+      "outlet": "Indian Express Market",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/insurance/feed/",
+      "outlet": "Indian Express Insurance",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/sports/asian-games/feed/",
+      "outlet": "Indian Express Asian Games",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/sports/badminton/feed/",
+      "outlet": "Indian Express Badminton",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/sports/basketball/feed/",
+      "outlet": "Indian Express Basketball",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/sports/chess/feed/",
+      "outlet": "Indian Express Chess",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/sports/commonwealth-games/feed/",
+      "outlet": "Indian Express Commonwealth Games",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/sports/cricket/feed/",
+      "outlet": "Indian Express Cricket",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/sports/cricket-world-cup/feed/",
+      "outlet": "Indian Express Cricket World Cup",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/sports/ipl/feed/",
+      "outlet": "Indian Express Ipl",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/sports/motor-sport/feed/",
+      "outlet": "Indian Express Motor Sport",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/technology/artificial-intelligence/feed/",
+      "outlet": "Indian Express Artificial Intelligence",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/technology/laptops/feed/",
+      "outlet": "Indian Express Laptops",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/technology/mobile-tabs/feed/",
+      "outlet": "Indian Express Mobile Tabs",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/education/exams/feed/",
+      "outlet": "Indian Express Exams",
+      "category": "Education",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/jobs/feed/",
+      "outlet": "Indian Express Jobs",
+      "category": "Education",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/jobs/bank-jobs/feed/",
+      "outlet": "Indian Express Bank Jobs",
+      "category": "Education",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/jobs/defence-jobs/feed/",
+      "outlet": "Indian Express Defence Jobs",
+      "category": "Education",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/entertainment/bigg-boss/feed/",
+      "outlet": "Indian Express Bigg Boss",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/entertainment/bollywood/feed/",
+      "outlet": "Indian Express Bollywood",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/entertainment/bollywood/box-office-collection/feed/",
+      "outlet": "Indian Express Box Office Collection",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/entertainment/malayalam/feed/",
+      "outlet": "Indian Express Malayalam",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/entertainment/movie-review/feed/",
+      "outlet": "Indian Express Movie Review",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/lifestyle/art-and-culture/feed/",
+      "outlet": "Indian Express Art And Culture",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/lifestyle/fashion/feed/",
+      "outlet": "Indian Express Fashion",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/lifestyle/feelings/feed/",
+      "outlet": "Indian Express Feelings",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/lifestyle/destination-of-the-week/feed/",
+      "outlet": "Indian Express Destination Of The Week",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/books-and-literature/feed/",
+      "outlet": "Indian Express Books And Literature",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/opinion/columns/feed/",
+      "outlet": "Indian Express Columns",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/opinion/editorials/feed/",
+      "outlet": "Indian Express Editorials",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/opinion/40-years-ago/feed/",
+      "outlet": "Indian Express 40 Years Ago",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/idea-exchange/feed/",
+      "outlet": "Indian Express Idea Exchange",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/explained/feed/",
+      "outlet": "Indian Express Explained",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/explained/everyday-explainers/feed/",
+      "outlet": "Indian Express Everyday Explainers",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/explained/explained-law/feed/",
+      "outlet": "Indian Express Explained Law",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/express-exclusive/feed/",
+      "outlet": "Indian Express Express Exclusive",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/long-reads/feed/",
+      "outlet": "Indian Express Long Reads",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/live-news/feed/",
+      "outlet": "Indian Express Live News",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/news-briefs/feed/",
+      "outlet": "Indian Express News Briefs",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/news-today/feed/",
+      "outlet": "Indian Express News Today",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/world/climate-change/feed/",
+      "outlet": "Indian Express Climate Change",
+      "category": "Environment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/explained/explained-climate/feed/",
+      "outlet": "Indian Express Explained Climate",
+      "category": "Environment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/explained/explained-health/feed/",
+      "outlet": "Indian Express Explained Health",
+      "category": "Health",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/section/explained/explained-sci-tech/feed/",
+      "outlet": "Indian Express Explained Sci Tech",
+      "category": "Science",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://indianexpress.com/elections/feed/",
+      "outlet": "Indian Express Elections",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

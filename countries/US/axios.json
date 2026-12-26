@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Axios",
+  "id": "axios",
+  "feeds": [
+    {
+      "url": "https://api.axios.com/feed/",
+      "outlet": "Axios",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

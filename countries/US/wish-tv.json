@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "WISH-TV",
+  "id": "wish-tv",
+  "feeds": [
+    {
+      "url": "https://www.wishtv.com/feed/",
+      "outlet": "WISH-TV",
+      "category": "Local",
+      "city": null,
+      "region": "Indiana",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Rural News Group",
+  "id": "rural-news-group",
+  "feeds": [
+    {
+      "url": "https://www.ruralnewsgroup.co.nz/feed/",
+      "outlet": "Rural News Group",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

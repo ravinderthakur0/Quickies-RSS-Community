@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Athens News Courier",
+  "id": "athens-news-courier",
+  "feeds": [
+    {
+      "url": "https://enewscourier.com/feed/",
+      "outlet": "Athens News Courier",
+      "category": "Local",
+      "city": null,
+      "region": "Alabama",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

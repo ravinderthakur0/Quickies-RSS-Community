@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Bakersfield Californian",
+  "id": "bakersfield-californian",
+  "feeds": [
+    {
+      "url": "https://www.bakersfield.com/search/?q=&s=start_time&sd=desc&c%5B%5D=columnists*,entertainment*,news*,opinion*,sports*&t=article,collection,video&f=rss&ips=640",
+      "outlet": "Bakersfield Californian",
+      "category": "Local",
+      "city": null,
+      "region": "California",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

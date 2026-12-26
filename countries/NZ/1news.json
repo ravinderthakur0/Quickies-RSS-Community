@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "1News",
+  "id": "1news",
+  "feeds": [
+    {
+      "url": "https://www.1news.co.nz/arc/outboundfeeds/rss/",
+      "outlet": "1News",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

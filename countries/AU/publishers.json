@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "name": "Australia",
+  "publishers": [
+    {
+      "id": "abc-news",
+      "name": "ABC News",
+      "feedCount": 14,
+      "file": "countries/AU/abc-news.json"
+    },
+    {
+      "id": "bendigo-advertiser",
+      "name": "Bendigo Advertiser",
+      "feedCount": 1,
+      "file": "countries/AU/bendigo-advertiser.json"
+    },
+    {
+      "id": "brisbane-times",
+      "name": "Brisbane Times",
+      "feedCount": 4,
+      "file": "countries/AU/brisbane-times.json"
+    },
+    {
+      "id": "business-news-wa",
+      "name": "Business News WA",
+      "feedCount": 1,
+      "file": "countries/AU/business-news-wa.json"
+    },
+    {
+      "id": "byron-shire-echo",
+      "name": "Byron Shire Echo",
+      "feedCount": 1,
+      "file": "countries/AU/byron-shire-echo.json"
+    },
+    {
+      "id": "concrete-playground",
+      "name": "Concrete Playground",
+      "feedCount": 1,
+      "file": "countries/AU/concrete-playground.json"
+    },
+    {
+      "id": "crikey",
+      "name": "Crikey",
+      "feedCount": 1,
+      "file": "countries/AU/crikey.json"
+    },
+    {
+      "id": "croakey",
+      "name": "Croakey",
+      "feedCount": 1,
+      "file": "countries/AU/croakey.json"
+    },
+    {
+      "id": "illawarra-mercury",
+      "name": "Illawarra Mercury",
+      "feedCount": 1,
+      "file": "countries/AU/illawarra-mercury.json"
+    },
+    {
+      "id": "newcastle-herald",
+      "name": "Newcastle Herald",
+      "feedCount": 1,
+      "file": "countries/AU/newcastle-herald.json"
+    },
+    {
+      "id": "pearls-and-irritations",
+      "name": "Pearls and Irritations",
+      "feedCount": 1,
+      "file": "countries/AU/pearls-and-irritations.json"
+    },
+    {
+      "id": "pedestrian-tv",
+      "name": "Pedestrian.tv",
+      "feedCount": 1,
+      "file": "countries/AU/pedestrian-tv.json"
+    },
+    {
+      "id": "perthnow",
+      "name": "PerthNow",
+      "feedCount": 1,
+      "file": "countries/AU/perthnow.json"
+    },
+    {
+      "id": "riotact",
+      "name": "RiotACT",
+      "feedCount": 1,
+      "file": "countries/AU/riotact.json"
+    },
+    {
+      "id": "sbs-news",
+      "name": "SBS News",
+      "feedCount": 3,
+      "file": "countries/AU/sbs-news.json"
+    },
+    {
+      "id": "smartcompany",
+      "name": "SmartCompany",
+      "feedCount": 1,
+      "file": "countries/AU/smartcompany.json"
+    },
+    {
+      "id": "south-western-times",
+      "name": "South Western Times",
+      "feedCount": 1,
+      "file": "countries/AU/south-western-times.json"
+    },
+    {
+      "id": "startup-daily",
+      "name": "Startup Daily",
+      "feedCount": 1,
+      "file": "countries/AU/startup-daily.json"
+    },
+    {
+      "id": "tasmanian-times",
+      "name": "Tasmanian Times",
+      "feedCount": 1,
+      "file": "countries/AU/tasmanian-times.json"
+    },
+    {
+      "id": "the-advocate",
+      "name": "The Advocate",
+      "feedCount": 1,
+      "file": "countries/AU/the-advocate.json"
+    },
+    {
+      "id": "the-age",
+      "name": "The Age",
+      "feedCount": 9,
+      "file": "countries/AU/the-age.json"
+    },
+    {
+      "id": "the-border-watch",
+      "name": "The Border Watch",
+      "feedCount": 1,
+      "file": "countries/AU/the-border-watch.json"
+    },
+    {
+      "id": "the-canberra-times",
+      "name": "The Canberra Times",
+      "feedCount": 1,
+      "file": "countries/AU/the-canberra-times.json"
+    },
+    {
+      "id": "the-conversation",
+      "name": "The Conversation",
+      "feedCount": 3,
+      "file": "countries/AU/the-conversation.json"
+    },
+    {
+      "id": "the-courier-ballarat",
+      "name": "The Courier Ballarat",
+      "feedCount": 1,
+      "file": "countries/AU/the-courier-ballarat.json"
+    },
+    {
+      "id": "the-examiner",
+      "name": "The Examiner",
+      "feedCount": 1,
+      "file": "countries/AU/the-examiner.json"
+    },
+    {
+      "id": "the-fifth-estate",
+      "name": "The Fifth Estate",
+      "feedCount": 1,
+      "file": "countries/AU/the-fifth-estate.json"
+    },
+    {
+      "id": "the-mandarin",
+      "name": "The Mandarin",
+      "feedCount": 1,
+      "file": "countries/AU/the-mandarin.json"
+    },
+    {
+      "id": "the-standard-warrnambool",
+      "name": "The Standard Warrnambool",
+      "feedCount": 1,
+      "file": "countries/AU/the-standard-warrnambool.json"
+    },
+    {
+      "id": "the-sydney-morning-herald",
+      "name": "The Sydney Morning Herald",
+      "feedCount": 10,
+      "file": "countries/AU/the-sydney-morning-herald.json"
+    },
+    {
+      "id": "the-west-australian",
+      "name": "The West Australian",
+      "feedCount": 1,
+      "file": "countries/AU/the-west-australian.json"
+    },
+    {
+      "id": "watoday",
+      "name": "WAtoday",
+      "feedCount": 3,
+      "file": "countries/AU/watoday.json"
+    },
+    {
+      "id": "zdnet-australia",
+      "name": "ZDNet Australia",
+      "feedCount": 1,
+      "file": "countries/AU/zdnet-australia.json"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Eureka Sentinel",
+  "id": "eureka-sentinel",
+  "feeds": [
+    {
+      "url": "https://eurekasentinel.com/feed/",
+      "outlet": "Eureka Sentinel",
+      "category": "Local",
+      "city": null,
+      "region": "Nevada",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

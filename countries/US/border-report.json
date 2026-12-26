@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Border Report",
+  "id": "border-report",
+  "feeds": [
+    {
+      "url": "https://www.borderreport.com/feed/",
+      "outlet": "Border Report",
+      "category": "Immigration",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

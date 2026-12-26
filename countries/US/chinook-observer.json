@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Chinook Observer",
+  "id": "chinook-observer",
+  "feeds": [
+    {
+      "url": "https://chinookobserver.com/feed/",
+      "outlet": "Chinook Observer",
+      "category": "Local",
+      "city": null,
+      "region": "Washington",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

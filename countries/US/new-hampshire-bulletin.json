@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "New Hampshire Bulletin",
+  "id": "new-hampshire-bulletin",
+  "feeds": [
+    {
+      "url": "https://newhampshirebulletin.com/feed/",
+      "outlet": "New Hampshire Bulletin",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

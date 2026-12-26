@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Crittenden Press",
+  "id": "crittenden-press",
+  "feeds": [
+    {
+      "url": "https://crittendenpress.blogspot.com/feeds/posts/default",
+      "outlet": "Crittenden Press",
+      "category": "Local",
+      "city": null,
+      "region": "Kentucky",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

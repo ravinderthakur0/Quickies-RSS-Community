@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Bendigo Advertiser",
+  "id": "bendigo-advertiser",
+  "feeds": [
+    {
+      "url": "https://www.bendigoadvertiser.com.au/rss.xml",
+      "outlet": "Bendigo Advertiser",
+      "category": "Local",
+      "city": "Bendigo",
+      "region": "Victoria",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

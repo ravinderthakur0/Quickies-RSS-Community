@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "NZ Manufacturer",
+  "id": "nz-manufacturer",
+  "feeds": [
+    {
+      "url": "https://nzmanufacturer.co.nz/feed/",
+      "outlet": "NZ Manufacturer",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

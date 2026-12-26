@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "Journal Métro",
+  "id": "journal-m-tro",
+  "feeds": [
+    {
+      "url": "https://journalmetro.com/feed/",
+      "outlet": "Journal Métro",
+      "category": "Local",
+      "city": null,
+      "region": "Quebec",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Business News WA",
+  "id": "business-news-wa",
+  "feeds": [
+    {
+      "url": "https://www.businessnews.com.au/rssfeed/latest.rss",
+      "outlet": "Business News WA",
+      "category": "Local",
+      "city": "Perth",
+      "region": "Western Australia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Bend Weekly",
+  "id": "bend-weekly",
+  "feeds": [
+    {
+      "url": "https://www.bendweekly.com/feed",
+      "outlet": "Bend Weekly",
+      "category": "Local",
+      "city": null,
+      "region": "Oregon",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

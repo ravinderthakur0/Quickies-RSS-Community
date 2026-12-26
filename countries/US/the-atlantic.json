@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "The Atlantic",
+  "id": "the-atlantic",
+  "feeds": [
+    {
+      "url": "https://www.theatlantic.com/feed/all/",
+      "outlet": "The Atlantic",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

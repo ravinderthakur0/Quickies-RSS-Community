@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Dainik Bhaskar Hindi",
+  "id": "dainik-bhaskar-hindi",
+  "feeds": [
+    {
+      "url": "https://www.bhaskar.com/rss-v1--category-1061.xml",
+      "outlet": "Dainik Bhaskar Hindi",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "CTNow",
+  "id": "ctnow",
+  "feeds": [
+    {
+      "url": "https://www.courant.com/tag/ctnow/feed/",
+      "outlet": "CTNow",
+      "category": "Local",
+      "city": null,
+      "region": "Connecticut",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

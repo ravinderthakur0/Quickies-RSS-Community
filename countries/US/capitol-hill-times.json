@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Capitol Hill Times",
+  "id": "capitol-hill-times",
+  "feeds": [
+    {
+      "url": "https://www.capitolhilltimes.com/feed/",
+      "outlet": "Capitol Hill Times",
+      "category": "Local",
+      "city": null,
+      "region": "Washington",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

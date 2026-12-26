@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Daily Republic",
+  "id": "daily-republic",
+  "feeds": [
+    {
+      "url": "https://www.mitchellrepublic.com/index.rss",
+      "outlet": "Daily Republic",
+      "category": "Local",
+      "city": null,
+      "region": "South Dakota",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

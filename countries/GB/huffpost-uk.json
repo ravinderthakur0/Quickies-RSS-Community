@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "HuffPost UK",
+  "id": "huffpost-uk",
+  "feeds": [
+    {
+      "url": "https://www.huffingtonpost.co.uk/feeds/index.xml",
+      "outlet": "HuffPost UK",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "STOREYS",
+  "id": "storeys",
+  "feeds": [
+    {
+      "url": "https://storeys.com/feed/",
+      "outlet": "STOREYS",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

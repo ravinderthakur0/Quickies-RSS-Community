@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Citizen Tribune",
+  "id": "citizen-tribune",
+  "feeds": [
+    {
+      "url": "https://www.citizentribune.com/feed/",
+      "outlet": "Citizen Tribune",
+      "category": "Local",
+      "city": null,
+      "region": "Tennessee",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

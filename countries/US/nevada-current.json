@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Nevada Current",
+  "id": "nevada-current",
+  "feeds": [
+    {
+      "url": "https://nevadacurrent.com/feed/",
+      "outlet": "Nevada Current",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

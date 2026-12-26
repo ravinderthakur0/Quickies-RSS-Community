@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Balita",
+  "id": "balita",
+  "feeds": [
+    {
+      "url": "https://balita.com/feed/",
+      "outlet": "Balita",
+      "category": "Local",
+      "city": null,
+      "region": "California",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "CalMatters",
+  "id": "calmatters",
+  "feeds": [
+    {
+      "url": "https://calmatters.org/feed/",
+      "outlet": "CalMatters",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

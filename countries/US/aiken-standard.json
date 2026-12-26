@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Aiken Standard",
+  "id": "aiken-standard",
+  "feeds": [
+    {
+      "url": "https://www.postandcourier.com/search/?f=rss&t=article&c=aikenstandard&l=50&s=start_time&sd=desc",
+      "outlet": "Aiken Standard",
+      "category": "Local",
+      "city": null,
+      "region": "South Carolina",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

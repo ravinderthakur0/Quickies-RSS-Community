@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Bay of Plenty Times",
+  "id": "bay-of-plenty-times",
+  "feeds": [
+    {
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/bay-of-plenty-times/?outputType=xml",
+      "outlet": "Bay of Plenty Times",
+      "category": "Local",
+      "city": "Tauranga",
+      "region": "Bay of Plenty",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

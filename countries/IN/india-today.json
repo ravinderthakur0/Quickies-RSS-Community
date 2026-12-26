@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "India Today",
+  "id": "india-today",
+  "feeds": [
+    {
+      "url": "https://www.indiatoday.in/rss/home",
+      "outlet": "India Today",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.indiatoday.in/rss/1206578",
+      "outlet": "India Today Nation",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.indiatoday.in/rss/1206577",
+      "outlet": "India Today World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.indiatoday.in/rss/1206514",
+      "outlet": "India Today Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

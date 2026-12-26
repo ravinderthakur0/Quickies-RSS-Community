@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Oregon Capital Chronicle",
+  "id": "oregon-capital-chronicle",
+  "feeds": [
+    {
+      "url": "https://oregoncapitalchronicle.com/feed/",
+      "outlet": "Oregon Capital Chronicle",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

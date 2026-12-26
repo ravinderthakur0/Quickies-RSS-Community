@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Mid-Day Mumbai",
+  "id": "mid-day-mumbai",
+  "feeds": [
+    {
+      "url": "https://www.mid-day.com/Resources/midday/rss/mumbai-news.xml",
+      "outlet": "Mid-Day Mumbai",
+      "category": "Local",
+      "city": "Mumbai",
+      "region": "Maharashtra",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

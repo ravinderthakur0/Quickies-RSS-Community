@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "CBC News",
+  "id": "cbc-news",
+  "feeds": [
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-topstories",
+      "outlet": "CBC News",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada",
+      "outlet": "CBC News",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-world",
+      "outlet": "CBC News",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-politics",
+      "outlet": "CBC News",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-business",
+      "outlet": "CBC News",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-technology",
+      "outlet": "CBC News",
+      "category": "Tech",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-health",
+      "outlet": "CBC News",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-arts",
+      "outlet": "CBC News",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-Indigenous",
+      "outlet": "CBC News",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-sports",
+      "outlet": "CBC News",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-sports-nhl",
+      "outlet": "CBC News",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-sports-olympics",
+      "outlet": "CBC News",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-sports-soccer",
+      "outlet": "CBC News",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-calgary",
+      "outlet": "CBC News Calgary",
+      "category": "Local",
+      "city": null,
+      "region": "Alberta",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-edmonton",
+      "outlet": "CBC News Edmonton",
+      "category": "Local",
+      "city": null,
+      "region": "Alberta",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-britishcolumbia",
+      "outlet": "CBC News British Columbia",
+      "category": "Local",
+      "city": null,
+      "region": "British Columbia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-kamloops",
+      "outlet": "CBC News Kamloops",
+      "category": "Local",
+      "city": "Kamloops",
+      "region": "British Columbia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-manitoba",
+      "outlet": "CBC News Manitoba",
+      "category": "Local",
+      "city": null,
+      "region": "Manitoba",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-newbrunswick",
+      "outlet": "CBC News New Brunswick",
+      "category": "Local",
+      "city": null,
+      "region": "New Brunswick",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-newfoundland",
+      "outlet": "CBC News Newfoundland and Labrador",
+      "category": "Local",
+      "city": null,
+      "region": "Newfoundland and Labrador",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-north",
+      "outlet": "CBC News North",
+      "category": "Local",
+      "city": null,
+      "region": "Northwest Territories",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-novascotia",
+      "outlet": "CBC News Nova Scotia",
+      "category": "Local",
+      "city": null,
+      "region": "Nova Scotia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-ottawa",
+      "outlet": "CBC News Ottawa",
+      "category": "Local",
+      "city": null,
+      "region": "Ontario",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
+      "outlet": "CBC News Toronto",
+      "category": "Local",
+      "city": null,
+      "region": "Ontario",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-hamiltonnews",
+      "outlet": "CBC News Hamilton",
+      "category": "Local",
+      "city": "Hamilton",
+      "region": "Ontario",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-kitchenerwaterloo",
+      "outlet": "CBC News Kitchener-Waterloo",
+      "category": "Local",
+      "city": "Kitchener-Waterloo",
+      "region": "Ontario",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-london",
+      "outlet": "CBC News London",
+      "category": "Local",
+      "city": "London",
+      "region": "Ontario",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-pei",
+      "outlet": "CBC News Prince Edward Island",
+      "category": "Local",
+      "city": null,
+      "region": "Prince Edward Island",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-montreal",
+      "outlet": "CBC News Montreal",
+      "category": "Local",
+      "city": null,
+      "region": "Quebec",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-saskatchewan",
+      "outlet": "CBC News Saskatchewan",
+      "category": "Local",
+      "city": null,
+      "region": "Saskatchewan",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.cbc.ca/webfeed/rss/rss-canada-saskatoon",
+      "outlet": "CBC News Saskatoon",
+      "category": "Local",
+      "city": null,
+      "region": "Saskatchewan",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

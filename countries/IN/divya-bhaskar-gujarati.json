@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Divya Bhaskar Gujarati",
+  "id": "divya-bhaskar-gujarati",
+  "feeds": [
+    {
+      "url": "https://divyabhaskar.co.in/rss-v1--category-969.xml",
+      "outlet": "Divya Bhaskar Gujarati",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Santa Fe Reporter",
+  "id": "santa-fe-reporter",
+  "feeds": [
+    {
+      "url": "https://sfreporter.com/api/rss/content.rss",
+      "outlet": "Santa Fe Reporter",
+      "category": "Local",
+      "city": null,
+      "region": "New Mexico",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

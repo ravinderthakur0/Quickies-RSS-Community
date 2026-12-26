@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Anna Maria Island Sun",
+  "id": "anna-maria-island-sun",
+  "feeds": [
+    {
+      "url": "https://amisun.com/feed/",
+      "outlet": "Anna Maria Island Sun",
+      "category": "Local",
+      "city": null,
+      "region": "Florida",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

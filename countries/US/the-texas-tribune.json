@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "The Texas Tribune",
+  "id": "the-texas-tribune",
+  "feeds": [
+    {
+      "url": "https://www.texastribune.org/feeds/main/",
+      "outlet": "The Texas Tribune",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

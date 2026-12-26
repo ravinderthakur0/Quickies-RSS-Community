@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Intertown Record",
+  "id": "intertown-record",
+  "feeds": [
+    {
+      "url": "https://www.intertownrecord.com/blog-feed.xml",
+      "outlet": "Intertown Record",
+      "category": "Local",
+      "city": null,
+      "region": "New Hampshire",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Faulk County Record",
+  "id": "faulk-county-record",
+  "feeds": [
+    {
+      "url": "https://www.faulkcountyrecord.com/feed/",
+      "outlet": "Faulk County Record",
+      "category": "Local",
+      "city": null,
+      "region": "South Dakota",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

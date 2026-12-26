@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Newport This Week",
+  "id": "newport-this-week",
+  "feeds": [
+    {
+      "url": "https://www.newportthisweek.com/feed/",
+      "outlet": "Newport This Week",
+      "category": "Local",
+      "city": null,
+      "region": "Rhode Island",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

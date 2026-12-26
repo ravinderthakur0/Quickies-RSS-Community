@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Deadline",
+  "id": "deadline",
+  "feeds": [
+    {
+      "url": "https://deadline.com/feed/",
+      "outlet": "Deadline",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

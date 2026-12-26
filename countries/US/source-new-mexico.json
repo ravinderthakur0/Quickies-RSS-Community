@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Source New Mexico",
+  "id": "source-new-mexico",
+  "feeds": [
+    {
+      "url": "https://sourcenm.com/feed/",
+      "outlet": "Source New Mexico",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

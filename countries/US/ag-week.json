@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Ag Week",
+  "id": "ag-week",
+  "feeds": [
+    {
+      "url": "https://www.agweek.com/index.rss",
+      "outlet": "Ag Week",
+      "category": "Local",
+      "city": null,
+      "region": "North Dakota",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Rocket-Courier",
+  "id": "rocket-courier",
+  "feeds": [
+    {
+      "url": "https://www.rocket-courier.com/feed/",
+      "outlet": "Rocket-Courier",
+      "category": "Local",
+      "city": null,
+      "region": "Pennsylvania",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

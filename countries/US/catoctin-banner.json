@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Catoctin Banner",
+  "id": "catoctin-banner",
+  "feeds": [
+    {
+      "url": "https://thecatoctinbanner.com/feed/",
+      "outlet": "Catoctin Banner",
+      "category": "Local",
+      "city": null,
+      "region": "Maryland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

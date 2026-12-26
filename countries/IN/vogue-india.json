@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Vogue India",
+  "id": "vogue-india",
+  "feeds": [
+    {
+      "url": "https://www.vogue.in/feed/rss",
+      "outlet": "Vogue India",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+name: "Report a feed problem"
+description: "Report a broken, incorrect or duplicate feed"
+title: "[Report] "
+body:
+  - type: input
+    id: publisher
+    attributes:
+      label: Publisher and country
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Feed URL or repository file
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: "Describe what is wrong and how to reproduce or verify it."
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public submission
+      options:
+        - label: I understand that this report is public and have not included private information or credentials.
+          required: true

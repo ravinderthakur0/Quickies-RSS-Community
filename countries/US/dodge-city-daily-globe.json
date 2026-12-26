@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Dodge City Daily Globe",
+  "id": "dodge-city-daily-globe",
+  "feeds": [
+    {
+      "url": "https://www.dodgeglobe.com/feed/",
+      "outlet": "Dodge City Daily Globe",
+      "category": "Local",
+      "city": null,
+      "region": "Kansas",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

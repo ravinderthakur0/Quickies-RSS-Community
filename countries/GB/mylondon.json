@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "MyLondon",
+  "id": "mylondon",
+  "feeds": [
+    {
+      "url": "https://www.mylondon.news/?service=rss",
+      "outlet": "MyLondon",
+      "category": "Local",
+      "city": "London",
+      "region": "England",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

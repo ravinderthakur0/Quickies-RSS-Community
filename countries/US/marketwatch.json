@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "MarketWatch",
+  "id": "marketwatch",
+  "feeds": [
+    {
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+      "outlet": "MarketWatch Top Stories",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

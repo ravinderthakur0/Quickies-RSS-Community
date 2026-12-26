@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Novara Media",
+  "id": "novara-media",
+  "feeds": [
+    {
+      "url": "https://novaramedia.com/feed/",
+      "outlet": "Novara Media",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

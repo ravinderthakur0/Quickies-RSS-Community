@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "The Age",
+  "id": "the-age",
+  "feeds": [
+    {
+      "url": "https://www.theage.com.au/rss/feed.xml",
+      "outlet": "The Age",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theage.com.au/rss/national.xml",
+      "outlet": "The Age National",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theage.com.au/rss/world.xml",
+      "outlet": "The Age World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theage.com.au/rss/politics/federal.xml",
+      "outlet": "The Age Politics",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theage.com.au/rss/business.xml",
+      "outlet": "The Age Business",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theage.com.au/rss/sport.xml",
+      "outlet": "The Age Sport",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theage.com.au/rss/lifestyle.xml",
+      "outlet": "The Age Lifestyle",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theage.com.au/rss/property.xml",
+      "outlet": "The Age Property",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.theage.com.au/rss/national/victoria.xml",
+      "outlet": "The Age Victoria",
+      "category": "Local",
+      "city": "Melbourne",
+      "region": "Victoria",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

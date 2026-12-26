@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Bellefontaine Examiner",
+  "id": "bellefontaine-examiner",
+  "feeds": [
+    {
+      "url": "https://www.examiner.org/feed/",
+      "outlet": "Bellefontaine Examiner",
+      "category": "Local",
+      "city": null,
+      "region": "Ohio",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

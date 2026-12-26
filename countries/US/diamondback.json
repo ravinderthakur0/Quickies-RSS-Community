@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Diamondback",
+  "id": "diamondback",
+  "feeds": [
+    {
+      "url": "https://dbknews.com/feed/",
+      "outlet": "Diamondback",
+      "category": "Local",
+      "city": null,
+      "region": "Maryland",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

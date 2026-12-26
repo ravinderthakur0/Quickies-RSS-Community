@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Scroll Articles",
+  "id": "scroll-articles",
+  "feeds": [
+    {
+      "url": "https://feeds.feedburner.com/ScrollinArticles.rss",
+      "outlet": "Scroll Articles",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Vogue",
+  "id": "vogue",
+  "feeds": [
+    {
+      "url": "https://www.vogue.com/feed/rss",
+      "outlet": "Vogue",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

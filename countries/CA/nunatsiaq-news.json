@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "Nunatsiaq News",
+  "id": "nunatsiaq-news",
+  "feeds": [
+    {
+      "url": "https://nunatsiaq.com/feed/",
+      "outlet": "Nunatsiaq News",
+      "category": "Local",
+      "city": null,
+      "region": "Nunavut",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

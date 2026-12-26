@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "South Western Times",
+  "id": "south-western-times",
+  "feeds": [
+    {
+      "url": "https://www.swtimes.com.au/rss",
+      "outlet": "South Western Times",
+      "category": "Local",
+      "city": "Bunbury",
+      "region": "Western Australia",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Constitution-Tribune",
+  "id": "constitution-tribune",
+  "feeds": [
+    {
+      "url": "https://www.chillicothenews.com/feed/",
+      "outlet": "Constitution-Tribune",
+      "category": "Local",
+      "city": null,
+      "region": "Missouri",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

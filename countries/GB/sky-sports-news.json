@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "Sky Sports News",
+  "id": "sky-sports-news",
+  "feeds": [
+    {
+      "url": "https://www.skysports.com/rss/12040",
+      "outlet": "Sky Sports News",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

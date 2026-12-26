@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Clinton Courier",
+  "id": "clinton-courier",
+  "feeds": [
+    {
+      "url": "https://www.theclintoncourier.net/feed/",
+      "outlet": "Clinton Courier",
+      "category": "Local",
+      "city": null,
+      "region": "Mississippi",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

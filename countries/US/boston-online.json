@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Boston Online",
+  "id": "boston-online",
+  "feeds": [
+    {
+      "url": "https://www.boston.com/feed/",
+      "outlet": "Boston Online",
+      "category": "Local",
+      "city": null,
+      "region": "Massachusetts",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

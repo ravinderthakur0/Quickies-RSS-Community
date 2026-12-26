@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Sheridan Media",
+  "id": "sheridan-media",
+  "feeds": [
+    {
+      "url": "https://sheridanmedia.com/feed/",
+      "outlet": "Sheridan Media",
+      "category": "Local",
+      "city": null,
+      "region": "Wyoming",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

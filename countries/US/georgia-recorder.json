@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Georgia Recorder",
+  "id": "georgia-recorder",
+  "feeds": [
+    {
+      "url": "https://georgiarecorder.com/feed/",
+      "outlet": "Georgia Recorder",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

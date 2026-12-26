@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "El Dorado Times",
+  "id": "el-dorado-times",
+  "feeds": [
+    {
+      "url": "https://www.butlercountytimesgazette.com/feed/",
+      "outlet": "El Dorado Times",
+      "category": "Local",
+      "city": null,
+      "region": "Kansas",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

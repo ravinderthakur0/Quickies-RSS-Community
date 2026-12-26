@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Ashland Daily Tidings",
+  "id": "ashland-daily-tidings",
+  "feeds": [
+    {
+      "url": "https://www.dailytidings.com/feed/",
+      "outlet": "Ashland Daily Tidings",
+      "category": "Local",
+      "city": null,
+      "region": "Oregon",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

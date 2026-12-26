@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "publisher": "Financial Post",
+  "id": "financial-post",
+  "feeds": [
+    {
+      "url": "https://financialpost.com/feed/",
+      "outlet": "Financial Post",
+      "category": "Business",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Indiana Capital Chronicle",
+  "id": "indiana-capital-chronicle",
+  "feeds": [
+    {
+      "url": "https://indianacapitalchronicle.com/feed/localFeed",
+      "outlet": "Indiana Capital Chronicle",
+      "category": "Local",
+      "city": null,
+      "region": "Indiana",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

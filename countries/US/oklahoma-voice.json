@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Oklahoma Voice",
+  "id": "oklahoma-voice",
+  "feeds": [
+    {
+      "url": "https://oklahomavoice.com/feed/",
+      "outlet": "Oklahoma Voice",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

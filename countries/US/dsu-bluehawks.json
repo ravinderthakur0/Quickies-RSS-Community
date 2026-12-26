@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "DSU BlueHawks",
+  "id": "dsu-bluehawks",
+  "feeds": [
+    {
+      "url": "https://dsubluehawks.com/rss",
+      "outlet": "DSU BlueHawks",
+      "category": "Local",
+      "city": null,
+      "region": "North Dakota",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

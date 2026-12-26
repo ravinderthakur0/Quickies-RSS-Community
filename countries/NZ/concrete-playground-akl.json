@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Concrete Playground AKL",
+  "id": "concrete-playground-akl",
+  "feeds": [
+    {
+      "url": "https://concreteplayground.com/auckland/feed",
+      "outlet": "Concrete Playground AKL",
+      "category": "Lifestyle",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

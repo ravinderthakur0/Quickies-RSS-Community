@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Brainerd Daily Dispatch",
+  "id": "brainerd-daily-dispatch",
+  "feeds": [
+    {
+      "url": "https://www.brainerddispatch.com/index.rss",
+      "outlet": "Brainerd Daily Dispatch",
+      "category": "Local",
+      "city": null,
+      "region": "Minnesota",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Boone County Journal",
+  "id": "boone-county-journal",
+  "feeds": [
+    {
+      "url": "https://www.columbiamissourian.com/search/?f=rss&t=article&c=boonecountyjournal&l=50&s=start_time&sd=desc",
+      "outlet": "Boone County Journal",
+      "category": "Local",
+      "city": null,
+      "region": "Missouri",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

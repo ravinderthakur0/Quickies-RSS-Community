@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Birmingham Times",
+  "id": "birmingham-times",
+  "feeds": [
+    {
+      "url": "https://www.birminghamtimes.com/feed/",
+      "outlet": "Birmingham Times",
+      "category": "Local",
+      "city": null,
+      "region": "Alabama",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

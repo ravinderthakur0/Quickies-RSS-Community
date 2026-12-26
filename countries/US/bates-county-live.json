@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Bates County Live",
+  "id": "bates-county-live",
+  "feeds": [
+    {
+      "url": "https://batescountynewswire.blogspot.com/feeds/posts/default",
+      "outlet": "Bates County Live",
+      "category": "Local",
+      "city": null,
+      "region": "Missouri",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

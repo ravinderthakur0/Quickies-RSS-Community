@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "publisher": "Waikato Times",
+  "id": "waikato-times",
+  "feeds": [
+    {
+      "url": "https://www.waikatotimes.co.nz/rss",
+      "outlet": "Waikato Times",
+      "category": "Local",
+      "city": "Hamilton",
+      "region": "Waikato",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

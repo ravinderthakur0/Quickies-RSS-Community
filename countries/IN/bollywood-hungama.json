@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "publisher": "Bollywood Hungama",
+  "id": "bollywood-hungama",
+  "feeds": [
+    {
+      "url": "https://www.bollywoodhungama.com/rss/news.xml",
+      "outlet": "Bollywood Hungama",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "publisher": "Pedestrian.tv",
+  "id": "pedestrian-tv",
+  "feeds": [
+    {
+      "url": "https://www.pedestrian.tv/feed/",
+      "outlet": "Pedestrian.tv",
+      "category": "Entertainment",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

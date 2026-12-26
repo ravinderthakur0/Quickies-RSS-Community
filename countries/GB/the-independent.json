@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "publisher": "The Independent",
+  "id": "the-independent",
+  "feeds": [
+    {
+      "url": "https://www.independent.co.uk/rss",
+      "outlet": "The Independent",
+      "category": "Trending",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.independent.co.uk/news/uk/rss",
+      "outlet": "The Independent UK",
+      "category": "National",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.independent.co.uk/news/world/rss",
+      "outlet": "The Independent World",
+      "category": "World",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.independent.co.uk/sport/rss",
+      "outlet": "The Independent Sport",
+      "category": "Sports",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    },
+    {
+      "url": "https://www.independent.co.uk/voices/rss",
+      "outlet": "The Independent Voices",
+      "category": "Politics",
+      "city": null,
+      "region": null,
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "El Reno Tribune",
+  "id": "el-reno-tribune",
+  "feeds": [
+    {
+      "url": "https://www.elrenotribune.com/rss.xml",
+      "outlet": "El Reno Tribune",
+      "category": "Local",
+      "city": null,
+      "region": "Oklahoma",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}

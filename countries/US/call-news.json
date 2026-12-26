@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "publisher": "Call News",
+  "id": "call-news",
+  "feeds": [
+    {
+      "url": "https://www.thecallnews.com/feed/",
+      "outlet": "Call News",
+      "category": "Local",
+      "city": null,
+      "region": "Alabama",
+      "rightsStatus": "unverified",
+      "appImportAllowed": false
+    }
+  ]
+}
