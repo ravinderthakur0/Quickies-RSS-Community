@@ -24,3 +24,7 @@ The initial directory is seeded from the supplied Quickies catalogue. Links and 
 ## Community and removal
 
 You may choose not to follow any publisher. If any listing is incorrect, unwanted, or raises copyright or other concerns, use the [removal process](REMOVAL.md). Please keep reports factual and avoid posting personal information or secrets. Contributions are reviewed before changes are merged.
+
+## Audio and catalogue maintenance
+
+[Global audio directory](audio/catalogue.json) · [Schema and index refresh instructions](SCHEMA.md). Entries require documented review before import. The separate review files retain recovered metadata and are never loaded by the app.

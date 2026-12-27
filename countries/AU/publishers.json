@@ -7,199 +7,455 @@
       "id": "abc-news",
       "name": "ABC News",
       "feedCount": 14,
-      "file": "countries/AU/abc-news.json"
+      "file": "countries/AU/abc-news.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "Western Australia",
+          "Perth",
+          false
+        ]
+      ]
     },
     {
       "id": "bendigo-advertiser",
       "name": "Bendigo Advertiser",
       "feedCount": 1,
-      "file": "countries/AU/bendigo-advertiser.json"
+      "file": "countries/AU/bendigo-advertiser.json",
+      "coverage": [
+        [
+          "Victoria",
+          "Bendigo",
+          false
+        ]
+      ]
     },
     {
       "id": "brisbane-times",
       "name": "Brisbane Times",
       "feedCount": 4,
-      "file": "countries/AU/brisbane-times.json"
+      "file": "countries/AU/brisbane-times.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "Queensland",
+          "Brisbane",
+          false
+        ]
+      ]
     },
     {
       "id": "business-news-wa",
       "name": "Business News WA",
       "feedCount": 1,
-      "file": "countries/AU/business-news-wa.json"
+      "file": "countries/AU/business-news-wa.json",
+      "coverage": [
+        [
+          "Western Australia",
+          "Perth",
+          false
+        ]
+      ]
     },
     {
       "id": "byron-shire-echo",
       "name": "Byron Shire Echo",
       "feedCount": 1,
-      "file": "countries/AU/byron-shire-echo.json"
+      "file": "countries/AU/byron-shire-echo.json",
+      "coverage": [
+        [
+          "New South Wales",
+          "Byron Bay",
+          false
+        ]
+      ]
     },
     {
       "id": "concrete-playground",
       "name": "Concrete Playground",
       "feedCount": 1,
-      "file": "countries/AU/concrete-playground.json"
+      "file": "countries/AU/concrete-playground.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "crikey",
       "name": "Crikey",
       "feedCount": 1,
-      "file": "countries/AU/crikey.json"
+      "file": "countries/AU/crikey.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "croakey",
       "name": "Croakey",
       "feedCount": 1,
-      "file": "countries/AU/croakey.json"
+      "file": "countries/AU/croakey.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "illawarra-mercury",
       "name": "Illawarra Mercury",
       "feedCount": 1,
-      "file": "countries/AU/illawarra-mercury.json"
+      "file": "countries/AU/illawarra-mercury.json",
+      "coverage": [
+        [
+          "New South Wales",
+          "Wollongong",
+          false
+        ]
+      ]
     },
     {
       "id": "newcastle-herald",
       "name": "Newcastle Herald",
       "feedCount": 1,
-      "file": "countries/AU/newcastle-herald.json"
+      "file": "countries/AU/newcastle-herald.json",
+      "coverage": [
+        [
+          "New South Wales",
+          "Newcastle",
+          false
+        ]
+      ]
     },
     {
       "id": "pearls-and-irritations",
       "name": "Pearls and Irritations",
       "feedCount": 1,
-      "file": "countries/AU/pearls-and-irritations.json"
+      "file": "countries/AU/pearls-and-irritations.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "pedestrian-tv",
       "name": "Pedestrian.tv",
       "feedCount": 1,
-      "file": "countries/AU/pedestrian-tv.json"
+      "file": "countries/AU/pedestrian-tv.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "perthnow",
       "name": "PerthNow",
       "feedCount": 1,
-      "file": "countries/AU/perthnow.json"
+      "file": "countries/AU/perthnow.json",
+      "coverage": [
+        [
+          "Western Australia",
+          "Perth",
+          false
+        ]
+      ]
     },
     {
       "id": "riotact",
       "name": "RiotACT",
       "feedCount": 1,
-      "file": "countries/AU/riotact.json"
+      "file": "countries/AU/riotact.json",
+      "coverage": [
+        [
+          "Australian Capital Territory",
+          "Canberra",
+          false
+        ]
+      ]
     },
     {
       "id": "sbs-news",
       "name": "SBS News",
       "feedCount": 3,
-      "file": "countries/AU/sbs-news.json"
+      "file": "countries/AU/sbs-news.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "smartcompany",
       "name": "SmartCompany",
       "feedCount": 1,
-      "file": "countries/AU/smartcompany.json"
+      "file": "countries/AU/smartcompany.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "south-western-times",
       "name": "South Western Times",
       "feedCount": 1,
-      "file": "countries/AU/south-western-times.json"
+      "file": "countries/AU/south-western-times.json",
+      "coverage": [
+        [
+          "Western Australia",
+          "Bunbury",
+          false
+        ]
+      ]
     },
     {
       "id": "startup-daily",
       "name": "Startup Daily",
       "feedCount": 1,
-      "file": "countries/AU/startup-daily.json"
+      "file": "countries/AU/startup-daily.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "tasmanian-times",
       "name": "Tasmanian Times",
       "feedCount": 1,
-      "file": "countries/AU/tasmanian-times.json"
+      "file": "countries/AU/tasmanian-times.json",
+      "coverage": [
+        [
+          "Tasmania",
+          "Hobart",
+          false
+        ]
+      ]
     },
     {
       "id": "the-advocate",
       "name": "The Advocate",
       "feedCount": 1,
-      "file": "countries/AU/the-advocate.json"
+      "file": "countries/AU/the-advocate.json",
+      "coverage": [
+        [
+          "Tasmania",
+          "Burnie",
+          false
+        ]
+      ]
     },
     {
       "id": "the-age",
       "name": "The Age",
       "feedCount": 9,
-      "file": "countries/AU/the-age.json"
+      "file": "countries/AU/the-age.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "Victoria",
+          "Melbourne",
+          false
+        ]
+      ]
     },
     {
       "id": "the-border-watch",
       "name": "The Border Watch",
       "feedCount": 1,
-      "file": "countries/AU/the-border-watch.json"
+      "file": "countries/AU/the-border-watch.json",
+      "coverage": [
+        [
+          "South Australia",
+          "Mount Gambier",
+          false
+        ]
+      ]
     },
     {
       "id": "the-canberra-times",
       "name": "The Canberra Times",
       "feedCount": 1,
-      "file": "countries/AU/the-canberra-times.json"
+      "file": "countries/AU/the-canberra-times.json",
+      "coverage": [
+        [
+          "Australian Capital Territory",
+          "Canberra",
+          false
+        ]
+      ]
     },
     {
       "id": "the-conversation",
       "name": "The Conversation",
       "feedCount": 3,
-      "file": "countries/AU/the-conversation.json"
+      "file": "countries/AU/the-conversation.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "the-courier-ballarat",
       "name": "The Courier Ballarat",
       "feedCount": 1,
-      "file": "countries/AU/the-courier-ballarat.json"
+      "file": "countries/AU/the-courier-ballarat.json",
+      "coverage": [
+        [
+          "Victoria",
+          "Ballarat",
+          false
+        ]
+      ]
     },
     {
       "id": "the-examiner",
       "name": "The Examiner",
       "feedCount": 1,
-      "file": "countries/AU/the-examiner.json"
+      "file": "countries/AU/the-examiner.json",
+      "coverage": [
+        [
+          "Tasmania",
+          "Launceston",
+          false
+        ]
+      ]
     },
     {
       "id": "the-fifth-estate",
       "name": "The Fifth Estate",
       "feedCount": 1,
-      "file": "countries/AU/the-fifth-estate.json"
+      "file": "countries/AU/the-fifth-estate.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "the-mandarin",
       "name": "The Mandarin",
       "feedCount": 1,
-      "file": "countries/AU/the-mandarin.json"
+      "file": "countries/AU/the-mandarin.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "the-standard-warrnambool",
       "name": "The Standard Warrnambool",
       "feedCount": 1,
-      "file": "countries/AU/the-standard-warrnambool.json"
+      "file": "countries/AU/the-standard-warrnambool.json",
+      "coverage": [
+        [
+          "Victoria",
+          "Warrnambool",
+          false
+        ]
+      ]
     },
     {
       "id": "the-sydney-morning-herald",
       "name": "The Sydney Morning Herald",
       "feedCount": 10,
-      "file": "countries/AU/the-sydney-morning-herald.json"
+      "file": "countries/AU/the-sydney-morning-herald.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "New South Wales",
+          "Sydney",
+          false
+        ]
+      ]
     },
     {
       "id": "the-west-australian",
       "name": "The West Australian",
       "feedCount": 1,
-      "file": "countries/AU/the-west-australian.json"
+      "file": "countries/AU/the-west-australian.json",
+      "coverage": [
+        [
+          "Western Australia",
+          "Perth",
+          false
+        ]
+      ]
     },
     {
       "id": "watoday",
       "name": "WAtoday",
       "feedCount": 3,
-      "file": "countries/AU/watoday.json"
+      "file": "countries/AU/watoday.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "Western Australia",
+          "Perth",
+          false
+        ]
+      ]
     },
     {
       "id": "zdnet-australia",
       "name": "ZDNet Australia",
       "feedCount": 1,
-      "file": "countries/AU/zdnet-australia.json"
+      "file": "countries/AU/zdnet-australia.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     }
   ]
 }

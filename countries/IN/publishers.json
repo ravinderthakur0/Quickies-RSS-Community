@@ -7,181 +7,796 @@
       "id": "abp-live-india",
       "name": "ABP Live India",
       "feedCount": 1,
-      "file": "countries/IN/abp-live-india.json"
+      "file": "countries/IN/abp-live-india.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "bollywood-hungama",
       "name": "Bollywood Hungama",
       "feedCount": 1,
-      "file": "countries/IN/bollywood-hungama.json"
+      "file": "countries/IN/bollywood-hungama.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "business-standard",
       "name": "Business Standard",
       "feedCount": 3,
-      "file": "countries/IN/business-standard.json"
+      "file": "countries/IN/business-standard.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "dainik-bhaskar-hindi",
       "name": "Dainik Bhaskar Hindi",
       "feedCount": 1,
-      "file": "countries/IN/dainik-bhaskar-hindi.json"
+      "file": "countries/IN/dainik-bhaskar-hindi.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "divya-bhaskar-gujarati",
       "name": "Divya Bhaskar Gujarati",
       "feedCount": 1,
-      "file": "countries/IN/divya-bhaskar-gujarati.json"
+      "file": "countries/IN/divya-bhaskar-gujarati.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "economic-times",
       "name": "Economic Times",
       "feedCount": 3,
-      "file": "countries/IN/economic-times.json"
+      "file": "countries/IN/economic-times.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "espncricinfo-india",
       "name": "ESPNcricinfo India",
       "feedCount": 1,
-      "file": "countries/IN/espncricinfo-india.json"
+      "file": "countries/IN/espncricinfo-india.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "frontline",
       "name": "Frontline",
       "feedCount": 1,
-      "file": "countries/IN/frontline.json"
+      "file": "countries/IN/frontline.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "greater-kashmir",
       "name": "Greater Kashmir",
       "feedCount": 1,
-      "file": "countries/IN/greater-kashmir.json"
+      "file": "countries/IN/greater-kashmir.json",
+      "coverage": [
+        [
+          "Jammu and Kashmir",
+          "Srinagar",
+          false
+        ]
+      ]
     },
     {
       "id": "hindustan-times",
       "name": "Hindustan Times",
       "feedCount": 26,
-      "file": "countries/IN/hindustan-times.json"
+      "file": "countries/IN/hindustan-times.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "Bihar",
+          "Patna",
+          false
+        ],
+        [
+          "Chandigarh",
+          "Chandigarh",
+          false
+        ],
+        [
+          "Delhi",
+          "New Delhi",
+          false
+        ],
+        [
+          "Karnataka",
+          "Bengaluru",
+          false
+        ],
+        [
+          "Maharashtra",
+          "Mumbai",
+          false
+        ],
+        [
+          "Maharashtra",
+          "Pune",
+          false
+        ],
+        [
+          "Uttar Pradesh",
+          "Lucknow",
+          false
+        ],
+        [
+          "Uttar Pradesh",
+          "Noida",
+          false
+        ],
+        [
+          "West Bengal",
+          "Kolkata",
+          false
+        ]
+      ]
     },
     {
       "id": "inc42",
       "name": "Inc42",
       "feedCount": 1,
-      "file": "countries/IN/inc42.json"
+      "file": "countries/IN/inc42.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "india-today",
       "name": "India Today",
       "feedCount": 4,
-      "file": "countries/IN/india-today.json"
+      "file": "countries/IN/india-today.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "indian-defence-review",
       "name": "Indian Defence Review",
       "feedCount": 1,
-      "file": "countries/IN/indian-defence-review.json"
+      "file": "countries/IN/indian-defence-review.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "indian-express",
       "name": "Indian Express",
       "feedCount": 93,
-      "file": "countries/IN/indian-express.json"
+      "file": "countries/IN/indian-express.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "Arunachal Pradesh",
+          "",
+          false
+        ],
+        [
+          "Assam",
+          "",
+          false
+        ],
+        [
+          "Chandigarh",
+          "Chandigarh",
+          false
+        ],
+        [
+          "Delhi",
+          "New Delhi",
+          false
+        ],
+        [
+          "Gujarat",
+          "Ahmedabad",
+          false
+        ],
+        [
+          "Gujarat",
+          "Vadodara",
+          false
+        ],
+        [
+          "Jammu and Kashmir",
+          "Jammu",
+          false
+        ],
+        [
+          "Karnataka",
+          "Bengaluru",
+          false
+        ],
+        [
+          "Karnataka",
+          "Mangaluru",
+          false
+        ],
+        [
+          "Karnataka",
+          "Mysuru",
+          false
+        ],
+        [
+          "Kerala",
+          "",
+          false
+        ],
+        [
+          "Madhya Pradesh",
+          "Bhopal",
+          false
+        ],
+        [
+          "Maharashtra",
+          "Mumbai",
+          false
+        ],
+        [
+          "Maharashtra",
+          "Nagpur",
+          false
+        ],
+        [
+          "Maharashtra",
+          "Nashik",
+          false
+        ],
+        [
+          "Maharashtra",
+          "Navi Mumbai",
+          false
+        ],
+        [
+          "Maharashtra",
+          "Pune",
+          false
+        ],
+        [
+          "Manipur",
+          "",
+          false
+        ],
+        [
+          "Meghalaya",
+          "",
+          false
+        ],
+        [
+          "Mizoram",
+          "",
+          false
+        ],
+        [
+          "Nagaland",
+          "",
+          false
+        ],
+        [
+          "Odisha",
+          "Bhubaneswar",
+          false
+        ],
+        [
+          "Punjab",
+          "Amritsar",
+          false
+        ],
+        [
+          "Punjab",
+          "Jalandhar",
+          false
+        ],
+        [
+          "Punjab",
+          "Ludhiana",
+          false
+        ],
+        [
+          "Rajasthan",
+          "Jaipur",
+          false
+        ],
+        [
+          "Tamil Nadu",
+          "Chennai",
+          false
+        ],
+        [
+          "Telangana",
+          "Hyderabad",
+          false
+        ],
+        [
+          "Uttar Pradesh",
+          "Lucknow",
+          false
+        ],
+        [
+          "West Bengal",
+          "Kolkata",
+          false
+        ]
+      ]
     },
     {
       "id": "kanal",
       "name": "Kanal",
       "feedCount": 6,
-      "file": "countries/IN/kanal.json"
+      "file": "countries/IN/kanal.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "mathrubhumi-malayalam",
       "name": "Mathrubhumi Malayalam",
       "feedCount": 1,
-      "file": "countries/IN/mathrubhumi-malayalam.json"
+      "file": "countries/IN/mathrubhumi-malayalam.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "medianama",
       "name": "MediaNama",
       "feedCount": 1,
-      "file": "countries/IN/medianama.json"
+      "file": "countries/IN/medianama.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "mid-day-mumbai",
       "name": "Mid-Day Mumbai",
       "feedCount": 1,
-      "file": "countries/IN/mid-day-mumbai.json"
+      "file": "countries/IN/mid-day-mumbai.json",
+      "coverage": [
+        [
+          "Maharashtra",
+          "Mumbai",
+          false
+        ]
+      ]
     },
     {
       "id": "mint",
       "name": "Mint",
       "feedCount": 5,
-      "file": "countries/IN/mint.json"
+      "file": "countries/IN/mint.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "ndtv-profit",
       "name": "NDTV Profit",
       "feedCount": 1,
-      "file": "countries/IN/ndtv-profit.json"
+      "file": "countries/IN/ndtv-profit.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "onmanorama",
       "name": "Onmanorama",
       "feedCount": 2,
-      "file": "countries/IN/onmanorama.json"
+      "file": "countries/IN/onmanorama.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "Kerala",
+          "Kochi",
+          false
+        ]
+      ]
     },
     {
       "id": "rbi-press-releases",
       "name": "RBI Press Releases",
       "feedCount": 1,
-      "file": "countries/IN/rbi-press-releases.json"
+      "file": "countries/IN/rbi-press-releases.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "scroll-articles",
       "name": "Scroll Articles",
       "feedCount": 1,
-      "file": "countries/IN/scroll-articles.json"
+      "file": "countries/IN/scroll-articles.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "supreme-court-livelaw",
       "name": "Supreme Court / LiveLaw",
       "feedCount": 1,
-      "file": "countries/IN/supreme-court-livelaw.json"
+      "file": "countries/IN/supreme-court-livelaw.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "telangana-today",
       "name": "Telangana Today",
       "feedCount": 1,
-      "file": "countries/IN/telangana-today.json"
+      "file": "countries/IN/telangana-today.json",
+      "coverage": [
+        [
+          "Telangana",
+          "Hyderabad",
+          false
+        ]
+      ]
     },
     {
       "id": "the-better-india",
       "name": "The Better India",
       "feedCount": 1,
-      "file": "countries/IN/the-better-india.json"
+      "file": "countries/IN/the-better-india.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "the-hindu",
       "name": "The Hindu",
       "feedCount": 24,
-      "file": "countries/IN/the-hindu.json"
+      "file": "countries/IN/the-hindu.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "Andhra Pradesh",
+          "Visakhapatnam",
+          false
+        ],
+        [
+          "Delhi",
+          "New Delhi",
+          false
+        ],
+        [
+          "Karnataka",
+          "Bengaluru",
+          false
+        ],
+        [
+          "Kerala",
+          "Kochi",
+          false
+        ],
+        [
+          "Kerala",
+          "Thiruvananthapuram",
+          false
+        ],
+        [
+          "Maharashtra",
+          "Mumbai",
+          false
+        ],
+        [
+          "Puducherry",
+          "Puducherry",
+          false
+        ],
+        [
+          "Tamil Nadu",
+          "Chennai",
+          false
+        ],
+        [
+          "Tamil Nadu",
+          "Coimbatore",
+          false
+        ],
+        [
+          "Telangana",
+          "Hyderabad",
+          false
+        ],
+        [
+          "West Bengal",
+          "Kolkata",
+          false
+        ]
+      ]
     },
     {
       "id": "times-of-india",
       "name": "Times of India",
       "feedCount": 47,
-      "file": "countries/IN/times-of-india.json"
+      "file": "countries/IN/times-of-india.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "Assam",
+          "Guwahati",
+          false
+        ],
+        [
+          "Bihar",
+          "Patna",
+          false
+        ],
+        [
+          "Chandigarh",
+          "Chandigarh",
+          false
+        ],
+        [
+          "Delhi",
+          "New Delhi",
+          false
+        ],
+        [
+          "Goa",
+          "Panaji",
+          false
+        ],
+        [
+          "Gujarat",
+          "Ahmedabad",
+          false
+        ],
+        [
+          "Gujarat",
+          "Rajkot",
+          false
+        ],
+        [
+          "Gujarat",
+          "Surat",
+          false
+        ],
+        [
+          "Haryana",
+          "Gurugram",
+          false
+        ],
+        [
+          "Karnataka",
+          "Bengaluru",
+          false
+        ],
+        [
+          "Karnataka",
+          "Mysuru",
+          false
+        ],
+        [
+          "Kerala",
+          "Thiruvananthapuram",
+          false
+        ],
+        [
+          "Madhya Pradesh",
+          "Bhopal",
+          false
+        ],
+        [
+          "Madhya Pradesh",
+          "Indore",
+          false
+        ],
+        [
+          "Maharashtra",
+          "Mumbai",
+          false
+        ],
+        [
+          "Maharashtra",
+          "Nagpur",
+          false
+        ],
+        [
+          "Maharashtra",
+          "Pune",
+          false
+        ],
+        [
+          "Maharashtra",
+          "Thane",
+          false
+        ],
+        [
+          "Odisha",
+          "Bhubaneswar",
+          false
+        ],
+        [
+          "Punjab",
+          "Ludhiana",
+          false
+        ],
+        [
+          "Rajasthan",
+          "Jaipur",
+          false
+        ],
+        [
+          "Tamil Nadu",
+          "Chennai",
+          false
+        ],
+        [
+          "Tamil Nadu",
+          "Coimbatore",
+          false
+        ],
+        [
+          "Telangana",
+          "Hyderabad",
+          false
+        ],
+        [
+          "Uttar Pradesh",
+          "Kanpur",
+          false
+        ],
+        [
+          "Uttar Pradesh",
+          "Lucknow",
+          false
+        ],
+        [
+          "Uttar Pradesh",
+          "Noida",
+          false
+        ],
+        [
+          "Uttar Pradesh",
+          "Prayagraj",
+          false
+        ],
+        [
+          "Uttar Pradesh",
+          "Varanasi",
+          false
+        ],
+        [
+          "West Bengal",
+          "Kolkata",
+          false
+        ]
+      ]
     },
     {
       "id": "vogue-india",
       "name": "Vogue India",
       "feedCount": 1,
-      "file": "countries/IN/vogue-india.json"
+      "file": "countries/IN/vogue-india.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "yourstory",
       "name": "YourStory",
       "feedCount": 1,
-      "file": "countries/IN/yourstory.json"
+      "file": "countries/IN/yourstory.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     }
   ]
 }

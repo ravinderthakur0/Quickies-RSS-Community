@@ -7,115 +7,403 @@
       "id": "bc-gov-news",
       "name": "BC Gov News",
       "feedCount": 1,
-      "file": "countries/CA/bc-gov-news.json"
+      "file": "countries/CA/bc-gov-news.json",
+      "coverage": [
+        [
+          "British Columbia",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "cbc-news",
       "name": "CBC News",
       "feedCount": 31,
-      "file": "countries/CA/cbc-news.json"
+      "file": "countries/CA/cbc-news.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "Alberta",
+          "",
+          false
+        ],
+        [
+          "British Columbia",
+          "",
+          false
+        ],
+        [
+          "British Columbia",
+          "Kamloops",
+          false
+        ],
+        [
+          "Manitoba",
+          "",
+          false
+        ],
+        [
+          "New Brunswick",
+          "",
+          false
+        ],
+        [
+          "Newfoundland and Labrador",
+          "",
+          false
+        ],
+        [
+          "Northwest Territories",
+          "",
+          false
+        ],
+        [
+          "Nova Scotia",
+          "",
+          false
+        ],
+        [
+          "Ontario",
+          "",
+          false
+        ],
+        [
+          "Ontario",
+          "Hamilton",
+          false
+        ],
+        [
+          "Ontario",
+          "Kitchener-Waterloo",
+          false
+        ],
+        [
+          "Ontario",
+          "London",
+          false
+        ],
+        [
+          "Prince Edward Island",
+          "",
+          false
+        ],
+        [
+          "Quebec",
+          "",
+          false
+        ],
+        [
+          "Saskatchewan",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "citynews",
       "name": "CityNews",
       "feedCount": 4,
-      "file": "countries/CA/citynews.json"
+      "file": "countries/CA/citynews.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "British Columbia",
+          "Vancouver",
+          false
+        ],
+        [
+          "Manitoba",
+          "",
+          false
+        ],
+        [
+          "Nova Scotia",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "ckrw-the-rush",
       "name": "CKRW – The Rush",
       "feedCount": 1,
-      "file": "countries/CA/ckrw-the-rush.json"
+      "file": "countries/CA/ckrw-the-rush.json",
+      "coverage": [
+        [
+          "Yukon",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "ctv-news",
       "name": "CTV News",
       "feedCount": 2,
-      "file": "countries/CA/ctv-news.json"
+      "file": "countries/CA/ctv-news.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "financial-post",
       "name": "Financial Post",
       "feedCount": 1,
-      "file": "countries/CA/financial-post.json"
+      "file": "countries/CA/financial-post.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "global-news",
       "name": "Global News",
       "feedCount": 23,
-      "file": "countries/CA/global-news.json"
+      "file": "countries/CA/global-news.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "Alberta",
+          "",
+          false
+        ],
+        [
+          "Alberta",
+          "Calgary",
+          false
+        ],
+        [
+          "Alberta",
+          "Lethbridge",
+          false
+        ],
+        [
+          "British Columbia",
+          "",
+          false
+        ],
+        [
+          "British Columbia",
+          "Kelowna / Okanagan",
+          false
+        ],
+        [
+          "Manitoba",
+          "",
+          false
+        ],
+        [
+          "New Brunswick",
+          "",
+          false
+        ],
+        [
+          "Nova Scotia",
+          "",
+          false
+        ],
+        [
+          "Ontario",
+          "",
+          false
+        ],
+        [
+          "Ontario",
+          "Peterborough",
+          false
+        ],
+        [
+          "Ontario",
+          "Toronto",
+          false
+        ],
+        [
+          "Quebec",
+          "",
+          false
+        ],
+        [
+          "Saskatchewan",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "halifax-examiner",
       "name": "Halifax Examiner",
       "feedCount": 1,
-      "file": "countries/CA/halifax-examiner.json"
+      "file": "countries/CA/halifax-examiner.json",
+      "coverage": [
+        [
+          "Nova Scotia",
+          "Halifax",
+          false
+        ]
+      ]
     },
     {
       "id": "island-press-limited-pei-canada",
       "name": "Island Press Limited (PEI Canada)",
       "feedCount": 1,
-      "file": "countries/CA/island-press-limited-pei-canada.json"
+      "file": "countries/CA/island-press-limited-pei-canada.json",
+      "coverage": [
+        [
+          "Prince Edward Island",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "journal-m-tro",
       "name": "Journal Métro",
       "feedCount": 1,
-      "file": "countries/CA/journal-m-tro.json"
+      "file": "countries/CA/journal-m-tro.json",
+      "coverage": [
+        [
+          "Quebec",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "my-true-north-now",
       "name": "My True North Now",
       "feedCount": 1,
-      "file": "countries/CA/my-true-north-now.json"
+      "file": "countries/CA/my-true-north-now.json",
+      "coverage": [
+        [
+          "Northwest Territories",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "national-post",
       "name": "National Post",
       "feedCount": 1,
-      "file": "countries/CA/national-post.json"
+      "file": "countries/CA/national-post.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "nunatsiaq-news",
       "name": "Nunatsiaq News",
       "feedCount": 1,
-      "file": "countries/CA/nunatsiaq-news.json"
+      "file": "countries/CA/nunatsiaq-news.json",
+      "coverage": [
+        [
+          "Nunavut",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "panow",
       "name": "paNOW",
       "feedCount": 1,
-      "file": "countries/CA/panow.json"
+      "file": "countries/CA/panow.json",
+      "coverage": [
+        [
+          "Saskatchewan",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "storeys",
       "name": "STOREYS",
       "feedCount": 1,
-      "file": "countries/CA/storeys.json"
+      "file": "countries/CA/storeys.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "the-globe-and-mail",
       "name": "The Globe and Mail",
       "feedCount": 10,
-      "file": "countries/CA/the-globe-and-mail.json"
+      "file": "countries/CA/the-globe-and-mail.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "the-narwhal",
       "name": "The Narwhal",
       "feedCount": 1,
-      "file": "countries/CA/the-narwhal.json"
+      "file": "countries/CA/the-narwhal.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "the-tyee",
       "name": "The Tyee",
       "feedCount": 1,
-      "file": "countries/CA/the-tyee.json"
+      "file": "countries/CA/the-tyee.json",
+      "coverage": [
+        [
+          "British Columbia",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "vocm",
       "name": "VOCM",
       "feedCount": 1,
-      "file": "countries/CA/vocm.json"
+      "file": "countries/CA/vocm.json",
+      "coverage": [
+        [
+          "Newfoundland and Labrador",
+          "",
+          false
+        ]
+      ]
     }
   ]
 }

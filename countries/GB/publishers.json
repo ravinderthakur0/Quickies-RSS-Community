@@ -7,259 +7,690 @@
       "id": "auto-express",
       "name": "Auto Express",
       "feedCount": 1,
-      "file": "countries/GB/auto-express.json"
+      "file": "countries/GB/auto-express.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "bbc-good-food",
       "name": "BBC Good Food",
       "feedCount": 1,
-      "file": "countries/GB/bbc-good-food.json"
+      "file": "countries/GB/bbc-good-food.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "bbc-news-sport",
       "name": "BBC News & Sport",
       "feedCount": 41,
-      "file": "countries/GB/bbc-news-sport.json"
+      "file": "countries/GB/bbc-news-sport.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ],
+        [
+          "England",
+          "Birmingham",
+          false
+        ],
+        [
+          "England",
+          "Brighton",
+          false
+        ],
+        [
+          "England",
+          "Bristol",
+          false
+        ],
+        [
+          "England",
+          "Cambridge",
+          false
+        ],
+        [
+          "England",
+          "Canterbury",
+          false
+        ],
+        [
+          "England",
+          "Carlisle",
+          false
+        ],
+        [
+          "England",
+          "Coventry",
+          false
+        ],
+        [
+          "England",
+          "Exeter",
+          false
+        ],
+        [
+          "England",
+          "Leicester",
+          false
+        ],
+        [
+          "England",
+          "Liverpool",
+          false
+        ],
+        [
+          "England",
+          "London",
+          false
+        ],
+        [
+          "England",
+          "Manchester",
+          false
+        ],
+        [
+          "England",
+          "Newcastle",
+          false
+        ],
+        [
+          "England",
+          "Norwich",
+          false
+        ],
+        [
+          "England",
+          "Nottingham",
+          false
+        ],
+        [
+          "England",
+          "Oxford",
+          false
+        ],
+        [
+          "England",
+          "Preston",
+          false
+        ],
+        [
+          "England",
+          "Reading",
+          false
+        ],
+        [
+          "England",
+          "Southampton",
+          false
+        ],
+        [
+          "England",
+          "Truro",
+          false
+        ],
+        [
+          "Northern Ireland",
+          "Belfast",
+          false
+        ],
+        [
+          "Scotland",
+          "Edinburgh",
+          false
+        ],
+        [
+          "Scotland",
+          "Inverness",
+          false
+        ],
+        [
+          "Wales",
+          "Cardiff",
+          false
+        ],
+        [
+          "Wales",
+          "Swansea",
+          false
+        ],
+        [
+          "Wales",
+          "Wrexham",
+          false
+        ]
+      ]
     },
     {
       "id": "belfast-live",
       "name": "Belfast Live",
       "feedCount": 1,
-      "file": "countries/GB/belfast-live.json"
+      "file": "countries/GB/belfast-live.json",
+      "coverage": [
+        [
+          "Northern Ireland",
+          "Belfast",
+          false
+        ]
+      ]
     },
     {
       "id": "belfast-telegraph",
       "name": "Belfast Telegraph",
       "feedCount": 1,
-      "file": "countries/GB/belfast-telegraph.json"
+      "file": "countries/GB/belfast-telegraph.json",
+      "coverage": [
+        [
+          "Northern Ireland",
+          "Belfast",
+          false
+        ]
+      ]
     },
     {
       "id": "birminghamlive",
       "name": "BirminghamLive",
       "feedCount": 1,
-      "file": "countries/GB/birminghamlive.json"
+      "file": "countries/GB/birminghamlive.json",
+      "coverage": [
+        [
+          "England",
+          "Birmingham",
+          false
+        ]
+      ]
     },
     {
       "id": "bristollive",
       "name": "BristolLive",
       "feedCount": 1,
-      "file": "countries/GB/bristollive.json"
+      "file": "countries/GB/bristollive.json",
+      "coverage": [
+        [
+          "England",
+          "Bristol",
+          false
+        ]
+      ]
     },
     {
       "id": "byline-times",
       "name": "Byline Times",
       "feedCount": 1,
-      "file": "countries/GB/byline-times.json"
+      "file": "countries/GB/byline-times.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "chroniclelive",
       "name": "ChronicleLive",
       "feedCount": 1,
-      "file": "countries/GB/chroniclelive.json"
+      "file": "countries/GB/chroniclelive.json",
+      "coverage": [
+        [
+          "England",
+          "Newcastle",
+          false
+        ]
+      ]
     },
     {
       "id": "city-a-m",
       "name": "City A.M.",
       "feedCount": 1,
-      "file": "countries/GB/city-a-m.json"
+      "file": "countries/GB/city-a-m.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "country-life",
       "name": "Country Life",
       "feedCount": 1,
-      "file": "countries/GB/country-life.json"
+      "file": "countries/GB/country-life.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "cycling-weekly",
       "name": "Cycling Weekly",
       "feedCount": 1,
-      "file": "countries/GB/cycling-weekly.json"
+      "file": "countries/GB/cycling-weekly.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "daily-mirror",
       "name": "Daily Mirror",
       "feedCount": 1,
-      "file": "countries/GB/daily-mirror.json"
+      "file": "countries/GB/daily-mirror.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "daily-record",
       "name": "Daily Record",
       "feedCount": 1,
-      "file": "countries/GB/daily-record.json"
+      "file": "countries/GB/daily-record.json",
+      "coverage": [
+        [
+          "Scotland",
+          "Glasgow",
+          false
+        ]
+      ]
     },
     {
       "id": "derry-journal",
       "name": "Derry Journal",
       "feedCount": 1,
-      "file": "countries/GB/derry-journal.json"
+      "file": "countries/GB/derry-journal.json",
+      "coverage": [
+        [
+          "Northern Ireland",
+          "Derry",
+          false
+        ]
+      ]
     },
     {
       "id": "digital-spy",
       "name": "Digital Spy",
       "feedCount": 1,
-      "file": "countries/GB/digital-spy.json"
+      "file": "countries/GB/digital-spy.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "edinburgh-live",
       "name": "Edinburgh Live",
       "feedCount": 1,
-      "file": "countries/GB/edinburgh-live.json"
+      "file": "countries/GB/edinburgh-live.json",
+      "coverage": [
+        [
+          "Scotland",
+          "Edinburgh",
+          false
+        ]
+      ]
     },
     {
       "id": "evening-standard",
       "name": "Evening Standard",
       "feedCount": 1,
-      "file": "countries/GB/evening-standard.json"
+      "file": "countries/GB/evening-standard.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "financial-times",
       "name": "Financial Times",
       "feedCount": 1,
-      "file": "countries/GB/financial-times.json"
+      "file": "countries/GB/financial-times.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "free-movement-uk",
       "name": "Free Movement UK",
       "feedCount": 1,
-      "file": "countries/GB/free-movement-uk.json"
+      "file": "countries/GB/free-movement-uk.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "glasgow-times",
       "name": "Glasgow Times",
       "feedCount": 1,
-      "file": "countries/GB/glasgow-times.json"
+      "file": "countries/GB/glasgow-times.json",
+      "coverage": [
+        [
+          "Scotland",
+          "Glasgow",
+          false
+        ]
+      ]
     },
     {
       "id": "huffpost-uk",
       "name": "HuffPost UK",
       "feedCount": 1,
-      "file": "countries/GB/huffpost-uk.json"
+      "file": "countries/GB/huffpost-uk.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "liverpool-echo",
       "name": "Liverpool Echo",
       "feedCount": 1,
-      "file": "countries/GB/liverpool-echo.json"
+      "file": "countries/GB/liverpool-echo.json",
+      "coverage": [
+        [
+          "England",
+          "Liverpool",
+          false
+        ]
+      ]
     },
     {
       "id": "londonist",
       "name": "Londonist",
       "feedCount": 1,
-      "file": "countries/GB/londonist.json"
+      "file": "countries/GB/londonist.json",
+      "coverage": [
+        [
+          "England",
+          "London",
+          false
+        ]
+      ]
     },
     {
       "id": "manchester-evening-news",
       "name": "Manchester Evening News",
       "feedCount": 1,
-      "file": "countries/GB/manchester-evening-news.json"
+      "file": "countries/GB/manchester-evening-news.json",
+      "coverage": [
+        [
+          "England",
+          "Manchester",
+          false
+        ]
+      ]
     },
     {
       "id": "mylondon",
       "name": "MyLondon",
       "feedCount": 1,
-      "file": "countries/GB/mylondon.json"
+      "file": "countries/GB/mylondon.json",
+      "coverage": [
+        [
+          "England",
+          "London",
+          false
+        ]
+      ]
     },
     {
       "id": "nation-cymru",
       "name": "Nation.Cymru",
       "feedCount": 1,
-      "file": "countries/GB/nation-cymru.json"
+      "file": "countries/GB/nation-cymru.json",
+      "coverage": [
+        [
+          "Wales",
+          "Cardiff",
+          false
+        ]
+      ]
     },
     {
       "id": "nme",
       "name": "NME",
       "feedCount": 1,
-      "file": "countries/GB/nme.json"
+      "file": "countries/GB/nme.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "novara-media",
       "name": "Novara Media",
       "feedCount": 1,
-      "file": "countries/GB/novara-media.json"
+      "file": "countries/GB/novara-media.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "press-gazette",
       "name": "Press Gazette",
       "feedCount": 1,
-      "file": "countries/GB/press-gazette.json"
+      "file": "countries/GB/press-gazette.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "property-industry-eye",
       "name": "Property Industry Eye",
       "feedCount": 1,
-      "file": "countries/GB/property-industry-eye.json"
+      "file": "countries/GB/property-industry-eye.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "sky-news",
       "name": "Sky News",
       "feedCount": 7,
-      "file": "countries/GB/sky-news.json"
+      "file": "countries/GB/sky-news.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "sky-sports-news",
       "name": "Sky Sports News",
       "feedCount": 1,
-      "file": "countries/GB/sky-sports-news.json"
+      "file": "countries/GB/sky-sports-news.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "talksport",
       "name": "talkSPORT",
       "feedCount": 1,
-      "file": "countries/GB/talksport.json"
+      "file": "countries/GB/talksport.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "techradar-uk",
       "name": "TechRadar UK",
       "feedCount": 1,
-      "file": "countries/GB/techradar-uk.json"
+      "file": "countries/GB/techradar-uk.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "the-canary",
       "name": "The Canary",
       "feedCount": 1,
-      "file": "countries/GB/the-canary.json"
+      "file": "countries/GB/the-canary.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "the-conversation-uk",
       "name": "The Conversation UK",
       "feedCount": 1,
-      "file": "countries/GB/the-conversation-uk.json"
+      "file": "countries/GB/the-conversation-uk.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "the-independent",
       "name": "The Independent",
       "feedCount": 5,
-      "file": "countries/GB/the-independent.json"
+      "file": "countries/GB/the-independent.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "the-irish-news",
       "name": "The Irish News",
       "feedCount": 1,
-      "file": "countries/GB/the-irish-news.json"
+      "file": "countries/GB/the-irish-news.json",
+      "coverage": [
+        [
+          "Northern Ireland",
+          "Belfast",
+          false
+        ]
+      ]
     },
     {
       "id": "the-register",
       "name": "The Register",
       "feedCount": 1,
-      "file": "countries/GB/the-register.json"
+      "file": "countries/GB/the-register.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "the-sun",
       "name": "The Sun",
       "feedCount": 1,
-      "file": "countries/GB/the-sun.json"
+      "file": "countries/GB/the-sun.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "this-is-money",
       "name": "This is Money",
       "feedCount": 1,
-      "file": "countries/GB/this-is-money.json"
+      "file": "countries/GB/this-is-money.json",
+      "coverage": [
+        [
+          "",
+          "",
+          false
+        ]
+      ]
     },
     {
       "id": "walesonline",
       "name": "WalesOnline",
       "feedCount": 1,
-      "file": "countries/GB/walesonline.json"
+      "file": "countries/GB/walesonline.json",
+      "coverage": [
+        [
+          "Wales",
+          "Cardiff",
+          false
+        ]
+      ]
     }
   ]
 }
