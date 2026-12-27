@@ -11,7 +11,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/national/feeder/default.rss",
@@ -20,7 +21,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/international/feeder/default.rss",
@@ -29,7 +31,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/business/feeder/default.rss",
@@ -38,7 +41,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
@@ -47,7 +51,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
@@ -56,7 +61,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/sport/feeder/default.rss",
@@ -65,7 +71,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/entertainment/feeder/default.rss",
@@ -74,7 +81,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/life-and-style/feeder/default.rss",
@@ -83,7 +91,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/sci-tech/health/feeder/default.rss",
@@ -92,7 +101,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/opinion/feeder/default.rss",
@@ -101,7 +111,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss",
@@ -110,7 +121,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/education/feeder/default.rss",
@@ -119,7 +131,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/cities/Delhi/feeder/default.rss",
@@ -128,7 +141,8 @@
       "city": "New Delhi",
       "region": "Delhi",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/cities/mumbai/feeder/default.rss",
@@ -137,7 +151,8 @@
       "city": "Mumbai",
       "region": "Maharashtra",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/cities/bangalore/feeder/default.rss",
@@ -146,7 +161,8 @@
       "city": "Bengaluru",
       "region": "Karnataka",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/cities/chennai/feeder/default.rss",
@@ -155,7 +171,8 @@
       "city": "Chennai",
       "region": "Tamil Nadu",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/cities/Coimbatore/feeder/default.rss",
@@ -164,7 +181,8 @@
       "city": "Coimbatore",
       "region": "Tamil Nadu",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/cities/Hyderabad/feeder/default.rss",
@@ -173,7 +191,8 @@
       "city": "Hyderabad",
       "region": "Telangana",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/cities/kolkata/feeder/default.rss",
@@ -182,7 +201,8 @@
       "city": "Kolkata",
       "region": "West Bengal",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/cities/Kochi/feeder/default.rss",
@@ -191,7 +211,8 @@
       "city": "Kochi",
       "region": "Kerala",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/cities/Thiruvananthapuram/feeder/default.rss",
@@ -200,7 +221,8 @@
       "city": "Thiruvananthapuram",
       "region": "Kerala",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/cities/Visakhapatnam/feeder/default.rss",
@@ -209,7 +231,8 @@
       "city": "Visakhapatnam",
       "region": "Andhra Pradesh",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.thehindu.com/news/cities/puducherry/feeder/default.rss",
@@ -218,7 +241,8 @@
       "city": "Puducherry",
       "region": "Puducherry",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

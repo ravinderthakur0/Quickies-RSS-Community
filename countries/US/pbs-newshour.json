@@ -11,7 +11,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.pbs.org/newshour/feeds/rss/politics",
@@ -20,7 +21,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
@@ -29,7 +31,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

@@ -12,12 +12,98 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "Western Australia",
           "Perth",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "d1c47b28e657ef5f",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "b372bd2ba2141327",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "5357198db71ce075",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "72792100479e3767",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "ed26999dba86c04a",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "ac020011672aad20",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "dfe5cca9edd4afa2",
+          "Environment",
+          "",
+          ""
+        ],
+        [
+          "3496f31d8b82453a",
+          "Local",
+          "Western Australia",
+          "Perth"
+        ],
+        [
+          "cebd2a2f42ba4dc5",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "f5bc58c60a14b41b",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "2fbd930b17d63c4b",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "4e44def3a3ff38e0",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "36de8e1b813016dd",
+          "Science",
+          "",
+          ""
+        ],
+        [
+          "74f13c3ca66b2fb4",
+          "Health",
+          "",
+          ""
         ]
       ]
     },
@@ -30,7 +116,15 @@
         [
           "Victoria",
           "Bendigo",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "43ec82f4eeb28e24",
+          "Local",
+          "Victoria",
+          "Bendigo"
         ]
       ]
     },
@@ -43,12 +137,38 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "Queensland",
           "Brisbane",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b61baf9b762f441e",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "0d0f1f4020f01ec9",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "9086d113a7a708b5",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "d615e0f26e5d7320",
+          "Local",
+          "Queensland",
+          "Brisbane"
         ]
       ]
     },
@@ -61,7 +181,15 @@
         [
           "Western Australia",
           "Perth",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "cb6e17e71ced1efa",
+          "Local",
+          "Western Australia",
+          "Perth"
         ]
       ]
     },
@@ -74,7 +202,15 @@
         [
           "New South Wales",
           "Byron Bay",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "50282231c7181006",
+          "Local",
+          "New South Wales",
+          "Byron Bay"
         ]
       ]
     },
@@ -87,7 +223,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "bd4eb9280f65db08",
+          "Lifestyle",
+          "",
+          ""
         ]
       ]
     },
@@ -100,7 +244,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "8001abbcf5e3630e",
+          "Politics",
+          "",
+          ""
         ]
       ]
     },
@@ -113,7 +265,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6f3fffb9c8cc63d1",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -126,7 +286,15 @@
         [
           "New South Wales",
           "Wollongong",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "04772bb374228e7a",
+          "Local",
+          "New South Wales",
+          "Wollongong"
         ]
       ]
     },
@@ -139,7 +307,15 @@
         [
           "New South Wales",
           "Newcastle",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f8914c1dc18d3a89",
+          "Local",
+          "New South Wales",
+          "Newcastle"
         ]
       ]
     },
@@ -152,7 +328,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "53c21a8e932b6fca",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -165,7 +349,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c099c0f1a4584977",
+          "Entertainment",
+          "",
+          ""
         ]
       ]
     },
@@ -178,7 +370,15 @@
         [
           "Western Australia",
           "Perth",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "be94f8c15ea98f7b",
+          "Local",
+          "Western Australia",
+          "Perth"
         ]
       ]
     },
@@ -191,7 +391,15 @@
         [
           "Australian Capital Territory",
           "Canberra",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "29b15894b87700db",
+          "Local",
+          "Australian Capital Territory",
+          "Canberra"
         ]
       ]
     },
@@ -204,7 +412,27 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "695b83deb08e4f03",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "6e18c19f088c9c3e",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "c9c01f8ee44e94e5",
+          "World",
+          "",
+          ""
         ]
       ]
     },
@@ -217,7 +445,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "92122437c96db05f",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -230,7 +466,15 @@
         [
           "Western Australia",
           "Bunbury",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3a2a68b45364692a",
+          "Local",
+          "Western Australia",
+          "Bunbury"
         ]
       ]
     },
@@ -243,7 +487,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "740a292e8963d1d7",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -256,7 +508,15 @@
         [
           "Tasmania",
           "Hobart",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "fbad46f364ee298f",
+          "Local",
+          "Tasmania",
+          "Hobart"
         ]
       ]
     },
@@ -269,7 +529,15 @@
         [
           "Tasmania",
           "Burnie",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "61a489638abf5e00",
+          "Local",
+          "Tasmania",
+          "Burnie"
         ]
       ]
     },
@@ -282,12 +550,68 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "Victoria",
           "Melbourne",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "abccb225fcff6c5e",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "e07dfbcef290fab1",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "799bdf4be36bb92d",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "c72e10e68cc33ba9",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "a94f8120b238caea",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "8e5af5d2c911dc8a",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "eda3b78acd016bfa",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "9d564893dfa094b1",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "d2a1e598dfc522a3",
+          "Local",
+          "Victoria",
+          "Melbourne"
         ]
       ]
     },
@@ -300,7 +624,15 @@
         [
           "South Australia",
           "Mount Gambier",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "dcc44d7c62fe52eb",
+          "Local",
+          "South Australia",
+          "Mount Gambier"
         ]
       ]
     },
@@ -313,7 +645,15 @@
         [
           "Australian Capital Territory",
           "Canberra",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "42730adb107e19bf",
+          "Local",
+          "Australian Capital Territory",
+          "Canberra"
         ]
       ]
     },
@@ -326,7 +666,27 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c7d36f105d12148a",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "3b01ea1104c7599a",
+          "Health",
+          "",
+          ""
+        ],
+        [
+          "acf505646764fdba",
+          "Education",
+          "",
+          ""
         ]
       ]
     },
@@ -339,7 +699,15 @@
         [
           "Victoria",
           "Ballarat",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e60acfe539f133f2",
+          "Local",
+          "Victoria",
+          "Ballarat"
         ]
       ]
     },
@@ -352,7 +720,15 @@
         [
           "Tasmania",
           "Launceston",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "bb57d07e765e20cc",
+          "Local",
+          "Tasmania",
+          "Launceston"
         ]
       ]
     },
@@ -365,7 +741,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f19dac8f5a30635f",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -378,7 +762,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "7122ff1f6b5e5627",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -391,7 +783,15 @@
         [
           "Victoria",
           "Warrnambool",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "50695b03032d76bc",
+          "Local",
+          "Victoria",
+          "Warrnambool"
         ]
       ]
     },
@@ -404,12 +804,74 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "New South Wales",
           "Sydney",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "240012d458e538f9",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "6093e6e6b61e8461",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "b9e808a8ea7fa225",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "10e8cb724547247b",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "0ce58f57a990658e",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "05c7c44f7eb3acb6",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "abf1d5b4f404670e",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "86c277c19b9225c0",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "4a28aee7e9dcec9f",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "d8d08863d0c4d940",
+          "Local",
+          "New South Wales",
+          "Sydney"
         ]
       ]
     },
@@ -422,7 +884,15 @@
         [
           "Western Australia",
           "Perth",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f6b5d8b953d22988",
+          "Local",
+          "Western Australia",
+          "Perth"
         ]
       ]
     },
@@ -435,12 +905,32 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "Western Australia",
           "Perth",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "a16534bda3e90a69",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "6cce192a019f51e7",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "e5cd2c488c40d7df",
+          "Local",
+          "Western Australia",
+          "Perth"
         ]
       ]
     },
@@ -453,7 +943,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6eaf5b969dc200e3",
+          "Tech",
+          "",
+          ""
         ]
       ]
     }

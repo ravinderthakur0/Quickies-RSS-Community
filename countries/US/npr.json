@@ -11,7 +11,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.npr.org/1004/rss.xml",
@@ -20,7 +21,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.npr.org/1014/rss.xml",
@@ -29,7 +31,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.npr.org/1006/rss.xml",
@@ -38,7 +41,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.npr.org/1007/rss.xml",
@@ -47,7 +51,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.npr.org/510355/podcast.xml",
@@ -56,7 +61,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.npr.org/1128/rss.xml",
@@ -65,7 +71,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

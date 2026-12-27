@@ -11,7 +11,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
@@ -20,7 +21,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
@@ -29,7 +31,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
@@ -38,7 +41,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
@@ -47,7 +51,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
@@ -56,7 +61,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/FashionandStyle.xml",
@@ -65,7 +71,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/Health.xml",
@@ -74,7 +81,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml",
@@ -83,7 +91,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml",
@@ -92,7 +101,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

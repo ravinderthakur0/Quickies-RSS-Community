@@ -11,7 +11,8 @@
       "city": "Invercargill",
       "region": "Southland",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

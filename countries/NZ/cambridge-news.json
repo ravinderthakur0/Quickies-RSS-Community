@@ -11,7 +11,8 @@
       "city": "Cambridge",
       "region": "Waikato",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

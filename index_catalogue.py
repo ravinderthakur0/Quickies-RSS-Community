@@ -1,6 +1,9 @@
-"""Refresh compact selection metadata after a reviewed publisher pack edit."""
+"""Refresh the compact directory after reviewing source metadata."""
+from hashlib import sha256
 from pathlib import Path
+from urllib.parse import urlsplit, parse_qsl
 import json
+import re
 
 ROOT = Path(__file__).resolve().parent
 
@@ -13,37 +16,63 @@ def write(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
+def unrestricted(row):
+    return (row.get("appImportAllowed", True) is True
+            and row.get("enabled", True) is True
+            and row.get("authorized", True) is True
+            and not any(row.get(k) for k in ("removed", "blocked", "restricted", "private"))
+            and row.get("usagePermission", "approved") == "approved"
+            and row.get("access", "public") == "public"
+            and row.get("rightsStatus", "unverified") in
+            {"unverified", "approved", "verified", "permitted", "licensed"})
+
+
 def allowed(feed):
-    return (feed.get("appImportAllowed") is True
-            and feed.get("rightsStatus") in {"approved", "verified", "permitted", "licensed"}
-            and feed.get("usagePermission", "approved") == "approved"
-            and feed.get("enabled", True) is True
-            and not feed.get("removed") and not feed.get("blocked")
-            and feed["url"].startswith("https://"))
+    url = urlsplit(feed["url"])
+    return (unrestricted(feed) and feed.get("appImportAllowed") is True
+            and (feed.get("access") == "public" or
+                 feed.get("rightsStatus") in {"approved", "verified", "permitted", "licensed"})
+            and url.scheme == "https" and url.port in (None, 443)
+            and url.username is None and not url.fragment
+            and re.fullmatch(r"(?:[a-z0-9-]+\.)+[a-z]{2,63}", url.hostname or "")
+            and url.hostname.split(".")[-1] not in {"local","internal","lan","localhost","test","invalid","onion"}
+            and not any(re.search(r"pass|secret|token|api[_-]?key|auth|signature|^key$|^sig$|session|credential|^jwt$", k, re.I)
+                        for k, _ in parse_qsl(url.query, keep_blank_values=True)))
 
 
 def update(country):
     path = ROOT / country["file"]
     index = read(path)
     total = 0
+    seen = set()
     for publisher in index["publishers"]:
         pack = read(ROOT / publisher["file"])
         assert pack["country"] == country["code"] and pack["id"] == publisher["id"]
         assert pack["publisher"] == publisher["name"]
         coverage = {}
+        choices = []
+        enabled = all(map(unrestricted, (country, index, publisher, pack)))
         for feed in pack["feeds"]:
             region = feed.get("region") or ""
             city = feed.get("city") or ""
             if (feed["category"] == "Local") != bool(region) or (city and not region):
                 continue
             key = region, city
-            coverage[key] = coverage.get(key, False) or allowed(feed)
+            public = enabled and allowed(feed)
+            coverage[key] = coverage.get(key, False) or public
+            if public:
+                ref = sha256(feed["url"].encode()).hexdigest()[:16]
+                assert ref not in seen, "Duplicate reference"
+                seen.add(ref)
+                choices.append([ref, feed["category"], region, city])
+        publisher["choices"] = choices
         publisher["coverage"] = [[*k, v] for k, v in sorted(coverage.items())]
         publisher["feedCount"] = len(pack["feeds"])
         total += publisher["feedCount"]
     country["feedCount"] = total
     country["publisherCount"] = len(index["publishers"])
     write(path, index)
+    assert path.stat().st_size <= 128 * 1024
 
 
 if __name__ == "__main__":
@@ -51,3 +80,8 @@ if __name__ == "__main__":
     for item in catalogue["countries"]:
         update(item)
     write(ROOT / "catalogue.json", catalogue)
+    audio = ROOT / "audio/catalogue.json"
+    assert audio.stat().st_size <= 512 * 1024
+    for row in read(audio)["sources"]:
+        if row.get("appImportAllowed") is True:
+            assert allowed(row), "Recheck audio access and restrictions"

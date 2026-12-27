@@ -11,7 +11,8 @@
       "city": "Cardiff",
       "region": "Wales",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

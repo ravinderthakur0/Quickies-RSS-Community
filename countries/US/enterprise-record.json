@@ -11,7 +11,8 @@
       "city": null,
       "region": "North Carolina",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

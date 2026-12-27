@@ -11,7 +11,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.livemint.com/rss/politics",
@@ -20,7 +21,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.livemint.com/rss/markets",
@@ -29,7 +31,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.livemint.com/rss/companies",
@@ -38,7 +41,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.livemint.com/rss/opinion",
@@ -47,7 +51,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

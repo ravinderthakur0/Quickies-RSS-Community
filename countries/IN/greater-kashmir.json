@@ -11,7 +11,8 @@
       "city": "Srinagar",
       "region": "Jammu and Kashmir",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

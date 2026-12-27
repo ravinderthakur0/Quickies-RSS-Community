@@ -11,7 +11,8 @@
       "city": "Tauranga",
       "region": "Bay of Plenty",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

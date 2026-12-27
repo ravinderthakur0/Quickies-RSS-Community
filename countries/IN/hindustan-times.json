@@ -11,7 +11,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml",
@@ -20,7 +21,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml",
@@ -29,7 +31,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml",
@@ -38,7 +41,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/lifestyle/rssfeed.xml",
@@ -47,7 +51,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml",
@@ -56,7 +61,8 @@
       "city": "New Delhi",
       "region": "Delhi",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/cities/mumbai-news/rssfeed.xml",
@@ -65,7 +71,8 @@
       "city": "Mumbai",
       "region": "Maharashtra",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/cities/pune-news/rssfeed.xml",
@@ -74,7 +81,8 @@
       "city": "Pune",
       "region": "Maharashtra",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/cities/bengaluru-news/rssfeed.xml",
@@ -83,7 +91,8 @@
       "city": "Bengaluru",
       "region": "Karnataka",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/cities/kolkata-news/rssfeed.xml",
@@ -92,7 +101,8 @@
       "city": "Kolkata",
       "region": "West Bengal",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/cities/lucknow-news/rssfeed.xml",
@@ -101,7 +111,8 @@
       "city": "Lucknow",
       "region": "Uttar Pradesh",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/cities/noida-news/rssfeed.xml",
@@ -110,7 +121,8 @@
       "city": "Noida",
       "region": "Uttar Pradesh",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/cities/chandigarh-news/rssfeed.xml",
@@ -119,7 +131,8 @@
       "city": "Chandigarh",
       "region": "Chandigarh",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml",
@@ -128,7 +141,8 @@
       "city": "Patna",
       "region": "Bihar",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/sports/rssfeed.xml",
@@ -137,7 +151,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/sports/world-chess-championship/rssfeed.xml",
@@ -146,7 +161,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/business/rssfeed.xml",
@@ -155,7 +171,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/real-estate/rssfeed.xml",
@@ -164,7 +181,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/nri/rssfeed.xml",
@@ -173,7 +191,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/htcity/rssfeed.xml",
@@ -182,7 +201,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/education/rssfeed.xml",
@@ -191,7 +211,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/technology/rssfeed.xml",
@@ -200,7 +221,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/astrology/rssfeed.xml",
@@ -209,7 +231,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/latest/rssfeed.xml",
@@ -218,7 +241,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/cities/rssfeed.xml",
@@ -227,7 +251,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.hindustantimes.com/feeds/rss/trending/rssfeed.xml",
@@ -236,7 +261,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

@@ -12,7 +12,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "54ae7bee934fd5c7",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -27,7 +35,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "business-standard",
@@ -40,7 +49,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "dainik-bhaskar-hindi",
@@ -53,7 +63,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "divya-bhaskar-gujarati",
@@ -66,7 +77,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "economic-times",
@@ -77,7 +89,27 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "def63f89316c07d8",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "d236cdc9759fa298",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "77fee367122ec2bf",
+          "Immigration",
+          "",
+          ""
         ]
       ]
     },
@@ -90,7 +122,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "9ff1db67a61302ef",
+          "Sports",
+          "",
+          ""
         ]
       ]
     },
@@ -103,7 +143,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f3b7e8111b93c9ba",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -116,7 +164,15 @@
         [
           "Jammu and Kashmir",
           "Srinagar",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "33eebdc9edbb79fa",
+          "Local",
+          "Jammu and Kashmir",
+          "Srinagar"
         ]
       ]
     },
@@ -129,52 +185,210 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "Bihar",
           "Patna",
-          false
+          true
         ],
         [
           "Chandigarh",
           "Chandigarh",
-          false
+          true
         ],
         [
           "Delhi",
           "New Delhi",
-          false
+          true
         ],
         [
           "Karnataka",
           "Bengaluru",
-          false
+          true
         ],
         [
           "Maharashtra",
           "Mumbai",
-          false
+          true
         ],
         [
           "Maharashtra",
           "Pune",
-          false
+          true
         ],
         [
           "Uttar Pradesh",
           "Lucknow",
-          false
+          true
         ],
         [
           "Uttar Pradesh",
           "Noida",
-          false
+          true
         ],
         [
           "West Bengal",
           "Kolkata",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b495bf84fdea3d0b",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "021bc9b6765e5283",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "8bc55aaf6435646d",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "ee145b1c73b63af6",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "63c0811dd4ae1327",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "2d2b662f3dbe2280",
+          "Local",
+          "Delhi",
+          "New Delhi"
+        ],
+        [
+          "2753ab8e06dbcf34",
+          "Local",
+          "Maharashtra",
+          "Mumbai"
+        ],
+        [
+          "e982c7ab738bc657",
+          "Local",
+          "Maharashtra",
+          "Pune"
+        ],
+        [
+          "ea7427c046ceb95c",
+          "Local",
+          "Karnataka",
+          "Bengaluru"
+        ],
+        [
+          "63c29e1197d6aec5",
+          "Local",
+          "West Bengal",
+          "Kolkata"
+        ],
+        [
+          "b069d46ed5de0b0a",
+          "Local",
+          "Uttar Pradesh",
+          "Lucknow"
+        ],
+        [
+          "051264dfa5f73030",
+          "Local",
+          "Uttar Pradesh",
+          "Noida"
+        ],
+        [
+          "feeab52e5c2230a7",
+          "Local",
+          "Chandigarh",
+          "Chandigarh"
+        ],
+        [
+          "deff7d2998156a14",
+          "Local",
+          "Bihar",
+          "Patna"
+        ],
+        [
+          "d93a755713ca7dca",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "9367f6c9d92b8042",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "1da3fb558a3a0753",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "26d89c6eef6024e7",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "80489404163c1eb6",
+          "Immigration",
+          "",
+          ""
+        ],
+        [
+          "bb311556b7e519ec",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "be45677a455a7c34",
+          "Education",
+          "",
+          ""
+        ],
+        [
+          "c96694db4924ae6c",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "e4dd8890c63a8d02",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "914e5b77bc2fa8a5",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "193bc6b30b3bcfc1",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "a10f71117ee94255",
+          "Trending",
+          "",
+          ""
         ]
       ]
     },
@@ -187,7 +401,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f407c8c1cc8f509f",
+          "Tech",
+          "",
+          ""
         ]
       ]
     },
@@ -200,7 +422,33 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "ba404cd118a74b67",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "25413859b805dee7",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "74999564085a3c9e",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "6fde338522c9cce9",
+          "Politics",
+          "",
+          ""
         ]
       ]
     },
@@ -213,7 +461,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "63ddff3699ddfcda",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -226,157 +482,717 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "Arunachal Pradesh",
           "",
-          false
+          true
         ],
         [
           "Assam",
           "",
-          false
+          true
         ],
         [
           "Chandigarh",
           "Chandigarh",
-          false
+          true
         ],
         [
           "Delhi",
           "New Delhi",
-          false
+          true
         ],
         [
           "Gujarat",
           "Ahmedabad",
-          false
+          true
         ],
         [
           "Gujarat",
           "Vadodara",
-          false
+          true
         ],
         [
           "Jammu and Kashmir",
           "Jammu",
-          false
+          true
         ],
         [
           "Karnataka",
           "Bengaluru",
-          false
+          true
         ],
         [
           "Karnataka",
           "Mangaluru",
-          false
+          true
         ],
         [
           "Karnataka",
           "Mysuru",
-          false
+          true
         ],
         [
           "Kerala",
           "",
-          false
+          true
         ],
         [
           "Madhya Pradesh",
           "Bhopal",
-          false
+          true
         ],
         [
           "Maharashtra",
           "Mumbai",
-          false
+          true
         ],
         [
           "Maharashtra",
           "Nagpur",
-          false
+          true
         ],
         [
           "Maharashtra",
           "Nashik",
-          false
+          true
         ],
         [
           "Maharashtra",
           "Navi Mumbai",
-          false
+          true
         ],
         [
           "Maharashtra",
           "Pune",
-          false
+          true
         ],
         [
           "Manipur",
           "",
-          false
+          true
         ],
         [
           "Meghalaya",
           "",
-          false
+          true
         ],
         [
           "Mizoram",
           "",
-          false
+          true
         ],
         [
           "Nagaland",
           "",
-          false
+          true
         ],
         [
           "Odisha",
           "Bhubaneswar",
-          false
+          true
         ],
         [
           "Punjab",
           "Amritsar",
-          false
+          true
         ],
         [
           "Punjab",
           "Jalandhar",
-          false
+          true
         ],
         [
           "Punjab",
           "Ludhiana",
-          false
+          true
         ],
         [
           "Rajasthan",
           "Jaipur",
-          false
+          true
         ],
         [
           "Tamil Nadu",
           "Chennai",
-          false
+          true
         ],
         [
           "Telangana",
           "Hyderabad",
-          false
+          true
         ],
         [
           "Uttar Pradesh",
           "Lucknow",
-          false
+          true
         ],
         [
           "West Bengal",
           "Kolkata",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e6c162f95fc53582",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "ff8ae63132136b7f",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "7b782ba51df1ab7c",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "0c63157e9d119f65",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "7c3b1497ffa8a659",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "e76f509362f8fcda",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "9b17cad22c44ffec",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "8cd9313b6a164b66",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "bd27f81eb81f40f4",
+          "Health",
+          "",
+          ""
+        ],
+        [
+          "d667fcbbf13e27e9",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "cda61a0883823f6c",
+          "Education",
+          "",
+          ""
+        ],
+        [
+          "8926bc7473d19e40",
+          "Local",
+          "Delhi",
+          "New Delhi"
+        ],
+        [
+          "d8b22f77fdaac956",
+          "Local",
+          "Maharashtra",
+          "Mumbai"
+        ],
+        [
+          "516f875ec4893dc9",
+          "Local",
+          "Maharashtra",
+          "Pune"
+        ],
+        [
+          "c21da0669b2cad16",
+          "Local",
+          "Karnataka",
+          "Bengaluru"
+        ],
+        [
+          "78d28f8c7ece5441",
+          "Local",
+          "West Bengal",
+          "Kolkata"
+        ],
+        [
+          "eebec3a99c510809",
+          "Local",
+          "Gujarat",
+          "Ahmedabad"
+        ],
+        [
+          "688fb5fe0f1dc0f6",
+          "Local",
+          "Uttar Pradesh",
+          "Lucknow"
+        ],
+        [
+          "13441d9eaa3fa3e8",
+          "Local",
+          "Chandigarh",
+          "Chandigarh"
+        ],
+        [
+          "423ed32f43821c83",
+          "Local",
+          "Punjab",
+          "Amritsar"
+        ],
+        [
+          "2399f6b7bf52199d",
+          "Local",
+          "Gujarat",
+          "Vadodara"
+        ],
+        [
+          "6f9df2ab7b37a0c8",
+          "Local",
+          "Madhya Pradesh",
+          "Bhopal"
+        ],
+        [
+          "2698cddc26eb29a3",
+          "Local",
+          "Odisha",
+          "Bhubaneswar"
+        ],
+        [
+          "ab17502fc4486e93",
+          "Local",
+          "Tamil Nadu",
+          "Chennai"
+        ],
+        [
+          "f64bf0ef46b66e47",
+          "Local",
+          "Telangana",
+          "Hyderabad"
+        ],
+        [
+          "c7866c5c5ba3563b",
+          "Local",
+          "Rajasthan",
+          "Jaipur"
+        ],
+        [
+          "e0de8b9f60811a3a",
+          "Local",
+          "Punjab",
+          "Jalandhar"
+        ],
+        [
+          "4749737e9d0341d9",
+          "Local",
+          "Jammu and Kashmir",
+          "Jammu"
+        ],
+        [
+          "ccea625b162685df",
+          "Local",
+          "Punjab",
+          "Ludhiana"
+        ],
+        [
+          "25313866c2ace121",
+          "Local",
+          "Karnataka",
+          "Mangaluru"
+        ],
+        [
+          "b0998e1ba3b008c8",
+          "Local",
+          "Karnataka",
+          "Mysuru"
+        ],
+        [
+          "c19a545804a196d4",
+          "Local",
+          "Maharashtra",
+          "Nagpur"
+        ],
+        [
+          "519a6474e0accc7c",
+          "Local",
+          "Maharashtra",
+          "Nashik"
+        ],
+        [
+          "63b3fbea95691f72",
+          "Local",
+          "Maharashtra",
+          "Navi Mumbai"
+        ],
+        [
+          "fd730ec08fb6018a",
+          "Local",
+          "Arunachal Pradesh",
+          ""
+        ],
+        [
+          "f2d46fdc6a0b19d7",
+          "Local",
+          "Assam",
+          ""
+        ],
+        [
+          "a937398f7b4a3c29",
+          "Local",
+          "Manipur",
+          ""
+        ],
+        [
+          "17e18189f10acaa9",
+          "Local",
+          "Meghalaya",
+          ""
+        ],
+        [
+          "d45eda4be50f6542",
+          "Local",
+          "Mizoram",
+          ""
+        ],
+        [
+          "2c3029143b8dee52",
+          "Local",
+          "Nagaland",
+          ""
+        ],
+        [
+          "bdfd93b4e2662ecc",
+          "Local",
+          "Kerala",
+          ""
+        ],
+        [
+          "7f27c1a7667a628d",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "ed3ab70101bf5bee",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "d69fce2227aa5187",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "5e73e2fba264b248",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "82e19ae303eba719",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "33577683214307e4",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "49930226af89165e",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "ac96c282512ed8ae",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "8f7b083bd777dd02",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "c76b3512ebe177bb",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "b260d32f0e59e5d8",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "6fd6ba8caad01bb2",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "08d4f8a50a90ab7e",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "63b7d24a158d6e19",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "dfa9f2178be7d6b9",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "a61faf206cbc60d7",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "8f40470106fe7767",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "146c485fefd215e6",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "afad17bc35ae5fc5",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "f3be5f8f73275c4c",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "c558d61b57e0ffe1",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "8f4ff437572f9c79",
+          "Education",
+          "",
+          ""
+        ],
+        [
+          "5fad168d67e89ccb",
+          "Education",
+          "",
+          ""
+        ],
+        [
+          "266e4b3f6eab6912",
+          "Education",
+          "",
+          ""
+        ],
+        [
+          "54cb69f55c7c3f10",
+          "Education",
+          "",
+          ""
+        ],
+        [
+          "64f9407fdb578f44",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "fc02c2c0e1d75cd5",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "51fbdd730e218a6a",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "f9d189c2be1d69cd",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "0d6ca2c55bc36651",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "3bcf57352891d508",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "3f924faaebaf5671",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "bd4b2cd2785760cb",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "a01049e96c6672e2",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "51bedf1625843a7c",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "04aa15d1e686c3f8",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "3caf6493b68f10ef",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "a0914768462fff75",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "77dc25d3754180e6",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "8465e407ac92c8bd",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "476f22d77a07b007",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "034444663cd75f8b",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "460c30fdc62dce80",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "ec4fa0477c6a8a93",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "30e5d26ff3771965",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "d57e6040bac1385c",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "67594705cc6d72ec",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "0ada2c6b31b6be51",
+          "Environment",
+          "",
+          ""
+        ],
+        [
+          "8fb8e86aadef70b8",
+          "Environment",
+          "",
+          ""
+        ],
+        [
+          "7808791ad2662591",
+          "Health",
+          "",
+          ""
+        ],
+        [
+          "7b76c11ac9524f8f",
+          "Science",
+          "",
+          ""
+        ],
+        [
+          "2d2fad8e58e54d08",
+          "Politics",
+          "",
+          ""
         ]
       ]
     },
@@ -389,7 +1205,45 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b6a41a8b0206229c",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "4c542fa43157eb6a",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "492a47b0ed0f9005",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "ab23cc5e3d30324a",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "22cedf2e281e7dd9",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "92824a5408a50c81",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -402,7 +1256,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e877deb2020f23fa",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -415,7 +1277,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "87615eef1ed9f5e6",
+          "Tech",
+          "",
+          ""
         ]
       ]
     },
@@ -428,7 +1298,15 @@
         [
           "Maharashtra",
           "Mumbai",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "fa7ff3808bdd53b0",
+          "Local",
+          "Maharashtra",
+          "Mumbai"
         ]
       ]
     },
@@ -441,7 +1319,39 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "1f44c63a099a8c51",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "00693a7d314f69fb",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "9cc37220feece1ed",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "527458489b089827",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "aaa4a7966ac831c8",
+          "Politics",
+          "",
+          ""
         ]
       ]
     },
@@ -454,7 +1364,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b114544a6e3d2095",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -467,12 +1385,26 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "Kerala",
           "Kochi",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "a3c2e49bd6d6de9e",
+          "Local",
+          "Kerala",
+          "Kochi"
+        ],
+        [
+          "bebeba766a36d49b",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -485,7 +1417,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "54a7c5e11536de8d",
+          "Politics",
+          "",
+          ""
         ]
       ]
     },
@@ -498,7 +1438,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "61bb71bb1f7eee06",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -511,7 +1459,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "9041d52b0ab68268",
+          "Politics",
+          "",
+          ""
         ]
       ]
     },
@@ -524,7 +1480,15 @@
         [
           "Telangana",
           "Hyderabad",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "48d20538c8d05ef6",
+          "Local",
+          "Telangana",
+          "Hyderabad"
         ]
       ]
     },
@@ -537,7 +1501,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f78beb540f8376ed",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -550,62 +1522,208 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "Andhra Pradesh",
           "Visakhapatnam",
-          false
+          true
         ],
         [
           "Delhi",
           "New Delhi",
-          false
+          true
         ],
         [
           "Karnataka",
           "Bengaluru",
-          false
+          true
         ],
         [
           "Kerala",
           "Kochi",
-          false
+          true
         ],
         [
           "Kerala",
           "Thiruvananthapuram",
-          false
+          true
         ],
         [
           "Maharashtra",
           "Mumbai",
-          false
+          true
         ],
         [
           "Puducherry",
           "Puducherry",
-          false
+          true
         ],
         [
           "Tamil Nadu",
           "Chennai",
-          false
+          true
         ],
         [
           "Tamil Nadu",
           "Coimbatore",
-          false
+          true
         ],
         [
           "Telangana",
           "Hyderabad",
-          false
+          true
         ],
         [
           "West Bengal",
           "Kolkata",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "659d18e3aa3a552c",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "f733cf90a1a02d84",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "fea6b74165b0a223",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "5be69f15cb60fd72",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "406a767d28d426e5",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "803219ee2b933329",
+          "Science",
+          "",
+          ""
+        ],
+        [
+          "27cd6b4dd0e9dd0c",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "e6bc0ad969f85b13",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "29f1f48c3c4cb237",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "c8d9cdd433c82bbc",
+          "Health",
+          "",
+          ""
+        ],
+        [
+          "5325de92e56ddf69",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "a230593139a06838",
+          "Environment",
+          "",
+          ""
+        ],
+        [
+          "ce0c01b933242c1f",
+          "Education",
+          "",
+          ""
+        ],
+        [
+          "97b66a403796c748",
+          "Local",
+          "Delhi",
+          "New Delhi"
+        ],
+        [
+          "fee442aefe275e34",
+          "Local",
+          "Maharashtra",
+          "Mumbai"
+        ],
+        [
+          "56642870f684cdbe",
+          "Local",
+          "Karnataka",
+          "Bengaluru"
+        ],
+        [
+          "1f254f99149819c4",
+          "Local",
+          "Tamil Nadu",
+          "Chennai"
+        ],
+        [
+          "f8c40dc587ef6e2a",
+          "Local",
+          "Tamil Nadu",
+          "Coimbatore"
+        ],
+        [
+          "e301a80379d21502",
+          "Local",
+          "Telangana",
+          "Hyderabad"
+        ],
+        [
+          "b9745f2fddd2e4e4",
+          "Local",
+          "West Bengal",
+          "Kolkata"
+        ],
+        [
+          "df2526f064011d53",
+          "Local",
+          "Kerala",
+          "Kochi"
+        ],
+        [
+          "a0d7f698076602fb",
+          "Local",
+          "Kerala",
+          "Thiruvananthapuram"
+        ],
+        [
+          "58300a97962efb8c",
+          "Local",
+          "Andhra Pradesh",
+          "Visakhapatnam"
+        ],
+        [
+          "271dddd4ac4d52d6",
+          "Local",
+          "Puducherry",
+          "Puducherry"
         ]
       ]
     },
@@ -618,157 +1736,441 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "Assam",
           "Guwahati",
-          false
+          true
         ],
         [
           "Bihar",
           "Patna",
-          false
+          true
         ],
         [
           "Chandigarh",
           "Chandigarh",
-          false
+          true
         ],
         [
           "Delhi",
           "New Delhi",
-          false
+          true
         ],
         [
           "Goa",
           "Panaji",
-          false
+          true
         ],
         [
           "Gujarat",
           "Ahmedabad",
-          false
+          true
         ],
         [
           "Gujarat",
           "Rajkot",
-          false
+          true
         ],
         [
           "Gujarat",
           "Surat",
-          false
+          true
         ],
         [
           "Haryana",
           "Gurugram",
-          false
+          true
         ],
         [
           "Karnataka",
           "Bengaluru",
-          false
+          true
         ],
         [
           "Karnataka",
           "Mysuru",
-          false
+          true
         ],
         [
           "Kerala",
           "Thiruvananthapuram",
-          false
+          true
         ],
         [
           "Madhya Pradesh",
           "Bhopal",
-          false
+          true
         ],
         [
           "Madhya Pradesh",
           "Indore",
-          false
+          true
         ],
         [
           "Maharashtra",
           "Mumbai",
-          false
+          true
         ],
         [
           "Maharashtra",
           "Nagpur",
-          false
+          true
         ],
         [
           "Maharashtra",
           "Pune",
-          false
+          true
         ],
         [
           "Maharashtra",
           "Thane",
-          false
+          true
         ],
         [
           "Odisha",
           "Bhubaneswar",
-          false
+          true
         ],
         [
           "Punjab",
           "Ludhiana",
-          false
+          true
         ],
         [
           "Rajasthan",
           "Jaipur",
-          false
+          true
         ],
         [
           "Tamil Nadu",
           "Chennai",
-          false
+          true
         ],
         [
           "Tamil Nadu",
           "Coimbatore",
-          false
+          true
         ],
         [
           "Telangana",
           "Hyderabad",
-          false
+          true
         ],
         [
           "Uttar Pradesh",
           "Kanpur",
-          false
+          true
         ],
         [
           "Uttar Pradesh",
           "Lucknow",
-          false
+          true
         ],
         [
           "Uttar Pradesh",
           "Noida",
-          false
+          true
         ],
         [
           "Uttar Pradesh",
           "Prayagraj",
-          false
+          true
         ],
         [
           "Uttar Pradesh",
           "Varanasi",
-          false
+          true
         ],
         [
           "West Bengal",
           "Kolkata",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b30e3231ec8a99e5",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "dd0d7e7448d391ea",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "c59be43c0f929ebb",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "be82a9f394893307",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "7c34f01c2750112e",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "127e818b507a90db",
+          "Science",
+          "",
+          ""
+        ],
+        [
+          "d938f71803287072",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "e05278c05f2c7af8",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "840abddbd0be7535",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "0bde187aff7114a2",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "78f1aca8531e8473",
+          "Health",
+          "",
+          ""
+        ],
+        [
+          "42732cb551610055",
+          "Education",
+          "",
+          ""
+        ],
+        [
+          "f31dbfa2a9c4c8f3",
+          "Immigration",
+          "",
+          ""
+        ],
+        [
+          "03b62007309e7e21",
+          "Local",
+          "Delhi",
+          "New Delhi"
+        ],
+        [
+          "9925437dab841c59",
+          "Local",
+          "Maharashtra",
+          "Mumbai"
+        ],
+        [
+          "aa6bc3617d6701fd",
+          "Local",
+          "Maharashtra",
+          "Pune"
+        ],
+        [
+          "c70d152914837e28",
+          "Local",
+          "Maharashtra",
+          "Nagpur"
+        ],
+        [
+          "9b42deb272c79327",
+          "Local",
+          "Karnataka",
+          "Bengaluru"
+        ],
+        [
+          "e3a1245db2eef2a2",
+          "Local",
+          "Tamil Nadu",
+          "Chennai"
+        ],
+        [
+          "258d4347c9bd8781",
+          "Local",
+          "Telangana",
+          "Hyderabad"
+        ],
+        [
+          "db7b3ed534eb58a5",
+          "Local",
+          "West Bengal",
+          "Kolkata"
+        ],
+        [
+          "af4b01f419d81146",
+          "Local",
+          "Gujarat",
+          "Ahmedabad"
+        ],
+        [
+          "1a44fb9908043bb9",
+          "Local",
+          "Gujarat",
+          "Surat"
+        ],
+        [
+          "1555b0977c7708b9",
+          "Local",
+          "Rajasthan",
+          "Jaipur"
+        ],
+        [
+          "55f8dbd2da210d48",
+          "Local",
+          "Uttar Pradesh",
+          "Lucknow"
+        ],
+        [
+          "6eddd99031a97f20",
+          "Local",
+          "Chandigarh",
+          "Chandigarh"
+        ],
+        [
+          "8a6fd8f04db66c0c",
+          "Local",
+          "Madhya Pradesh",
+          "Bhopal"
+        ],
+        [
+          "0606a31cae709f4a",
+          "Local",
+          "Madhya Pradesh",
+          "Indore"
+        ],
+        [
+          "37d2493b79452afc",
+          "Local",
+          "Bihar",
+          "Patna"
+        ],
+        [
+          "aa8b66ed065cb21d",
+          "Local",
+          "Odisha",
+          "Bhubaneswar"
+        ],
+        [
+          "e0cb60d35f60526b",
+          "Local",
+          "Assam",
+          "Guwahati"
+        ],
+        [
+          "8b1bb5757705707e",
+          "Local",
+          "Goa",
+          "Panaji"
+        ],
+        [
+          "1b281faf5afe2761",
+          "Local",
+          "Haryana",
+          "Gurugram"
+        ],
+        [
+          "62c2659291f91fa7",
+          "Local",
+          "Uttar Pradesh",
+          "Noida"
+        ],
+        [
+          "ed9f68fff65fa476",
+          "Local",
+          "Maharashtra",
+          "Thane"
+        ],
+        [
+          "1f371087ef5be22e",
+          "Local",
+          "Odisha",
+          "Bhubaneswar"
+        ],
+        [
+          "c321d9d6ff68625a",
+          "Local",
+          "Uttar Pradesh",
+          "Prayagraj"
+        ],
+        [
+          "1f75fc2f681bebb9",
+          "Local",
+          "Uttar Pradesh",
+          "Kanpur"
+        ],
+        [
+          "8ebf9536a5789035",
+          "Local",
+          "Uttar Pradesh",
+          "Varanasi"
+        ],
+        [
+          "c0d72f16b7a04fe9",
+          "Local",
+          "Punjab",
+          "Ludhiana"
+        ],
+        [
+          "a074a782eca0b33b",
+          "Local",
+          "Tamil Nadu",
+          "Coimbatore"
+        ],
+        [
+          "8b6ef04146ead417",
+          "Local",
+          "Kerala",
+          "Thiruvananthapuram"
+        ],
+        [
+          "ff7f75827ae117e2",
+          "Local",
+          "Karnataka",
+          "Mysuru"
+        ],
+        [
+          "014b78b07c631018",
+          "Local",
+          "Gujarat",
+          "Rajkot"
+        ],
+        [
+          "450873e093e7ff71",
+          "Environment",
+          "",
+          ""
+        ],
+        [
+          "dc9271df1f6d43db",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "44db3a1cea1b0802",
+          "Lifestyle",
+          "",
+          ""
         ]
       ]
     },
@@ -781,7 +2183,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "d925dc52533f58cb",
+          "Lifestyle",
+          "",
+          ""
         ]
       ]
     },
@@ -794,7 +2204,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2d84d18db43b2465",
+          "Tech",
+          "",
+          ""
         ]
       ]
     }

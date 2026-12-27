@@ -11,7 +11,8 @@
       "city": null,
       "region": "Alabama",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

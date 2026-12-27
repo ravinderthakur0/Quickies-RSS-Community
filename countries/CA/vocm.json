@@ -11,7 +11,8 @@
       "city": null,
       "region": "Newfoundland and Labrador",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

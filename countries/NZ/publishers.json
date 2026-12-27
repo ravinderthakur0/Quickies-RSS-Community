@@ -12,7 +12,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "ce0d1a2df9521515",
+          "Trending",
+          "",
+          ""
         ]
       ]
     },
@@ -25,7 +33,15 @@
         [
           "Bay of Plenty",
           "Tauranga",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2471058701c645a0",
+          "Local",
+          "Bay of Plenty",
+          "Tauranga"
         ]
       ]
     },
@@ -38,7 +54,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "a2907af2b0c2b42e",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -51,7 +75,15 @@
         [
           "Waikato",
           "Cambridge",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "305064e2043a56da",
+          "Local",
+          "Waikato",
+          "Cambridge"
         ]
       ]
     },
@@ -64,7 +96,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "fa81e041e1c72472",
+          "Lifestyle",
+          "",
+          ""
         ]
       ]
     },
@@ -77,7 +117,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "adb96e03b243f5c4",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -90,7 +138,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "ccce4aa92443d899",
+          "Environment",
+          "",
+          ""
         ]
       ]
     },
@@ -103,7 +159,15 @@
         [
           "Hawke's Bay",
           "Napier",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "8a96fff051c102d9",
+          "Local",
+          "Hawke's Bay",
+          "Napier"
         ]
       ]
     },
@@ -116,7 +180,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3351c0c8a6dde165",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -131,7 +203,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "newsroom-nz",
@@ -142,7 +215,21 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "9ce5d997b73a54ad",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "73f18c25ef63bd00",
+          "Politics",
+          "",
+          ""
         ]
       ]
     },
@@ -155,12 +242,74 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "Auckland",
           "Auckland",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "0235456ba069c723",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "5f25115bb0f46a74",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "efcc0337abc37751",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "b73e8836d69c7bea",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "595c124803cc33f8",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "380149b5086b49fa",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "f54cf8bf6ebc4b27",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "2c795df0d80346e2",
+          "Local",
+          "Auckland",
+          "Auckland"
+        ],
+        [
+          "2083e1b7f2890f5b",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "ba3b20a9b80c7a43",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -173,7 +322,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2cb28811a5752b7f",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -186,7 +343,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "80f90ab6c878b409",
+          "Sports",
+          "",
+          ""
         ]
       ]
     },
@@ -199,7 +364,15 @@
         [
           "Bay of Plenty",
           "Rotorua",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "d70ac398051adb19",
+          "Local",
+          "Bay of Plenty",
+          "Rotorua"
         ]
       ]
     },
@@ -212,7 +385,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "89feeab1dff4c256",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -225,7 +406,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "53375c2aa5758896",
+          "Science",
+          "",
+          ""
         ]
       ]
     },
@@ -238,7 +427,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "831b0b3f507c3a9d",
+          "Tech",
+          "",
+          ""
         ]
       ]
     },
@@ -251,7 +448,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "73c59fd796004b17",
+          "Trending",
+          "",
+          ""
         ]
       ]
     },
@@ -264,7 +469,27 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e439a8b5fd1c01bb",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "6d555dbbb54508e3",
+          "Education",
+          "",
+          ""
+        ],
+        [
+          "30d0e6345932b033",
+          "Health",
+          "",
+          ""
         ]
       ]
     },
@@ -277,7 +502,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b85760529ed5284a",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -290,7 +523,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "ab301f7e6236d634",
+          "Trending",
+          "",
+          ""
         ]
       ]
     },
@@ -303,7 +544,15 @@
         [
           "Canterbury",
           "Christchurch",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "11d0e3f2d74fb7a7",
+          "Local",
+          "Canterbury",
+          "Christchurch"
         ]
       ]
     },
@@ -316,7 +565,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f1984b7ebdbea930",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -329,7 +586,15 @@
         [
           "Waikato",
           "Hamilton",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "1536f62f50275b70",
+          "Local",
+          "Waikato",
+          "Hamilton"
         ]
       ]
     },
@@ -342,7 +607,15 @@
         [
           "Southland",
           "Invercargill",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3d37e070d950ebbc",
+          "Local",
+          "Southland",
+          "Invercargill"
         ]
       ]
     }

@@ -11,7 +11,8 @@
       "city": "Newcastle",
       "region": "New South Wales",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

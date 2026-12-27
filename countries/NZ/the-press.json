@@ -11,7 +11,8 @@
       "city": "Christchurch",
       "region": "Canterbury",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

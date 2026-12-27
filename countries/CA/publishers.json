@@ -12,7 +12,15 @@
         [
           "British Columbia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "5e824c56a769a6ec",
+          "Local",
+          "British Columbia",
+          ""
         ]
       ]
     },
@@ -25,82 +33,270 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "Alberta",
           "",
-          false
+          true
         ],
         [
           "British Columbia",
           "",
-          false
+          true
         ],
         [
           "British Columbia",
           "Kamloops",
-          false
+          true
         ],
         [
           "Manitoba",
           "",
-          false
+          true
         ],
         [
           "New Brunswick",
           "",
-          false
+          true
         ],
         [
           "Newfoundland and Labrador",
           "",
-          false
+          true
         ],
         [
           "Northwest Territories",
           "",
-          false
+          true
         ],
         [
           "Nova Scotia",
           "",
-          false
+          true
         ],
         [
           "Ontario",
           "",
-          false
+          true
         ],
         [
           "Ontario",
           "Hamilton",
-          false
+          true
         ],
         [
           "Ontario",
           "Kitchener-Waterloo",
-          false
+          true
         ],
         [
           "Ontario",
           "London",
-          false
+          true
         ],
         [
           "Prince Edward Island",
           "",
-          false
+          true
         ],
         [
           "Quebec",
           "",
-          false
+          true
         ],
         [
           "Saskatchewan",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b57e7a97bbc0467b",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "bc976772d9abcd2e",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "a960e97b665b2b7c",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "95662e4163f59da1",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "66723d3dcd4d0823",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "6b5f646863e4d891",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "86bf17d6d3682b37",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "941d597b87820188",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "00f65c98420a2dbc",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "414123a22183de4a",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "32978deccee33d79",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "660a86621899d38a",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "23317f79f1eecd21",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "e7e69ce0365ce7e4",
+          "Local",
+          "Alberta",
+          ""
+        ],
+        [
+          "b4c1db9de8480b18",
+          "Local",
+          "Alberta",
+          ""
+        ],
+        [
+          "b1bfa496b2bf773f",
+          "Local",
+          "British Columbia",
+          ""
+        ],
+        [
+          "537885a098298ffe",
+          "Local",
+          "British Columbia",
+          "Kamloops"
+        ],
+        [
+          "8d168e82bac3d09c",
+          "Local",
+          "Manitoba",
+          ""
+        ],
+        [
+          "cda489a008174305",
+          "Local",
+          "New Brunswick",
+          ""
+        ],
+        [
+          "715ea460324e34a4",
+          "Local",
+          "Newfoundland and Labrador",
+          ""
+        ],
+        [
+          "0d46d304dcd758e5",
+          "Local",
+          "Northwest Territories",
+          ""
+        ],
+        [
+          "b04855a3bbae2484",
+          "Local",
+          "Nova Scotia",
+          ""
+        ],
+        [
+          "e36f13b332f9e1dd",
+          "Local",
+          "Ontario",
+          ""
+        ],
+        [
+          "9dc5d1e23ac7e9ec",
+          "Local",
+          "Ontario",
+          ""
+        ],
+        [
+          "fda2976cbf5f845c",
+          "Local",
+          "Ontario",
+          "Hamilton"
+        ],
+        [
+          "57f60a727ac46080",
+          "Local",
+          "Ontario",
+          "Kitchener-Waterloo"
+        ],
+        [
+          "c9fe3ab9ec4609a0",
+          "Local",
+          "Ontario",
+          "London"
+        ],
+        [
+          "d21c535edb82f9aa",
+          "Local",
+          "Prince Edward Island",
+          ""
+        ],
+        [
+          "e2b3c0160191723b",
+          "Local",
+          "Quebec",
+          ""
+        ],
+        [
+          "32224406eed526e5",
+          "Local",
+          "Saskatchewan",
+          ""
+        ],
+        [
+          "2f8e8211df06435d",
+          "Local",
+          "Saskatchewan",
+          ""
         ]
       ]
     },
@@ -113,22 +309,48 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "British Columbia",
           "Vancouver",
-          false
+          true
         ],
         [
           "Manitoba",
           "",
-          false
+          true
         ],
         [
           "Nova Scotia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c25a871e28624969",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "c0bc71703a8725c3",
+          "Local",
+          "British Columbia",
+          "Vancouver"
+        ],
+        [
+          "af4924849293d781",
+          "Local",
+          "Manitoba",
+          ""
+        ],
+        [
+          "c633942a63117f9c",
+          "Local",
+          "Nova Scotia",
+          ""
         ]
       ]
     },
@@ -141,7 +363,15 @@
         [
           "Yukon",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b360364c4c940820",
+          "Local",
+          "Yukon",
+          ""
         ]
       ]
     },
@@ -154,7 +384,21 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c828e2e34c221471",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "c100b7b5fbdd3a7a",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -167,7 +411,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2e067de350f38053",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -180,72 +432,212 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "Alberta",
           "",
-          false
+          true
         ],
         [
           "Alberta",
           "Calgary",
-          false
+          true
         ],
         [
           "Alberta",
           "Lethbridge",
-          false
+          true
         ],
         [
           "British Columbia",
           "",
-          false
+          true
         ],
         [
           "British Columbia",
           "Kelowna / Okanagan",
-          false
+          true
         ],
         [
           "Manitoba",
           "",
-          false
+          true
         ],
         [
           "New Brunswick",
           "",
-          false
+          true
         ],
         [
           "Nova Scotia",
           "",
-          false
+          true
         ],
         [
           "Ontario",
           "",
-          false
+          true
         ],
         [
           "Ontario",
           "Peterborough",
-          false
+          true
         ],
         [
           "Ontario",
           "Toronto",
-          false
+          true
         ],
         [
           "Quebec",
           "",
-          false
+          true
         ],
         [
           "Saskatchewan",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "732454dbfe6f8808",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "93980e1413a42fd0",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "749be1a164010002",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "ad02c4e26fdf4a1e",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "4ef791e7c41f4447",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "35c5927bdb4e9b3f",
+          "Environment",
+          "",
+          ""
+        ],
+        [
+          "35d5a354c6335e2d",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "f2ec0885f82fdd91",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "e69b010c27cbd6b5",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "214eb5c2e1dc52c8",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "ba9cf7bc6fdbaccc",
+          "Local",
+          "Alberta",
+          ""
+        ],
+        [
+          "584774218c24017f",
+          "Local",
+          "Alberta",
+          "Calgary"
+        ],
+        [
+          "7bed4fd6658d5c0c",
+          "Local",
+          "Alberta",
+          "Lethbridge"
+        ],
+        [
+          "0650d666af092dba",
+          "Local",
+          "British Columbia",
+          ""
+        ],
+        [
+          "f098142a6377cf6d",
+          "Local",
+          "British Columbia",
+          "Kelowna / Okanagan"
+        ],
+        [
+          "b2e5548e41f67fdb",
+          "Local",
+          "Manitoba",
+          ""
+        ],
+        [
+          "26fed301d8f60cc3",
+          "Local",
+          "New Brunswick",
+          ""
+        ],
+        [
+          "e4a69c2ac97df452",
+          "Local",
+          "Nova Scotia",
+          ""
+        ],
+        [
+          "06b80e2f597dc9ec",
+          "Local",
+          "Ontario",
+          ""
+        ],
+        [
+          "d7e07e0523271822",
+          "Local",
+          "Ontario",
+          "Peterborough"
+        ],
+        [
+          "d0469bd5a31f9d68",
+          "Local",
+          "Ontario",
+          "Toronto"
+        ],
+        [
+          "4ef34d2510537385",
+          "Local",
+          "Quebec",
+          ""
+        ],
+        [
+          "25e8b976eb53b12d",
+          "Local",
+          "Saskatchewan",
+          ""
         ]
       ]
     },
@@ -258,7 +650,15 @@
         [
           "Nova Scotia",
           "Halifax",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c479935d3b311e78",
+          "Local",
+          "Nova Scotia",
+          "Halifax"
         ]
       ]
     },
@@ -273,7 +673,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "journal-m-tro",
@@ -284,7 +685,15 @@
         [
           "Quebec",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b64e9cd8f036343c",
+          "Local",
+          "Quebec",
+          ""
         ]
       ]
     },
@@ -297,7 +706,15 @@
         [
           "Northwest Territories",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e9a4686ff8930315",
+          "Local",
+          "Northwest Territories",
+          ""
         ]
       ]
     },
@@ -310,7 +727,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e98fb87a3650358b",
+          "Trending",
+          "",
+          ""
         ]
       ]
     },
@@ -323,7 +748,15 @@
         [
           "Nunavut",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "7949dded7fe40ce2",
+          "Local",
+          "Nunavut",
+          ""
         ]
       ]
     },
@@ -336,7 +769,15 @@
         [
           "Saskatchewan",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4d7c693c8d402772",
+          "Local",
+          "Saskatchewan",
+          ""
         ]
       ]
     },
@@ -349,7 +790,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2c8f3fef33003c91",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -362,7 +811,69 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c17e56a372067262",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "e8a00b4187025b8c",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "13af36366a504d99",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "2e1aa4a431beacb6",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "a07adf4fa51c2e85",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "6e1ff14dda74476d",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "bd5ab87a7bc47625",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "c8c51a4e926882af",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "4d04bfa41fbfca27",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "3fe60c5c1d218b67",
+          "Sports",
+          "",
+          ""
         ]
       ]
     },
@@ -375,7 +886,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "a72f063a7e929824",
+          "Environment",
+          "",
+          ""
         ]
       ]
     },
@@ -388,7 +907,15 @@
         [
           "British Columbia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "88ef91d4155e4455",
+          "Local",
+          "British Columbia",
+          ""
         ]
       ]
     },
@@ -401,7 +928,15 @@
         [
           "Newfoundland and Labrador",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3e16a7ceee9a8f44",
+          "Local",
+          "Newfoundland and Labrador",
+          ""
         ]
       ]
     }

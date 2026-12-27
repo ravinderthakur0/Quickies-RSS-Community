@@ -11,7 +11,8 @@
       "city": null,
       "region": "New Hampshire",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

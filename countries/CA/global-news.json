@@ -11,7 +11,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/canada/feed/",
@@ -20,7 +21,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/politics/feed/",
@@ -29,7 +31,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/money/feed/",
@@ -38,7 +41,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/tech/feed/",
@@ -47,7 +51,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/environment/feed/",
@@ -56,7 +61,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/health/feed/",
@@ -65,7 +71,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/lifestyle/feed/",
@@ -74,7 +81,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/entertainment/feed/",
@@ -83,7 +91,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/sports/feed/",
@@ -92,7 +101,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/edmonton/feed/",
@@ -101,7 +111,8 @@
       "city": null,
       "region": "Alberta",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/calgary/feed/",
@@ -110,7 +121,8 @@
       "city": "Calgary",
       "region": "Alberta",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/lethbridge/feed/",
@@ -119,7 +131,8 @@
       "city": "Lethbridge",
       "region": "Alberta",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/bc/feed/",
@@ -128,7 +141,8 @@
       "city": null,
       "region": "British Columbia",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/okanagan/feed/",
@@ -137,7 +151,8 @@
       "city": "Kelowna / Okanagan",
       "region": "British Columbia",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/winnipeg/feed/",
@@ -146,7 +161,8 @@
       "city": null,
       "region": "Manitoba",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/new-brunswick/feed/",
@@ -155,7 +171,8 @@
       "city": null,
       "region": "New Brunswick",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/halifax/feed/",
@@ -164,7 +181,8 @@
       "city": null,
       "region": "Nova Scotia",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/ottawa/feed/",
@@ -173,7 +191,8 @@
       "city": null,
       "region": "Ontario",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/peterborough/feed/",
@@ -182,7 +201,8 @@
       "city": "Peterborough",
       "region": "Ontario",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/toronto/feed/",
@@ -191,7 +211,8 @@
       "city": "Toronto",
       "region": "Ontario",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/montreal/feed/",
@@ -200,7 +221,8 @@
       "city": null,
       "region": "Quebec",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://globalnews.ca/regina/feed/",
@@ -209,7 +231,8 @@
       "city": null,
       "region": "Saskatchewan",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

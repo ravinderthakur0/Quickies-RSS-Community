@@ -11,7 +11,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada",
@@ -20,7 +21,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-world",
@@ -29,7 +31,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-politics",
@@ -38,7 +41,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-business",
@@ -47,7 +51,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-technology",
@@ -56,7 +61,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-health",
@@ -65,7 +71,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-arts",
@@ -74,7 +81,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-Indigenous",
@@ -83,7 +91,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-sports",
@@ -92,7 +101,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-sports-nhl",
@@ -101,7 +111,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-sports-olympics",
@@ -110,7 +121,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-sports-soccer",
@@ -119,7 +131,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-calgary",
@@ -128,7 +141,8 @@
       "city": null,
       "region": "Alberta",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-edmonton",
@@ -137,7 +151,8 @@
       "city": null,
       "region": "Alberta",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-britishcolumbia",
@@ -146,7 +161,8 @@
       "city": null,
       "region": "British Columbia",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-kamloops",
@@ -155,7 +171,8 @@
       "city": "Kamloops",
       "region": "British Columbia",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-manitoba",
@@ -164,7 +181,8 @@
       "city": null,
       "region": "Manitoba",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-newbrunswick",
@@ -173,7 +191,8 @@
       "city": null,
       "region": "New Brunswick",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-newfoundland",
@@ -182,7 +201,8 @@
       "city": null,
       "region": "Newfoundland and Labrador",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-north",
@@ -191,7 +211,8 @@
       "city": null,
       "region": "Northwest Territories",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-novascotia",
@@ -200,7 +221,8 @@
       "city": null,
       "region": "Nova Scotia",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-ottawa",
@@ -209,7 +231,8 @@
       "city": null,
       "region": "Ontario",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
@@ -218,7 +241,8 @@
       "city": null,
       "region": "Ontario",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-hamiltonnews",
@@ -227,7 +251,8 @@
       "city": "Hamilton",
       "region": "Ontario",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-kitchenerwaterloo",
@@ -236,7 +261,8 @@
       "city": "Kitchener-Waterloo",
       "region": "Ontario",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-london",
@@ -245,7 +271,8 @@
       "city": "London",
       "region": "Ontario",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-pei",
@@ -254,7 +281,8 @@
       "city": null,
       "region": "Prince Edward Island",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-montreal",
@@ -263,7 +291,8 @@
       "city": null,
       "region": "Quebec",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-saskatchewan",
@@ -272,7 +301,8 @@
       "city": null,
       "region": "Saskatchewan",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://www.cbc.ca/webfeed/rss/rss-canada-saskatoon",
@@ -281,7 +311,8 @@
       "city": null,
       "region": "Saskatchewan",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

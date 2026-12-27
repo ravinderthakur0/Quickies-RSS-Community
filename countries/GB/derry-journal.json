@@ -11,7 +11,8 @@
       "city": "Derry",
       "region": "Northern Ireland",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

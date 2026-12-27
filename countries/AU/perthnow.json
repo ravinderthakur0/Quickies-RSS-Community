@@ -11,7 +11,8 @@
       "city": "Perth",
       "region": "Western Australia",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

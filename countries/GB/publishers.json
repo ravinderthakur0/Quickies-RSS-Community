@@ -12,7 +12,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "0b8e4e5c1503c933",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -25,7 +33,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "5fb27ecf48753208",
+          "Lifestyle",
+          "",
+          ""
         ]
       ]
     },
@@ -38,137 +54,385 @@
         [
           "",
           "",
-          false
+          true
         ],
         [
           "England",
           "Birmingham",
-          false
+          true
         ],
         [
           "England",
           "Brighton",
-          false
+          true
         ],
         [
           "England",
           "Bristol",
-          false
+          true
         ],
         [
           "England",
           "Cambridge",
-          false
+          true
         ],
         [
           "England",
           "Canterbury",
-          false
+          true
         ],
         [
           "England",
           "Carlisle",
-          false
+          true
         ],
         [
           "England",
           "Coventry",
-          false
+          true
         ],
         [
           "England",
           "Exeter",
-          false
+          true
         ],
         [
           "England",
           "Leicester",
-          false
+          true
         ],
         [
           "England",
           "Liverpool",
-          false
+          true
         ],
         [
           "England",
           "London",
-          false
+          true
         ],
         [
           "England",
           "Manchester",
-          false
+          true
         ],
         [
           "England",
           "Newcastle",
-          false
+          true
         ],
         [
           "England",
           "Norwich",
-          false
+          true
         ],
         [
           "England",
           "Nottingham",
-          false
+          true
         ],
         [
           "England",
           "Oxford",
-          false
+          true
         ],
         [
           "England",
           "Preston",
-          false
+          true
         ],
         [
           "England",
           "Reading",
-          false
+          true
         ],
         [
           "England",
           "Southampton",
-          false
+          true
         ],
         [
           "England",
           "Truro",
-          false
+          true
         ],
         [
           "Northern Ireland",
           "Belfast",
-          false
+          true
         ],
         [
           "Scotland",
           "Edinburgh",
-          false
+          true
         ],
         [
           "Scotland",
           "Inverness",
-          false
+          true
         ],
         [
           "Wales",
           "Cardiff",
-          false
+          true
         ],
         [
           "Wales",
           "Swansea",
-          false
+          true
         ],
         [
           "Wales",
           "Wrexham",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "8453e2a872e7cbe3",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "4b04eaea28ddb471",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "1796df62c4a287cc",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "37a645db62c6fb70",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "94537534d0ee5d24",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "8fb86334c28d493c",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "a6d026e59175e6b8",
+          "Science",
+          "",
+          ""
+        ],
+        [
+          "4265059e11db47d9",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "2490e15133bd6e57",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "73826047a28939cc",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "28071d96109ff97e",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "71272efb1480a0be",
+          "Entertainment",
+          "",
+          ""
+        ],
+        [
+          "824511199555eb39",
+          "Health",
+          "",
+          ""
+        ],
+        [
+          "7dff4276c325a568",
+          "Local",
+          "England",
+          "London"
+        ],
+        [
+          "697427103152c530",
+          "Local",
+          "England",
+          "Brighton"
+        ],
+        [
+          "2d54c35354c954b9",
+          "Local",
+          "England",
+          "Oxford"
+        ],
+        [
+          "d29a98ae9f564781",
+          "Local",
+          "England",
+          "Reading"
+        ],
+        [
+          "7e201857fbe0d603",
+          "Local",
+          "England",
+          "Southampton"
+        ],
+        [
+          "83147e8a5497c112",
+          "Local",
+          "England",
+          "Canterbury"
+        ],
+        [
+          "61642d18402d2a54",
+          "Local",
+          "England",
+          "Manchester"
+        ],
+        [
+          "0adae59b5e9dfe0b",
+          "Local",
+          "England",
+          "Liverpool"
+        ],
+        [
+          "86a07a3ad789080e",
+          "Local",
+          "England",
+          "Preston"
+        ],
+        [
+          "d8fa3f08beaaaad7",
+          "Local",
+          "England",
+          "Carlisle"
+        ],
+        [
+          "e99372e8dfa7357a",
+          "Local",
+          "England",
+          "Birmingham"
+        ],
+        [
+          "618ac50f55e93e17",
+          "Local",
+          "England",
+          "Nottingham"
+        ],
+        [
+          "4ac785ee793f1fc5",
+          "Local",
+          "England",
+          "Leicester"
+        ],
+        [
+          "ddcf5bd7987c0499",
+          "Local",
+          "England",
+          "Coventry"
+        ],
+        [
+          "f62dae38f3f49d36",
+          "Local",
+          "England",
+          "Newcastle"
+        ],
+        [
+          "901dde01a7d832aa",
+          "Local",
+          "England",
+          "Bristol"
+        ],
+        [
+          "fca46dd049320557",
+          "Local",
+          "England",
+          "Exeter"
+        ],
+        [
+          "c617f2037c378074",
+          "Local",
+          "England",
+          "Truro"
+        ],
+        [
+          "cce050285aec9948",
+          "Local",
+          "England",
+          "Cambridge"
+        ],
+        [
+          "e5c8c61879560e86",
+          "Local",
+          "England",
+          "Norwich"
+        ],
+        [
+          "e053bef2947cdaaa",
+          "Local",
+          "Scotland",
+          "Edinburgh"
+        ],
+        [
+          "7a06ca555e301b2c",
+          "Local",
+          "Scotland",
+          "Inverness"
+        ],
+        [
+          "c5e43a9affab7187",
+          "Local",
+          "Wales",
+          "Cardiff"
+        ],
+        [
+          "947b3f0d5bb58554",
+          "Local",
+          "Wales",
+          "Swansea"
+        ],
+        [
+          "f55b9840e41f4ea6",
+          "Local",
+          "Wales",
+          "Wrexham"
+        ],
+        [
+          "52d8b9591f82336a",
+          "Local",
+          "Northern Ireland",
+          "Belfast"
+        ],
+        [
+          "d19ecf00d11156c3",
+          "Education",
+          "",
+          ""
+        ],
+        [
+          "499f42067a760b28",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -183,7 +447,8 @@
           "Belfast",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "belfast-telegraph",
@@ -194,7 +459,15 @@
         [
           "Northern Ireland",
           "Belfast",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "32cd82d73ffaebad",
+          "Local",
+          "Northern Ireland",
+          "Belfast"
         ]
       ]
     },
@@ -209,7 +482,8 @@
           "Birmingham",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "bristollive",
@@ -222,7 +496,8 @@
           "Bristol",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "byline-times",
@@ -233,7 +508,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "53acca489f1d1313",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -248,7 +531,8 @@
           "Newcastle",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "city-a-m",
@@ -259,7 +543,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b3a5b23798d0c425",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -272,7 +564,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4e85634cbbc11888",
+          "Lifestyle",
+          "",
+          ""
         ]
       ]
     },
@@ -287,7 +587,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "daily-mirror",
@@ -300,7 +601,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "daily-record",
@@ -313,7 +615,8 @@
           "Glasgow",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "derry-journal",
@@ -324,7 +627,15 @@
         [
           "Northern Ireland",
           "Derry",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "fea2d07b68671d88",
+          "Local",
+          "Northern Ireland",
+          "Derry"
         ]
       ]
     },
@@ -337,7 +648,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "49fd48bd7194af3c",
+          "Entertainment",
+          "",
+          ""
         ]
       ]
     },
@@ -352,7 +671,8 @@
           "Edinburgh",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "evening-standard",
@@ -365,7 +685,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "financial-times",
@@ -376,7 +697,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "72b6287bcaa3abda",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -389,7 +718,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e20efb5ea2a49aa2",
+          "Immigration",
+          "",
+          ""
         ]
       ]
     },
@@ -402,7 +739,15 @@
         [
           "Scotland",
           "Glasgow",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "a254ac3bb57fa865",
+          "Local",
+          "Scotland",
+          "Glasgow"
         ]
       ]
     },
@@ -415,7 +760,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2361ce8deca19bc7",
+          "Trending",
+          "",
+          ""
         ]
       ]
     },
@@ -430,7 +783,8 @@
           "Liverpool",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "londonist",
@@ -441,7 +795,15 @@
         [
           "England",
           "London",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "33e749e4ada0e9a0",
+          "Local",
+          "England",
+          "London"
         ]
       ]
     },
@@ -456,7 +818,8 @@
           "Manchester",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "mylondon",
@@ -469,7 +832,8 @@
           "London",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "nation-cymru",
@@ -480,7 +844,15 @@
         [
           "Wales",
           "Cardiff",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "99e0ac9fc10aaf40",
+          "Local",
+          "Wales",
+          "Cardiff"
         ]
       ]
     },
@@ -493,7 +865,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "dca41cb7df872d15",
+          "Entertainment",
+          "",
+          ""
         ]
       ]
     },
@@ -506,7 +886,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "fe7cea3f668c60bc",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -519,7 +907,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "52a44a18f5aa66d9",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -532,7 +928,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6425bc4fb81c85fd",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -545,7 +949,51 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "76c492d02880c23a",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "a3d613f946302858",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "e708c1d33bdfaa39",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "42f3f9eea1c4d664",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "9ad590658c57c196",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "1591b74133c234aa",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "81bed064d85b8130",
+          "Entertainment",
+          "",
+          ""
         ]
       ]
     },
@@ -558,7 +1006,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "fc4744035e3955d8",
+          "Sports",
+          "",
+          ""
         ]
       ]
     },
@@ -573,7 +1029,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "techradar-uk",
@@ -586,7 +1043,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "the-canary",
@@ -597,7 +1055,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "474b382f277aa204",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -610,7 +1076,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4cfe0c72d26a487e",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -623,7 +1097,39 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c6a4dd67c6339d58",
+          "Trending",
+          "",
+          ""
+        ],
+        [
+          "c1b3bc9d4e2a9305",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "8c566c8b87d9bfaa",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "47b2c0d20ce2725d",
+          "Sports",
+          "",
+          ""
+        ],
+        [
+          "ef3ef98fdeed64f8",
+          "Politics",
+          "",
+          ""
         ]
       ]
     },
@@ -636,7 +1142,15 @@
         [
           "Northern Ireland",
           "Belfast",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "a7f69c815ea72d88",
+          "Local",
+          "Northern Ireland",
+          "Belfast"
         ]
       ]
     },
@@ -649,7 +1163,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "d0abe968c6ff2432",
+          "Tech",
+          "",
+          ""
         ]
       ]
     },
@@ -664,7 +1186,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "this-is-money",
@@ -675,7 +1198,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "1aa55b21c4fd84e7",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -690,7 +1221,8 @@
           "Cardiff",
           false
         ]
-      ]
+      ],
+      "choices": []
     }
   ]
 }

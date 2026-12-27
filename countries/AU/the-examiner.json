@@ -11,7 +11,8 @@
       "city": "Launceston",
       "region": "Tasmania",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

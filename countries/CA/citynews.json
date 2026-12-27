@@ -11,7 +11,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://vancouver.citynews.ca/category/local/feed/",
@@ -20,7 +21,8 @@
       "city": "Vancouver",
       "region": "British Columbia",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://winnipeg.citynews.ca/feed/",
@@ -29,7 +31,8 @@
       "city": null,
       "region": "Manitoba",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://halifax.citynews.ca/feed/",
@@ -38,7 +41,8 @@
       "city": null,
       "region": "Nova Scotia",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

@@ -11,7 +11,8 @@
       "city": "Halifax",
       "region": "Nova Scotia",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

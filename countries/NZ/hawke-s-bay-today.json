@@ -11,7 +11,8 @@
       "city": "Napier",
       "region": "Hawke's Bay",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

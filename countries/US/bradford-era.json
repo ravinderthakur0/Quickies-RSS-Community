@@ -11,7 +11,8 @@
       "city": null,
       "region": "Pennsylvania",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

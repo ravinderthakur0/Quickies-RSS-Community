@@ -11,7 +11,8 @@
       "city": null,
       "region": "Maryland",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

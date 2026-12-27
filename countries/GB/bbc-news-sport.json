@@ -11,7 +11,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/uk/rss.xml",
@@ -20,7 +21,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -29,7 +31,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
@@ -38,7 +41,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
@@ -47,7 +51,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
@@ -56,7 +61,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
@@ -65,7 +71,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/sport/rss.xml",
@@ -74,7 +81,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/sport/football/rss.xml",
@@ -83,7 +91,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
@@ -92,7 +101,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/sport/rugby-union/rss.xml",
@@ -101,7 +111,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
@@ -110,7 +121,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/health/rss.xml",
@@ -119,7 +131,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
@@ -128,7 +141,8 @@
       "city": "London",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/sussex/rss.xml",
@@ -137,7 +151,8 @@
       "city": "Brighton",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/oxford/rss.xml",
@@ -146,7 +161,8 @@
       "city": "Oxford",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/berkshire/rss.xml",
@@ -155,7 +171,8 @@
       "city": "Reading",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/hampshire/rss.xml",
@@ -164,7 +181,8 @@
       "city": "Southampton",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/kent/rss.xml",
@@ -173,7 +191,8 @@
       "city": "Canterbury",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml",
@@ -182,7 +201,8 @@
       "city": "Manchester",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/merseyside/rss.xml",
@@ -191,7 +211,8 @@
       "city": "Liverpool",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/lancashire/rss.xml",
@@ -200,7 +221,8 @@
       "city": "Preston",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/cumbria/rss.xml",
@@ -209,7 +231,8 @@
       "city": "Carlisle",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml",
@@ -218,7 +241,8 @@
       "city": "Birmingham",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/nottingham/rss.xml",
@@ -227,7 +251,8 @@
       "city": "Nottingham",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/leicester/rss.xml",
@@ -236,7 +261,8 @@
       "city": "Leicester",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/coventry_and_warwickshire/rss.xml",
@@ -245,7 +271,8 @@
       "city": "Coventry",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/tyne/rss.xml",
@@ -254,7 +281,8 @@
       "city": "Newcastle",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/bristol/rss.xml",
@@ -263,7 +291,8 @@
       "city": "Bristol",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/devon/rss.xml",
@@ -272,7 +301,8 @@
       "city": "Exeter",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/cornwall/rss.xml",
@@ -281,7 +311,8 @@
       "city": "Truro",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/cambridgeshire/rss.xml",
@@ -290,7 +321,8 @@
       "city": "Cambridge",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/england/norfolk/rss.xml",
@@ -299,7 +331,8 @@
       "city": "Norwich",
       "region": "England",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
@@ -308,7 +341,8 @@
       "city": "Edinburgh",
       "region": "Scotland",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/scotland/highlands_and_islands/rss.xml",
@@ -317,7 +351,8 @@
       "city": "Inverness",
       "region": "Scotland",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/wales/rss.xml",
@@ -326,7 +361,8 @@
       "city": "Cardiff",
       "region": "Wales",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/wales/south_west_wales/rss.xml",
@@ -335,7 +371,8 @@
       "city": "Swansea",
       "region": "Wales",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/wales/north_east_wales/rss.xml",
@@ -344,7 +381,8 @@
       "city": "Wrexham",
       "region": "Wales",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
@@ -353,7 +391,8 @@
       "city": "Belfast",
       "region": "Northern Ireland",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/education/rss.xml",
@@ -362,7 +401,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://feeds.bbci.co.uk/news/business/economy/rss.xml",
@@ -371,7 +411,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

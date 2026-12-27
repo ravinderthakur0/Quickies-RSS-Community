@@ -12,7 +12,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "0dd8e5a72426b697",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -25,7 +33,15 @@
         [
           "Georgia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f70d5375bc238957",
+          "Local",
+          "Georgia",
+          ""
         ]
       ]
     },
@@ -38,7 +54,15 @@
         [
           "Wisconsin",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2ea6d8c0807f25bb",
+          "Local",
+          "Wisconsin",
+          ""
         ]
       ]
     },
@@ -51,7 +75,15 @@
         [
           "Maine",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4a0d075bd1ac2991",
+          "Local",
+          "Maine",
+          ""
         ]
       ]
     },
@@ -64,7 +96,15 @@
         [
           "North Dakota",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b758be8f869451cf",
+          "Local",
+          "North Dakota",
+          ""
         ]
       ]
     },
@@ -79,7 +119,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "akron-com",
@@ -90,7 +131,15 @@
         [
           "Ohio",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c060564e7aad0ced",
+          "Local",
+          "Ohio",
+          ""
         ]
       ]
     },
@@ -103,7 +152,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b2bfaf98e7644b48",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -116,7 +173,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "cec8696bb9aadde2",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -129,7 +194,15 @@
         [
           "Nebraska",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "01832e59833ffc60",
+          "Local",
+          "Nebraska",
+          ""
         ]
       ]
     },
@@ -142,7 +215,15 @@
         [
           "Virginia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "368c69b8b6cabae4",
+          "Local",
+          "Virginia",
+          ""
         ]
       ]
     },
@@ -155,7 +236,15 @@
         [
           "Texas",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "62f05b342399df48",
+          "Local",
+          "Texas",
+          ""
         ]
       ]
     },
@@ -168,7 +257,15 @@
         [
           "Louisiana",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "cdfa2a640b199ebf",
+          "Local",
+          "Louisiana",
+          ""
         ]
       ]
     },
@@ -181,7 +278,15 @@
         [
           "Georgia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "42a5265483ae6fdb",
+          "Local",
+          "Georgia",
+          ""
         ]
       ]
     },
@@ -194,7 +299,15 @@
         [
           "Florida",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "206930d22a1ddc99",
+          "Local",
+          "Florida",
+          ""
         ]
       ]
     },
@@ -207,7 +320,15 @@
         [
           "Michigan",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4a715eed2b1bb888",
+          "Local",
+          "Michigan",
+          ""
         ]
       ]
     },
@@ -220,7 +341,15 @@
         [
           "Florida",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "72e3aa2fe876d32c",
+          "Local",
+          "Florida",
+          ""
         ]
       ]
     },
@@ -233,7 +362,15 @@
         [
           "Michigan",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "84c0387fcf8f2ce6",
+          "Local",
+          "Michigan",
+          ""
         ]
       ]
     },
@@ -246,7 +383,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "82f5275dfd84ecab",
+          "Lifestyle",
+          "",
+          ""
         ]
       ]
     },
@@ -259,7 +404,15 @@
         [
           "Michigan",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c3c5fcee9a9c09b2",
+          "Local",
+          "Michigan",
+          ""
         ]
       ]
     },
@@ -272,7 +425,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6cf8b0ac4e665344",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -285,7 +446,15 @@
         [
           "Arizona",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e92f187d5fcbf200",
+          "Local",
+          "Arizona",
+          ""
         ]
       ]
     },
@@ -300,7 +469,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "ark",
@@ -311,7 +481,15 @@
         [
           "California",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f8a84d1bc336a744",
+          "Local",
+          "California",
+          ""
         ]
       ]
     },
@@ -324,7 +502,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4227a8005da3b72e",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -337,7 +523,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "7170fc473d11956d",
+          "Tech",
+          "",
+          ""
         ]
       ]
     },
@@ -350,7 +544,15 @@
         [
           "Oregon",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3cd6c61e3d7f502f",
+          "Local",
+          "Oregon",
+          ""
         ]
       ]
     },
@@ -363,7 +565,15 @@
         [
           "Colorado",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "219dad856f77af86",
+          "Local",
+          "Colorado",
+          ""
         ]
       ]
     },
@@ -376,7 +586,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "7094e23496659da8",
+          "Trending",
+          "",
+          ""
         ]
       ]
     },
@@ -389,7 +607,15 @@
         [
           "Missouri",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "9683ffb84f70f071",
+          "Local",
+          "Missouri",
+          ""
         ]
       ]
     },
@@ -402,7 +628,15 @@
         [
           "Alabama",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "ceaa395458d69dc2",
+          "Local",
+          "Alabama",
+          ""
         ]
       ]
     },
@@ -415,7 +649,15 @@
         [
           "Virginia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "156ae648abd2202c",
+          "Local",
+          "Virginia",
+          ""
         ]
       ]
     },
@@ -428,7 +670,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f5e8ac854e404b1e",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -441,7 +691,15 @@
         [
           "Wisconsin",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f0c207963be1a038",
+          "Local",
+          "Wisconsin",
+          ""
         ]
       ]
     },
@@ -454,7 +712,15 @@
         [
           "Georgia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "1380a41d209c2633",
+          "Local",
+          "Georgia",
+          ""
         ]
       ]
     },
@@ -467,7 +733,15 @@
         [
           "Oregon",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "8a7024f918446622",
+          "Local",
+          "Oregon",
+          ""
         ]
       ]
     },
@@ -480,7 +754,15 @@
         [
           "California",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "5115efd7580b49f8",
+          "Local",
+          "California",
+          ""
         ]
       ]
     },
@@ -493,7 +775,15 @@
         [
           "California",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "91b3d2a6edb7f3a3",
+          "Local",
+          "California",
+          ""
         ]
       ]
     },
@@ -506,7 +796,15 @@
         [
           "Maryland",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "8a4e8b331f5d506c",
+          "Local",
+          "Maryland",
+          ""
         ]
       ]
     },
@@ -519,7 +817,15 @@
         [
           "Missouri",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "aa5166f5883dec4b",
+          "Local",
+          "Missouri",
+          ""
         ]
       ]
     },
@@ -532,7 +838,15 @@
         [
           "Georgia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "9c734717c92b3488",
+          "Local",
+          "Georgia",
+          ""
         ]
       ]
     },
@@ -545,7 +859,15 @@
         [
           "Maryland",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "196ea475cf22540e",
+          "Local",
+          "Maryland",
+          ""
         ]
       ]
     },
@@ -558,7 +880,15 @@
         [
           "Ohio",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "1e6e1d1888f67d52",
+          "Local",
+          "Ohio",
+          ""
         ]
       ]
     },
@@ -571,7 +901,15 @@
         [
           "Michigan",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f903266b513cd103",
+          "Local",
+          "Michigan",
+          ""
         ]
       ]
     },
@@ -584,7 +922,15 @@
         [
           "Oregon",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3250e5cb2d6c0b15",
+          "Local",
+          "Oregon",
+          ""
         ]
       ]
     },
@@ -597,7 +943,15 @@
         [
           "Colorado",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3019e02d5cebbf79",
+          "Local",
+          "Colorado",
+          ""
         ]
       ]
     },
@@ -610,7 +964,15 @@
         [
           "South Carolina",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "1e24332ab50a2b8b",
+          "Local",
+          "South Carolina",
+          ""
         ]
       ]
     },
@@ -623,7 +985,15 @@
         [
           "Maine",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "22f38dbabda52155",
+          "Local",
+          "Maine",
+          ""
         ]
       ]
     },
@@ -636,7 +1006,15 @@
         [
           "Alabama",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "07f14b1753041b7e",
+          "Local",
+          "Alabama",
+          ""
         ]
       ]
     },
@@ -649,7 +1027,15 @@
         [
           "Wisconsin",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "71d31a1ec8dcb06b",
+          "Local",
+          "Wisconsin",
+          ""
         ]
       ]
     },
@@ -662,7 +1048,15 @@
         [
           "Colorado",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "741bffc35e9a0e63",
+          "Local",
+          "Colorado",
+          ""
         ]
       ]
     },
@@ -675,7 +1069,15 @@
         [
           "Oregon",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "32138ad8b8cedfae",
+          "Local",
+          "Oregon",
+          ""
         ]
       ]
     },
@@ -688,7 +1090,15 @@
         [
           "Texas",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "21fc8c604fdc5704",
+          "Local",
+          "Texas",
+          ""
         ]
       ]
     },
@@ -701,7 +1111,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "a7ed1da5a8563ada",
+          "Lifestyle",
+          "",
+          ""
         ]
       ]
     },
@@ -714,7 +1132,15 @@
         [
           "Missouri",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "58baa27ff59d6e0c",
+          "Local",
+          "Missouri",
+          ""
         ]
       ]
     },
@@ -727,7 +1153,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c87798da19aacf21",
+          "Immigration",
+          "",
+          ""
         ]
       ]
     },
@@ -740,7 +1174,15 @@
         [
           "Massachusetts",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6a6586ba5b85be32",
+          "Local",
+          "Massachusetts",
+          ""
         ]
       ]
     },
@@ -753,7 +1195,15 @@
         [
           "Massachusetts",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "773bb3dfec285dca",
+          "Local",
+          "Massachusetts",
+          ""
         ]
       ]
     },
@@ -766,7 +1216,15 @@
         [
           "Utah",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e6baa31e126a74e9",
+          "Local",
+          "Utah",
+          ""
         ]
       ]
     },
@@ -779,7 +1237,15 @@
         [
           "Pennsylvania",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "969ba73d5855ac6c",
+          "Local",
+          "Pennsylvania",
+          ""
         ]
       ]
     },
@@ -792,7 +1258,15 @@
         [
           "Minnesota",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "d7ec179207f4548d",
+          "Local",
+          "Minnesota",
+          ""
         ]
       ]
     },
@@ -807,7 +1281,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "bronx-times",
@@ -818,7 +1293,15 @@
         [
           "New York",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "16df06cdee1ec221",
+          "Local",
+          "New York",
+          ""
         ]
       ]
     },
@@ -831,7 +1314,15 @@
         [
           "New York",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3e4bafec41cadb67",
+          "Local",
+          "New York",
+          ""
         ]
       ]
     },
@@ -844,7 +1335,15 @@
         [
           "Texas",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "5b31d3186a14dc55",
+          "Local",
+          "Texas",
+          ""
         ]
       ]
     },
@@ -857,7 +1356,15 @@
         [
           "Texas",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6e00ad00419a3a8a",
+          "Local",
+          "Texas",
+          ""
         ]
       ]
     },
@@ -870,7 +1377,15 @@
         [
           "Virginia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e3d13c2314ccf160",
+          "Local",
+          "Virginia",
+          ""
         ]
       ]
     },
@@ -883,7 +1398,15 @@
         [
           "Ohio",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4a3c33e05fb4fd77",
+          "Local",
+          "Ohio",
+          ""
         ]
       ]
     },
@@ -896,7 +1419,15 @@
         [
           "Kentucky",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f7b39c89ce888056",
+          "Local",
+          "Kentucky",
+          ""
         ]
       ]
     },
@@ -909,7 +1440,15 @@
         [
           "Colorado",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "fd8b72c84eb2cf81",
+          "Local",
+          "Colorado",
+          ""
         ]
       ]
     },
@@ -924,7 +1463,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "call-news",
@@ -935,7 +1475,15 @@
         [
           "Alabama",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f7dc572455e46b7a",
+          "Local",
+          "Alabama",
+          ""
         ]
       ]
     },
@@ -948,7 +1496,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "19cd8500a2abc25c",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -961,7 +1517,15 @@
         [
           "Kentucky",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "25390ddffcfe8403",
+          "Local",
+          "Kentucky",
+          ""
         ]
       ]
     },
@@ -974,7 +1538,15 @@
         [
           "Massachusetts",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "fe5f9893e49b0b4d",
+          "Local",
+          "Massachusetts",
+          ""
         ]
       ]
     },
@@ -987,7 +1559,15 @@
         [
           "Washington",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3c6ce63ddfa4be17",
+          "Local",
+          "Washington",
+          ""
         ]
       ]
     },
@@ -1000,7 +1580,15 @@
         [
           "Tennessee",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "ef00b37a234db477",
+          "Local",
+          "Tennessee",
+          ""
         ]
       ]
     },
@@ -1013,7 +1601,15 @@
         [
           "Maryland",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f778a5e00264e089",
+          "Local",
+          "Maryland",
+          ""
         ]
       ]
     },
@@ -1026,7 +1622,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "953349d4b5a07f70",
+          "Sports",
+          "",
+          ""
         ]
       ]
     },
@@ -1039,7 +1643,15 @@
         [
           "Virginia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6d514a67d530997a",
+          "Local",
+          "Virginia",
+          ""
         ]
       ]
     },
@@ -1052,7 +1664,15 @@
         [
           "Iowa",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "8f9914c8f5af126e",
+          "Local",
+          "Iowa",
+          ""
         ]
       ]
     },
@@ -1065,7 +1685,15 @@
         [
           "South Carolina",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6caab911f28ff43b",
+          "Local",
+          "South Carolina",
+          ""
         ]
       ]
     },
@@ -1078,7 +1706,15 @@
         [
           "Massachusetts",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3e9e7b5851787538",
+          "Local",
+          "Massachusetts",
+          ""
         ]
       ]
     },
@@ -1091,7 +1727,15 @@
         [
           "Washington",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "9d60ef3ecbdacf02",
+          "Local",
+          "Washington",
+          ""
         ]
       ]
     },
@@ -1104,7 +1748,15 @@
         [
           "South Carolina",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "7efb565ee13207f2",
+          "Local",
+          "South Carolina",
+          ""
         ]
       ]
     },
@@ -1117,7 +1769,15 @@
         [
           "Alaska",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6822e95de0aa4036",
+          "Local",
+          "Alaska",
+          ""
         ]
       ]
     },
@@ -1130,7 +1790,15 @@
         [
           "Washington",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "5e5e32a7eaf91e49",
+          "Local",
+          "Washington",
+          ""
         ]
       ]
     },
@@ -1143,7 +1811,15 @@
         [
           "Tennessee",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "ef0c05c8a24352c5",
+          "Local",
+          "Tennessee",
+          ""
         ]
       ]
     },
@@ -1156,7 +1832,15 @@
         [
           "Alabama",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "9947247c191e8fdb",
+          "Local",
+          "Alabama",
+          ""
         ]
       ]
     },
@@ -1169,7 +1853,15 @@
         [
           "Arkansas",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "52bcb1d36a1ee8b4",
+          "Local",
+          "Arkansas",
+          ""
         ]
       ]
     },
@@ -1182,7 +1874,15 @@
         [
           "Mississippi",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "830b09c499bc2122",
+          "Local",
+          "Mississippi",
+          ""
         ]
       ]
     },
@@ -1195,7 +1895,15 @@
         [
           "Minnesota",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "cd6dd00b29562278",
+          "Local",
+          "Minnesota",
+          ""
         ]
       ]
     },
@@ -1208,7 +1916,15 @@
         [
           "New York",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4cd8da5170d7127f",
+          "Local",
+          "New York",
+          ""
         ]
       ]
     },
@@ -1221,7 +1937,15 @@
         [
           "Minnesota",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "07c70a23e682a70e",
+          "Local",
+          "Minnesota",
+          ""
         ]
       ]
     },
@@ -1234,7 +1958,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "93deed7b85a32e6e",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -1247,7 +1979,15 @@
         [
           "Ohio",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "295132e36ab5583d",
+          "Local",
+          "Ohio",
+          ""
         ]
       ]
     },
@@ -1260,7 +2000,15 @@
         [
           "Missouri",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f6eb876e3b1f7391",
+          "Local",
+          "Missouri",
+          ""
         ]
       ]
     },
@@ -1273,7 +2021,15 @@
         [
           "Mississippi",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "496461009d5ed5ee",
+          "Local",
+          "Mississippi",
+          ""
         ]
       ]
     },
@@ -1286,7 +2042,15 @@
         [
           "Alaska",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "04acc6ad9829fc3a",
+          "Local",
+          "Alaska",
+          ""
         ]
       ]
     },
@@ -1299,7 +2063,15 @@
         [
           "Wisconsin",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "55dfddb90bb56a8c",
+          "Local",
+          "Wisconsin",
+          ""
         ]
       ]
     },
@@ -1312,7 +2084,15 @@
         [
           "Kentucky",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "cbbc23e233faeb20",
+          "Local",
+          "Kentucky",
+          ""
         ]
       ]
     },
@@ -1325,7 +2105,15 @@
         [
           "Louisiana",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4660c839295a644d",
+          "Local",
+          "Louisiana",
+          ""
         ]
       ]
     },
@@ -1338,7 +2126,15 @@
         [
           "Connecticut",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4f07d8d1c22273e4",
+          "Local",
+          "Connecticut",
+          ""
         ]
       ]
     },
@@ -1351,7 +2147,15 @@
         [
           "Oklahoma",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "53d0264a80579559",
+          "Local",
+          "Oklahoma",
+          ""
         ]
       ]
     },
@@ -1364,7 +2168,15 @@
         [
           "Mississippi",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "af50ed509a9dd79a",
+          "Local",
+          "Mississippi",
+          ""
         ]
       ]
     },
@@ -1377,7 +2189,15 @@
         [
           "Mississippi",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2efde4bab2d99b29",
+          "Local",
+          "Mississippi",
+          ""
         ]
       ]
     },
@@ -1390,7 +2210,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3354803f735892d4",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -1403,7 +2231,15 @@
         [
           "Kansas",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "ccd351fd27997000",
+          "Local",
+          "Kansas",
+          ""
         ]
       ]
     },
@@ -1416,7 +2252,15 @@
         [
           "South Dakota",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "ee65c39c349d116a",
+          "Local",
+          "South Dakota",
+          ""
         ]
       ]
     },
@@ -1429,7 +2273,15 @@
         [
           "Nevada",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "41ba736cdac68143",
+          "Local",
+          "Nevada",
+          ""
         ]
       ]
     },
@@ -1442,7 +2294,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "a6faba43a17ae08c",
+          "Entertainment",
+          "",
+          ""
         ]
       ]
     },
@@ -1455,7 +2315,15 @@
         [
           "Vermont",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "a97c2180fd27b8b7",
+          "Local",
+          "Vermont",
+          ""
         ]
       ]
     },
@@ -1468,7 +2336,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f4c90c33f01000f3",
+          "World",
+          "",
+          ""
         ]
       ]
     },
@@ -1481,7 +2357,15 @@
         [
           "New Mexico",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "501c929721e643c1",
+          "Local",
+          "New Mexico",
+          ""
         ]
       ]
     },
@@ -1494,7 +2378,15 @@
         [
           "Utah",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "29e5fa2b993f9d82",
+          "Local",
+          "Utah",
+          ""
         ]
       ]
     },
@@ -1507,7 +2399,15 @@
         [
           "Arkansas",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "5c43e6af1ae28b48",
+          "Local",
+          "Arkansas",
+          ""
         ]
       ]
     },
@@ -1522,7 +2422,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "dodge-city-daily-globe",
@@ -1533,7 +2434,15 @@
         [
           "Kansas",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2d30bc767ebb8196",
+          "Local",
+          "Kansas",
+          ""
         ]
       ]
     },
@@ -1546,7 +2455,15 @@
         [
           "Nebraska",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b72d0633a9b86524",
+          "Local",
+          "Nebraska",
+          ""
         ]
       ]
     },
@@ -1559,7 +2476,15 @@
         [
           "North Dakota",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3316e19494a533c8",
+          "Local",
+          "North Dakota",
+          ""
         ]
       ]
     },
@@ -1572,7 +2497,15 @@
         [
           "Illinois",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "ea1cfdb0ed93b789",
+          "Local",
+          "Illinois",
+          ""
         ]
       ]
     },
@@ -1585,7 +2518,15 @@
         [
           "Kansas",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "376ee55b8eef0618",
+          "Local",
+          "Kansas",
+          ""
         ]
       ]
     },
@@ -1598,7 +2539,15 @@
         [
           "Oklahoma",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "d73cd1c8c755778c",
+          "Local",
+          "Oklahoma",
+          ""
         ]
       ]
     },
@@ -1611,7 +2560,15 @@
         [
           "Tennessee",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "264ca997fd017149",
+          "Local",
+          "Tennessee",
+          ""
         ]
       ]
     },
@@ -1626,7 +2583,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "emmons-county-record",
@@ -1637,7 +2595,15 @@
         [
           "North Dakota",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "a58254eb0eb85e16",
+          "Local",
+          "North Dakota",
+          ""
         ]
       ]
     },
@@ -1650,7 +2616,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2ccba97d94b11077",
+          "Tech",
+          "",
+          ""
         ]
       ]
     },
@@ -1663,7 +2637,15 @@
         [
           "Montana",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "bdd14b2dd721ba7e",
+          "Local",
+          "Montana",
+          ""
         ]
       ]
     },
@@ -1676,7 +2658,15 @@
         [
           "North Carolina",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "5c97b9f9ae3538ed",
+          "Local",
+          "North Carolina",
+          ""
         ]
       ]
     },
@@ -1689,7 +2679,15 @@
         [
           "Nevada",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "0f5c94d602f090ea",
+          "Local",
+          "Nevada",
+          ""
         ]
       ]
     },
@@ -1702,7 +2700,15 @@
         [
           "South Dakota",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c25c6792cffc8db8",
+          "Local",
+          "South Dakota",
+          ""
         ]
       ]
     },
@@ -1715,7 +2721,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "809d2fd6d9d0465a",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -1728,7 +2742,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "086a17a74573dec9",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -1741,7 +2763,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "77dded3af24daec8",
+          "Trending",
+          "",
+          ""
         ]
       ]
     },
@@ -1754,7 +2784,15 @@
         [
           "Maine",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2a3311c844fe3ec2",
+          "Local",
+          "Maine",
+          ""
         ]
       ]
     },
@@ -1767,7 +2805,15 @@
         [
           "Maine",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "0cbe7ba69ef684eb",
+          "Local",
+          "Maine",
+          ""
         ]
       ]
     },
@@ -1780,7 +2826,15 @@
         [
           "Arizona",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e96a50855dc1f66b",
+          "Local",
+          "Arizona",
+          ""
         ]
       ]
     },
@@ -1793,7 +2847,15 @@
         [
           "Pennsylvania",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f16b8fa2727a55a9",
+          "Local",
+          "Pennsylvania",
+          ""
         ]
       ]
     },
@@ -1806,7 +2868,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "9cbbf402e0714e31",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -1819,7 +2889,15 @@
         [
           "Montana",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "0b68ecaa8185488f",
+          "Local",
+          "Montana",
+          ""
         ]
       ]
     },
@@ -1832,7 +2910,15 @@
         [
           "Washington",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "7d84916c89f099f5",
+          "Local",
+          "Washington",
+          ""
         ]
       ]
     },
@@ -1845,7 +2931,15 @@
         [
           "North Dakota",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "ec1a493217329115",
+          "Local",
+          "North Dakota",
+          ""
         ]
       ]
     },
@@ -1860,7 +2954,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "green-river-star",
@@ -1871,7 +2966,15 @@
         [
           "Wyoming",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "279ed1d19f914058",
+          "Local",
+          "Wyoming",
+          ""
         ]
       ]
     },
@@ -1884,7 +2987,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f0724064b0942a5b",
+          "Environment",
+          "",
+          ""
         ]
       ]
     },
@@ -1897,7 +3008,15 @@
         [
           "Arkansas",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2e0c8d65e6b8547e",
+          "Local",
+          "Arkansas",
+          ""
         ]
       ]
     },
@@ -1910,7 +3029,15 @@
         [
           "Vermont",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "1387bb22629b92bf",
+          "Local",
+          "Vermont",
+          ""
         ]
       ]
     },
@@ -1923,7 +3050,15 @@
         [
           "Nebraska",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6fbc89f6fa9a6db7",
+          "Local",
+          "Nebraska",
+          ""
         ]
       ]
     },
@@ -1936,7 +3071,15 @@
         [
           "Idaho",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "159e71c941a4fee5",
+          "Local",
+          "Idaho",
+          ""
         ]
       ]
     },
@@ -1949,7 +3092,15 @@
         [
           "Indiana",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "56fd50fc000b57c7",
+          "Local",
+          "Indiana",
+          ""
         ]
       ]
     },
@@ -1962,7 +3113,15 @@
         [
           "New Hampshire",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e05381ca85fa761e",
+          "Local",
+          "New Hampshire",
+          ""
         ]
       ]
     },
@@ -1975,7 +3134,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "0e5d3f2866e0ccec",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -1988,7 +3155,15 @@
         [
           "Rhode Island",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "d4fe4b68e11463e1",
+          "Local",
+          "Rhode Island",
+          ""
         ]
       ]
     },
@@ -2001,7 +3176,15 @@
         [
           "New Jersey",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "8708ade0c87f0e91",
+          "Local",
+          "New Jersey",
+          ""
         ]
       ]
     },
@@ -2014,7 +3197,15 @@
         [
           "Oklahoma",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "95bfff34c0ac5ba5",
+          "Local",
+          "Oklahoma",
+          ""
         ]
       ]
     },
@@ -2027,7 +3218,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "1e90156d9f22c096",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2040,7 +3239,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "00765731d15f3f9a",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2053,7 +3260,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "05937b6e437b9014",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2066,7 +3281,15 @@
         [
           "Connecticut",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2be7d28c89bf28a7",
+          "Local",
+          "Connecticut",
+          ""
         ]
       ]
     },
@@ -2079,7 +3302,15 @@
         [
           "Nevada",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "3a891dcea752afef",
+          "Local",
+          "Nevada",
+          ""
         ]
       ]
     },
@@ -2092,7 +3323,15 @@
         [
           "South Dakota",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "44e2fc7c3e88d34b",
+          "Local",
+          "South Dakota",
+          ""
         ]
       ]
     },
@@ -2105,7 +3344,15 @@
         [
           "New Hampshire",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "ee162500513c9a0c",
+          "Local",
+          "New Hampshire",
+          ""
         ]
       ]
     },
@@ -2118,7 +3365,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "23c377ec25865f8a",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2131,7 +3386,15 @@
         [
           "South Dakota",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6af31d7dba380f69",
+          "Local",
+          "South Dakota",
+          ""
         ]
       ]
     },
@@ -2144,7 +3407,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "439fadadcbb11840",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2157,7 +3428,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f2874e8985f0f7ba",
+          "Business",
+          "",
+          ""
         ]
       ]
     },
@@ -2170,7 +3449,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "7043bf7cf98d9124",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2183,7 +3470,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e7474feb90257d43",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2196,7 +3491,15 @@
         [
           "Hawaii",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "fb4236285a3828d3",
+          "Local",
+          "Hawaii",
+          ""
         ]
       ]
     },
@@ -2209,7 +3512,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "7c9aca294cbe92b0",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2222,7 +3533,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "52f5a6e8d3f97720",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2235,7 +3554,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "abb25a1c4ec6f9d7",
+          "Tech",
+          "",
+          ""
         ]
       ]
     },
@@ -2248,7 +3575,15 @@
         [
           "West Virginia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e16b6da17bb1951f",
+          "Local",
+          "West Virginia",
+          ""
         ]
       ]
     },
@@ -2261,7 +3596,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "12d90537207ec629",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2274,7 +3617,15 @@
         [
           "Indiana",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "1898393a9a80dbdc",
+          "Local",
+          "Indiana",
+          ""
         ]
       ]
     },
@@ -2287,7 +3638,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "d25c6c3a6b63b163",
+          "Science",
+          "",
+          ""
         ]
       ]
     },
@@ -2300,7 +3659,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "54daac4764df7c09",
+          "Trending",
+          "",
+          ""
         ]
       ]
     },
@@ -2313,7 +3680,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f6fee8c88d0b16e1",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2326,7 +3701,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "5128440e9d93986a",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2339,7 +3722,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6b38b2dd36c01ae7",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2352,7 +3743,15 @@
         [
           "New Hampshire",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "02ca0a388a55545a",
+          "Local",
+          "New Hampshire",
+          ""
         ]
       ]
     },
@@ -2365,7 +3764,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "6e3bcc96c38a21b3",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2378,7 +3785,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "592f698a3da0dde1",
+          "Trending",
+          "",
+          ""
         ]
       ]
     },
@@ -2391,7 +3806,15 @@
         [
           "Rhode Island",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2ad4c2f2242b474c",
+          "Local",
+          "Rhode Island",
+          ""
         ]
       ]
     },
@@ -2404,7 +3827,15 @@
         [
           "New Jersey",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2c3ee6adddef2080",
+          "Local",
+          "New Jersey",
+          ""
         ]
       ]
     },
@@ -2417,7 +3848,15 @@
         [
           "Alaska",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e9db76bdd7c64c9f",
+          "Local",
+          "Alaska",
+          ""
         ]
       ]
     },
@@ -2430,7 +3869,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b2e96ae34ee10e7b",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2443,7 +3890,15 @@
         [
           "Wyoming",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b66044bf57f7e272",
+          "Local",
+          "Wyoming",
+          ""
         ]
       ]
     },
@@ -2456,7 +3911,51 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "5dbe601aee2ce0ea",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "7be307059415227d",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "bcfa9b7ab3b92b47",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "b063ca7047162ba3",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "259ecd07990b3766",
+          "Science",
+          "",
+          ""
+        ],
+        [
+          "257c11d1413191a6",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "341f7ea403e079c7",
+          "Health",
+          "",
+          ""
         ]
       ]
     },
@@ -2471,7 +3970,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "ohio-capital-journal",
@@ -2482,7 +3982,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4402727acbb0afd1",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2495,7 +4003,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "9f56da361310853b",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2508,7 +4024,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4bc628b45afb7db7",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2521,7 +4045,15 @@
         [
           "Montana",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "96b377a9648ac7da",
+          "Local",
+          "Montana",
+          ""
         ]
       ]
     },
@@ -2534,7 +4066,27 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2bf189c0f339e34b",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "ed036343e87c3a72",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "852a96f0d0b1b910",
+          "Trending",
+          "",
+          ""
         ]
       ]
     },
@@ -2547,7 +4099,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "befeedec0339df68",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2560,7 +4120,15 @@
         [
           "Alaska",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "cd9b7c0c82e36ed4",
+          "Local",
+          "Alaska",
+          ""
         ]
       ]
     },
@@ -2573,7 +4141,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f877d19b3e2c13c6",
+          "Politics",
+          "",
+          ""
         ]
       ]
     },
@@ -2586,7 +4162,15 @@
         [
           "Pennsylvania",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "000cdbfc8dea8915",
+          "Local",
+          "Pennsylvania",
+          ""
         ]
       ]
     },
@@ -2599,7 +4183,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "806a2b78701e45c2",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2612,7 +4204,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "1f84d6ca031e8861",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2627,7 +4227,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "rhode-island-current",
@@ -2638,7 +4239,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "589fa1817636347b",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2651,7 +4260,15 @@
         [
           "Utah",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "466568cec6850002",
+          "Local",
+          "Utah",
+          ""
         ]
       ]
     },
@@ -2666,7 +4283,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "rocket-courier",
@@ -2677,7 +4295,15 @@
         [
           "Pennsylvania",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "310e085d1b2886fc",
+          "Local",
+          "Pennsylvania",
+          ""
         ]
       ]
     },
@@ -2690,7 +4316,15 @@
         [
           "Utah",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "8d775c2ea405373b",
+          "Local",
+          "Utah",
+          ""
         ]
       ]
     },
@@ -2703,7 +4337,15 @@
         [
           "New Mexico",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "1b3546d446fb06b7",
+          "Local",
+          "New Mexico",
+          ""
         ]
       ]
     },
@@ -2716,7 +4358,15 @@
         [
           "Wyoming",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "8f405d95ec7b02d7",
+          "Local",
+          "Wyoming",
+          ""
         ]
       ]
     },
@@ -2729,7 +4379,15 @@
         [
           "New Mexico",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "30fcb1592a0c2cf5",
+          "Local",
+          "New Mexico",
+          ""
         ]
       ]
     },
@@ -2742,7 +4400,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "5d54b477bd544ce2",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2755,7 +4421,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "9226315e3b26c312",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2768,7 +4442,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "91f7377833861e82",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2781,7 +4463,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4450c02132cf87f8",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2794,7 +4484,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "72771e85b1416686",
+          "Politics",
+          "",
+          ""
         ]
       ]
     },
@@ -2807,7 +4505,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "78f19d4e0e2f89d7",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2820,7 +4526,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "1b7aba81240aa6e6",
+          "Politics",
+          "",
+          ""
         ]
       ]
     },
@@ -2833,7 +4547,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e3640276380d25a7",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2846,7 +4568,69 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "15aa99a5526e236e",
+          "National",
+          "",
+          ""
+        ],
+        [
+          "78f77fae2e1ffc14",
+          "World",
+          "",
+          ""
+        ],
+        [
+          "6207fdc2b20342f7",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "8ff849e9c389e7a6",
+          "Business",
+          "",
+          ""
+        ],
+        [
+          "9857cc183f75260f",
+          "Tech",
+          "",
+          ""
+        ],
+        [
+          "db9681969d50fd34",
+          "Science",
+          "",
+          ""
+        ],
+        [
+          "a1823e13c4d15e2d",
+          "Lifestyle",
+          "",
+          ""
+        ],
+        [
+          "9b51dd3bbc80cf82",
+          "Health",
+          "",
+          ""
+        ],
+        [
+          "2ae90cf4102fa196",
+          "Politics",
+          "",
+          ""
+        ],
+        [
+          "2aee96fb3c72c668",
+          "Environment",
+          "",
+          ""
         ]
       ]
     },
@@ -2859,7 +4643,15 @@
         [
           "West Virginia",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "2798f0376c257a0c",
+          "Local",
+          "West Virginia",
+          ""
         ]
       ]
     },
@@ -2872,7 +4664,15 @@
         [
           "Delaware",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "98d2e70d9d9ba991",
+          "Local",
+          "Delaware",
+          ""
         ]
       ]
     },
@@ -2885,7 +4685,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c39ffd377083740f",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2898,7 +4706,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "8c3d9d5d77bb3a83",
+          "Tech",
+          "",
+          ""
         ]
       ]
     },
@@ -2911,7 +4727,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "7852b114c84f6573",
+          "Trending",
+          "",
+          ""
         ]
       ]
     },
@@ -2924,7 +4748,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e04502059ee58937",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2939,7 +4771,8 @@
           "",
           false
         ]
-      ]
+      ],
+      "choices": []
     },
     {
       "id": "variety",
@@ -2950,7 +4783,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "58b40d3cf0481a8f",
+          "Entertainment",
+          "",
+          ""
         ]
       ]
     },
@@ -2963,7 +4804,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "bb219f33b227a0b8",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -2976,7 +4825,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "319a85ffb3789011",
+          "Lifestyle",
+          "",
+          ""
         ]
       ]
     },
@@ -2989,7 +4846,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4aa317de1aa3aa76",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -3002,7 +4867,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "4d43ba10a8160cb8",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -3015,7 +4888,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "cc38adf9f6b81671",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -3028,7 +4909,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "c01c14fc345f6361",
+          "Tech",
+          "",
+          ""
         ]
       ]
     },
@@ -3041,7 +4930,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "f1b2d58add55a6e7",
+          "National",
+          "",
+          ""
         ]
       ]
     },
@@ -3054,7 +4951,15 @@
         [
           "Indiana",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "b0c8340aa468aa4f",
+          "Local",
+          "Indiana",
+          ""
         ]
       ]
     },
@@ -3067,7 +4972,15 @@
         [
           "",
           "",
-          false
+          true
+        ]
+      ],
+      "choices": [
+        [
+          "e4e0fd7b8dcc796d",
+          "Sports",
+          "",
+          ""
         ]
       ]
     }

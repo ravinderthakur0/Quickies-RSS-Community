@@ -11,7 +11,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
@@ -20,7 +21,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
@@ -29,7 +31,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms",
@@ -38,7 +41,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/66949542.cms",
@@ -47,7 +51,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128672765.cms",
@@ -56,7 +61,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/4719148.cms",
@@ -65,7 +71,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/54829575.cms",
@@ -74,7 +81,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms",
@@ -83,7 +91,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/2886704.cms",
@@ -92,7 +101,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3908999.cms",
@@ -101,7 +111,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/913168846.cms",
@@ -110,7 +121,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/7098551.cms",
@@ -119,7 +131,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms",
@@ -128,7 +141,8 @@
       "city": "New Delhi",
       "region": "Delhi",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128838597.cms",
@@ -137,7 +151,8 @@
       "city": "Mumbai",
       "region": "Maharashtra",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128821991.cms",
@@ -146,7 +161,8 @@
       "city": "Pune",
       "region": "Maharashtra",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/442002.cms",
@@ -155,7 +171,8 @@
       "city": "Nagpur",
       "region": "Maharashtra",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128833038.cms",
@@ -164,7 +181,8 @@
       "city": "Bengaluru",
       "region": "Karnataka",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/2950623.cms",
@@ -173,7 +191,8 @@
       "city": "Chennai",
       "region": "Tamil Nadu",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128816011.cms",
@@ -182,7 +201,8 @@
       "city": "Hyderabad",
       "region": "Telangana",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128830821.cms",
@@ -191,7 +211,8 @@
       "city": "Kolkata",
       "region": "West Bengal",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128821153.cms",
@@ -200,7 +221,8 @@
       "city": "Ahmedabad",
       "region": "Gujarat",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3942660.cms",
@@ -209,7 +231,8 @@
       "city": "Surat",
       "region": "Gujarat",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3012544.cms",
@@ -218,7 +241,8 @@
       "city": "Jaipur",
       "region": "Rajasthan",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128819658.cms",
@@ -227,7 +251,8 @@
       "city": "Lucknow",
       "region": "Uttar Pradesh",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128816762.cms",
@@ -236,7 +261,8 @@
       "city": "Chandigarh",
       "region": "Chandigarh",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3942695.cms",
@@ -245,7 +271,8 @@
       "city": "Bhopal",
       "region": "Madhya Pradesh",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3942690.cms",
@@ -254,7 +281,8 @@
       "city": "Indore",
       "region": "Madhya Pradesh",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/-2128817995.cms",
@@ -263,7 +291,8 @@
       "city": "Patna",
       "region": "Bihar",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/4118215.cms",
@@ -272,7 +301,8 @@
       "city": "Bhubaneswar",
       "region": "Odisha",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/4118245.cms",
@@ -281,7 +311,8 @@
       "city": "Guwahati",
       "region": "Assam",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3012535.cms",
@@ -290,7 +321,8 @@
       "city": "Panaji",
       "region": "Goa",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/6547154.cms",
@@ -299,7 +331,8 @@
       "city": "Gurugram",
       "region": "Haryana",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/8021716.cms",
@@ -308,7 +341,8 @@
       "city": "Noida",
       "region": "Uttar Pradesh",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3831863.cms",
@@ -317,7 +351,8 @@
       "city": "Thane",
       "region": "Maharashtra",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/4118235.cms",
@@ -326,7 +361,8 @@
       "city": "Bhubaneswar",
       "region": "Odisha",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3947060.cms",
@@ -335,7 +371,8 @@
       "city": "Prayagraj",
       "region": "Uttar Pradesh",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3947067.cms",
@@ -344,7 +381,8 @@
       "city": "Kanpur",
       "region": "Uttar Pradesh",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3947071.cms",
@@ -353,7 +391,8 @@
       "city": "Varanasi",
       "region": "Uttar Pradesh",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3947051.cms",
@@ -362,7 +401,8 @@
       "city": "Ludhiana",
       "region": "Punjab",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/7503091.cms",
@@ -371,7 +411,8 @@
       "city": "Coimbatore",
       "region": "Tamil Nadu",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/878156304.cms",
@@ -380,7 +421,8 @@
       "city": "Thiruvananthapuram",
       "region": "Kerala",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3942693.cms",
@@ -389,7 +431,8 @@
       "city": "Mysuru",
       "region": "Karnataka",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/3942663.cms",
@@ -398,7 +441,8 @@
       "city": "Rajkot",
       "region": "Gujarat",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/2647163.cms",
@@ -407,7 +451,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/74317216.cms",
@@ -416,7 +461,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     },
     {
       "url": "https://timesofindia.indiatimes.com/rssfeeds/65857041.cms",
@@ -425,7 +471,8 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

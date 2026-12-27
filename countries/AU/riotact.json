@@ -11,7 +11,8 @@
       "city": "Canberra",
       "region": "Australian Capital Territory",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public"
     }
   ]
 }

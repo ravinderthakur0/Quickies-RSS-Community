@@ -19,7 +19,19 @@ A public, community-maintained directory of RSS **links**, organized by country 
 
 Start with [catalogue.json](catalogue.json) ([raw JSON](https://raw.githubusercontent.com/ravinderthakur0/Quickies-RSS-Community/main/catalogue.json)). Each country links to its publisher index, and each publisher has a separate JSON pack. See [SCHEMA.md](SCHEMA.md).
 
-The initial directory is seeded from the supplied Quickies catalogue. Links and publisher permissions are **not independently verified**; the 467 rows in the workbook's separate Defected RSS sheet were excluded pending review. A listing does not mean the publisher has endorsed Quickies, granted a license, or permitted commercial display. This repository stores links and classification metadata, not article text, images, recordings or full feeds. Follow the original publisher's terms and applicable law; user selection or a listing here does not override them. For app distribution, only sources individually cleared for the intended use should be enabled for import.
+The app suggests national, international and local links using the selected area. Other regions remain optional. Readers can search, select individual links or change the full selection. Checking the terms box and choosing **Download Selected Sources** stages the selected links. Audio choices are global. No subscriptions are added by browsing.
+
+## Source Information & Usage Terms
+
+Quickies is an independent RSS reader and discovery platform that allows users to import publicly accessible third-party RSS feeds and streaming links from a community-maintained directory.
+
+Quickies does not claim ownership of third-party content. Articles, images, trademarks, audio and other materials remain the property of their respective rights holders.
+
+Public availability does not imply unrestricted permission to use, reproduce or redistribute content. Users should review applicable publisher terms before importing or using sources.
+
+Sources are imported at the user's request. Quickies is not affiliated with or endorsed by the listed publishers unless expressly stated.
+
+Sources may be removed or restricted in response to applicable legal requirements or valid rights-holder requests.
 
 ## Community and removal
 
@@ -27,4 +39,4 @@ You may choose not to follow any publisher. If any listing is incorrect, unwante
 
 ## Audio and catalogue maintenance
 
-[Global audio directory](audio/catalogue.json) · [Schema and index refresh instructions](SCHEMA.md). Entries require documented review before import. The separate review files retain recovered metadata and are never loaded by the app.
+[Global audio directory](audio/catalogue.json) · [Schema and index refresh instructions](SCHEMA.md). Only public endpoints without known restrictions are offered for user import. The separate review files retain recovered metadata and are never loaded by the app.
