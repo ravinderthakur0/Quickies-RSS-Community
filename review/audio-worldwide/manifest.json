@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "origin": "Quickies_Audio_Review_4b6fa42.zip (2026-12-19)",
+  "purpose": "Review-only recovered directory, no source automatically imported",
+  "sourceRows": 120308,
+  "rightsStatus": "unverified",
+  "appImportAllowed": false,
+  "packs": [
+    {
+      "kind": "radio",
+      "file": "radio.json.gz",
+      "records": 68940,
+      "recordsWithSourceUrl": 64011,
+      "recordsWithheldSourceUrl": 4929,
+      "withheldUrlFields": 26114,
+      "bytes": 7254500,
+      "sha256": "e027dea33caf4ace9e05c692ce8a10b87ad358bf0a619dc8a87f375ddf4a6ede"
+    },
+    {
+      "kind": "brief",
+      "file": "brief.json.gz",
+      "records": 1368,
+      "recordsWithSourceUrl": 1304,
+      "recordsWithheldSourceUrl": 64,
+      "withheldUrlFields": 389,
+      "bytes": 94485,
+      "sha256": "f0940af0eb5c16096786b3a8c4608d2a8ff76ec26cc3158e5c0a4b3cd12da2fe"
+    },
+    {
+      "kind": "podcast",
+      "file": "podcast.json.gz",
+      "records": 50000,
+      "recordsWithSourceUrl": 49224,
+      "recordsWithheldSourceUrl": 776,
+      "withheldUrlFields": 8853,
+      "bytes": 4605825,
+      "sha256": "70c4d1834bfc024c3aa85e4ac7867d6131af9756feca9478a38313afaefbfe45"
+    }
+  ]
+}
