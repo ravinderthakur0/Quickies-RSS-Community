@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "canada-com",
+  "publisher": "Canada.com",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://o.canada.com/feed",
+      "outlet": "Canada.com",
+      "category": "Trending",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

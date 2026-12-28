@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "oamaru-mail",
+  "publisher": "Oamaru Mail",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.oamarumail.co.nz/feed/",
+      "outlet": "Oamaru Mail",
+      "category": "Local",
+      "region": "Otago",
+      "city": "Oamaru",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "welsh-government-news",
+  "publisher": "Welsh Government News",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.gov.wales/news/rss",
+      "outlet": "Welsh Government News",
+      "category": "Local",
+      "region": "Wales",
+      "city": "Cardiff",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

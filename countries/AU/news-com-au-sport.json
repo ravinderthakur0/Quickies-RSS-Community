@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "news-com-au-sport",
+  "publisher": "News.com.au Sport",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.news.com.au/content-feeds/latest-news-sport/",
+      "outlet": "News.com.au Sport",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

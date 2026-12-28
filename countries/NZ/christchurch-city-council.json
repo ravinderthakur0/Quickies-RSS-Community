@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "christchurch-city-council",
+  "publisher": "Christchurch City Council",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://newsline.ccc.govt.nz/rss/",
+      "outlet": "Christchurch City Council",
+      "category": "Local",
+      "region": "Canterbury",
+      "city": "Christchurch",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "taranaki-daily-news",
+  "publisher": "Taranaki Daily News",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.stuff.co.nz/taranaki-daily-news/rss",
+      "outlet": "Taranaki Daily News",
+      "category": "Local",
+      "region": "Taranaki",
+      "city": "New Plymouth",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

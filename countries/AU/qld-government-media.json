@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "qld-government-media",
+  "publisher": "QLD Government Media",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://statements.qld.gov.au/rss",
+      "outlet": "QLD Government Media",
+      "category": "Local",
+      "region": "Queensland",
+      "city": "Brisbane",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

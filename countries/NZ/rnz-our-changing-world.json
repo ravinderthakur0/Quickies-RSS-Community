@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "rnz-our-changing-world",
+  "publisher": "RNZ Our Changing World",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/rss/our-changing-world.xml",
+      "outlet": "RNZ Our Changing World",
+      "category": "Science",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

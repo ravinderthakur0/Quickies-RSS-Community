@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "down-to-earth-science",
+  "publisher": "Down To Earth Science",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://www.downtoearth.org.in/rss",
+      "outlet": "Down To Earth Science",
+      "category": "Science",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

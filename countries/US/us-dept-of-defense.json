@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "us-dept-of-defense",
+  "publisher": "US Dept of Defense",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?max=10&ContentType=1&Site=945",
+      "outlet": "US Dept of Defense",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

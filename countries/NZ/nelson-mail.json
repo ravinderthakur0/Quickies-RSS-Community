@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "nelson-mail",
+  "publisher": "Nelson Mail",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.stuff.co.nz/nelson-mail/rss",
+      "outlet": "Nelson Mail",
+      "category": "Local",
+      "region": "Nelson",
+      "city": "Nelson",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

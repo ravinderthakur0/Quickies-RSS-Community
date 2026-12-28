@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "defence-australia-news",
+  "publisher": "Defence Australia News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.defence.gov.au/news-events/news/rss",
+      "outlet": "Defence Australia News",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

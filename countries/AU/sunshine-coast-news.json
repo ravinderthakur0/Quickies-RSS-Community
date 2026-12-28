@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "sunshine-coast-news",
+  "publisher": "Sunshine Coast News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.sunshinecoastnews.com.au/feed/",
+      "outlet": "Sunshine Coast News",
+      "category": "Local",
+      "region": "Queensland",
+      "city": "Sunshine Coast",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

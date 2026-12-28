@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "education-central-nz",
+  "publisher": "Education Central NZ",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://educationcentral.co.nz/feed/",
+      "outlet": "Education Central NZ",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

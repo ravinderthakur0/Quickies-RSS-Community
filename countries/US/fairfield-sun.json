@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "fairfield-sun",
+  "publisher": "Fairfield Sun",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.fairfield-sun.com/feed/",
+      "outlet": "Fairfield Sun",
+      "category": "Local",
+      "region": "Connecticut",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

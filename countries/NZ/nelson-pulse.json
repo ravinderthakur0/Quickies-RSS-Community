@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "nelson-pulse",
+  "publisher": "Nelson Pulse",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://nelsonpulse.co.nz/feed",
+      "outlet": "Nelson Pulse",
+      "category": "Local",
+      "region": "Tasman",
+      "city": null,
+      "grade": "C",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "bedford-times-press",
+  "publisher": "Bedford Times-Press",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.bedfordtimes-press.com/feed/",
+      "outlet": "Bedford Times-Press",
+      "category": "Local",
+      "region": "Iowa",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

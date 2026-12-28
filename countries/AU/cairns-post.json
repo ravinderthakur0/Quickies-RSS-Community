@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "cairns-post",
+  "publisher": "Cairns Post",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.cairnspost.com.au/rss",
+      "outlet": "Cairns Post",
+      "category": "Local",
+      "region": "Queensland",
+      "city": "Cairns",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

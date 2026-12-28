@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "the-guardian-new-south-wales",
+  "publisher": "The Guardian - New South Wales",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.theguardian.com/australia-news/new-south-wales/rss",
+      "outlet": "The Guardian - New South Wales",
+      "category": "Local",
+      "region": "New South Wales",
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

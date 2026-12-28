@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "idealogue-nz",
+  "publisher": "Idealogue NZ",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://idealogue.co.nz/feed",
+      "outlet": "Idealogue NZ",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

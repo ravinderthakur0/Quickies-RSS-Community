@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "federal-news-australia-politics",
+  "publisher": "Federal News Australia - Politics",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://federalnews.com.au/category/politics/feed/",
+      "outlet": "Federal News Australia - Politics",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

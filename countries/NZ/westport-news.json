@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "westport-news",
+  "publisher": "Westport News",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.westportnews.co.nz/feed/",
+      "outlet": "Westport News",
+      "category": "Local",
+      "region": "West Coast",
+      "city": "Westport",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

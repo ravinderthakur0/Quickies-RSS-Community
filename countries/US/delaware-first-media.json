@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "delaware-first-media",
+  "publisher": "Delaware First Media",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.delawarepublic.org/rss.xml",
+      "outlet": "Delaware First Media",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

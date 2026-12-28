@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "sa-government-news",
+  "publisher": "SA Government News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.sa.gov.au/news/rss",
+      "outlet": "SA Government News",
+      "category": "Local",
+      "region": "South Australia",
+      "city": "Adelaide",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

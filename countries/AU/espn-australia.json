@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "espn-australia",
+  "publisher": "ESPN Australia",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.espn.com.au/espn/rss/news",
+      "outlet": "ESPN Australia",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

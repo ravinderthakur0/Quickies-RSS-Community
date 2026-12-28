@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "edsurge",
+  "publisher": "EdSurge",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.edsurge.com/articles_rss",
+      "outlet": "EdSurge",
+      "category": "Education",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

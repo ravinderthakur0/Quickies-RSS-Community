@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "migration-policy-institute",
+  "publisher": "Migration Policy Institute",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.migrationpolicy.org/rss.xml",
+      "outlet": "Migration Policy Institute",
+      "category": "Immigration",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

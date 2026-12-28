@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "premier-of-victoria",
+  "publisher": "Premier of Victoria",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.premier.vic.gov.au/rss.xml",
+      "outlet": "Premier of Victoria",
+      "category": "Local",
+      "region": "Victoria",
+      "city": "Melbourne",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

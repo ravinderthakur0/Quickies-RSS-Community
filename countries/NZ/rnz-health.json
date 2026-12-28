@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "rnz-health",
+  "publisher": "RNZ Health",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/rss/health.xml",
+      "outlet": "RNZ Health",
+      "category": "Health",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

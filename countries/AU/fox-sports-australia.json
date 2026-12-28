@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "fox-sports-australia",
+  "publisher": "Fox Sports Australia",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.foxsports.com.au/content-feeds/latest-news/",
+      "outlet": "Fox Sports Australia",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

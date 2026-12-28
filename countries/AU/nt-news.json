@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "nt-news",
+  "publisher": "NT News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.ntnews.com.au/news/northern-territory/rss",
+      "outlet": "NT News",
+      "category": "Local",
+      "region": "Northern Territory",
+      "city": "Darwin",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "indiewire",
+  "publisher": "IndieWire",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.indiewire.com/feed/",
+      "outlet": "IndieWire",
+      "category": "Entertainment",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

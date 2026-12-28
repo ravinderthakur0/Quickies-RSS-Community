@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "time-out-london",
+  "publisher": "Time Out London",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.timeout.com/london/rss",
+      "outlet": "Time Out London",
+      "category": "Lifestyle",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

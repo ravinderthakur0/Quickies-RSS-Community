@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "nt-government-news",
+  "publisher": "NT Government News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://newsroom.nt.gov.au/rss",
+      "outlet": "NT Government News",
+      "category": "Local",
+      "region": "Northern Territory",
+      "city": "Darwin",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "arizona-capitol-times",
+  "publisher": "Arizona Capitol Times",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://azcapitoltimes.com/feed/",
+      "outlet": "Arizona Capitol Times",
+      "category": "Local",
+      "region": "Arizona",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

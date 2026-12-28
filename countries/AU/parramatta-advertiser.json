@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "parramatta-advertiser",
+  "publisher": "Parramatta Advertiser",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.dailytelegraph.com.au/newslocal/parramatta/rss",
+      "outlet": "Parramatta Advertiser",
+      "category": "Local",
+      "region": "New South Wales",
+      "city": "Parramatta",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

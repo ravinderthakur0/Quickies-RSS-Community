@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "smh-entertainment",
+  "publisher": "SMH Entertainment",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.smh.com.au/rss/entertainment.xml",
+      "outlet": "SMH Entertainment",
+      "category": "Entertainment",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

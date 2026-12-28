@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "farmers-weekly-nz",
+  "publisher": "Farmers Weekly NZ",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.farmersweekly.co.nz/feed/",
+      "outlet": "Farmers Weekly NZ",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

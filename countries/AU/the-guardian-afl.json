@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "the-guardian-afl",
+  "publisher": "The Guardian - Afl",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.theguardian.com/sport/afl/rss",
+      "outlet": "The Guardian - Afl",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

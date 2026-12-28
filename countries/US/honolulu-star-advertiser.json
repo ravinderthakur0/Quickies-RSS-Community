@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "honolulu-star-advertiser",
+  "publisher": "Honolulu Star Advertiser",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.staradvertiser.com/feed/",
+      "outlet": "Honolulu Star Advertiser",
+      "category": "Local",
+      "region": "Hawaii",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

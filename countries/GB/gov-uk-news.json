@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "gov-uk-news",
+  "publisher": "GOV.UK News",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.gov.uk/search/news-and-communications.atom",
+      "outlet": "GOV.UK News",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

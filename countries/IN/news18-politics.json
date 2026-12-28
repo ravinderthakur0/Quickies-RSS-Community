@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "news18-politics",
+  "publisher": "News18 Politics",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://www.news18.com/commonfeeds/v1/eng/rss/politics.xml",
+      "outlet": "News18 Politics",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

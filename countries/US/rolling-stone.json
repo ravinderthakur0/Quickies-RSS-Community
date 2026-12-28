@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "rolling-stone",
+  "publisher": "Rolling Stone",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.rollingstone.com/feed/",
+      "outlet": "Rolling Stone",
+      "category": "Entertainment",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

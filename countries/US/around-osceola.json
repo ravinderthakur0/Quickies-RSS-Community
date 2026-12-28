@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "around-osceola",
+  "publisher": "Around Osceola",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.aroundosceola.com/rss.xml",
+      "outlet": "Around Osceola",
+      "category": "Local",
+      "region": "Florida",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

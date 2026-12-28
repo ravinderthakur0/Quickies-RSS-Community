@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "federal-news-australia-healthcare",
+  "publisher": "Federal News Australia - Healthcare",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://federalnews.com.au/category/healthcare/feed/",
+      "outlet": "Federal News Australia - Healthcare",
+      "category": "Health",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

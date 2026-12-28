@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "odt-national",
+  "publisher": "ODT National",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.odt.co.nz/news/national/feed",
+      "outlet": "ODT National",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

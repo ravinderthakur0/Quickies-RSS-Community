@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "the-guardian-au-environment",
+  "publisher": "The Guardian AU Environment",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.theguardian.com/environment/australia/rss",
+      "outlet": "The Guardian AU Environment",
+      "category": "Environment",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

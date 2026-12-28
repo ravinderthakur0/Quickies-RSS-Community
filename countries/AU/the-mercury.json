@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "the-mercury",
+  "publisher": "The Mercury",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.themercury.com.au/news/tasmania/rss",
+      "outlet": "The Mercury",
+      "category": "Local",
+      "region": "Tasmania",
+      "city": "Hobart",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

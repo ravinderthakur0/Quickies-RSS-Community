@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "nelson-app",
+  "publisher": "Nelson App",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://nelsonapp.co.nz/feed/",
+      "outlet": "Nelson App",
+      "category": "Local",
+      "region": "Nelson",
+      "city": "Nelson",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

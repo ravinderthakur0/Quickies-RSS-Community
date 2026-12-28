@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "australian-aviation",
+  "publisher": "Australian Aviation",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://australianaviation.com.au/feed/",
+      "outlet": "Australian Aviation",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

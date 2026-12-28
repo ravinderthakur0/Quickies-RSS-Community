@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "stuff-national",
+  "publisher": "Stuff National",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.stuff.co.nz/national/rss",
+      "outlet": "Stuff National",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

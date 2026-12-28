@@ -313,6 +313,62 @@
       "rightsStatus": "unverified",
       "appImportAllowed": true,
       "access": "public"
+    },
+    {
+      "country": "CA",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-sports-cfl",
+      "outlet": "CBC News",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    },
+    {
+      "country": "CA",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-sports-mlb",
+      "outlet": "CBC News",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    },
+    {
+      "country": "CA",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-sports-nba",
+      "outlet": "CBC News",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    },
+    {
+      "country": "CA",
+      "url": "https://www.cbc.ca/webfeed/rss/rss-sports-nfl",
+      "outlet": "CBC News",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
     }
   ]
 }

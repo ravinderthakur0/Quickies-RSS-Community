@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "federal-news-australia-all",
+  "publisher": "Federal News Australia - All",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://federalnews.com.au/feed/",
+      "outlet": "Federal News Australia - All",
+      "category": "Trending",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

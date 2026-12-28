@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "the-guardian-tasmania",
+  "publisher": "The Guardian - Tasmania",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.theguardian.com/australia-news/tasmania/rss",
+      "outlet": "The Guardian - Tasmania",
+      "category": "Local",
+      "region": "Tasmania",
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

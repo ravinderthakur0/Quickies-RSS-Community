@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "geelong-advertiser",
+  "publisher": "Geelong Advertiser",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.geelongadvertiser.com.au/rss",
+      "outlet": "Geelong Advertiser",
+      "category": "Local",
+      "region": "Victoria",
+      "city": "Geelong",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

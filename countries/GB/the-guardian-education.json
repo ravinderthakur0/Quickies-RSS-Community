@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-education",
+  "publisher": "The Guardian - Education",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/education/rss",
+      "outlet": "The Guardian - Education",
+      "category": "Education",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

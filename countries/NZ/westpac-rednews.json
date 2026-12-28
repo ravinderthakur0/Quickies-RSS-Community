@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "westpac-rednews",
+  "publisher": "Westpac REDnews",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.westpac.co.nz/rednews/rss",
+      "outlet": "Westpac REDnews",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

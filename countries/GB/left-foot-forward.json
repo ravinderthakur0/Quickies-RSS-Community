@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "left-foot-forward",
+  "publisher": "Left Foot Forward",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://leftfootforward.org/feed/",
+      "outlet": "Left Foot Forward",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

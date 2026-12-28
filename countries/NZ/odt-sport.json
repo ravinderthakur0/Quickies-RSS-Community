@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "odt-sport",
+  "publisher": "ODT Sport",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.odt.co.nz/sport/feed",
+      "outlet": "ODT Sport",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

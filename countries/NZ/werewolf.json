@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "werewolf",
+  "publisher": "Werewolf",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://werewolf.co.nz/feed/",
+      "outlet": "Werewolf",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

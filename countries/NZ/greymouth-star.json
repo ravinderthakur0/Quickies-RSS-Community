@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "greymouth-star",
+  "publisher": "Greymouth Star",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.odt.co.nz/star-news/feed",
+      "outlet": "Greymouth Star",
+      "category": "Local",
+      "region": "West Coast",
+      "city": "Greymouth",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -11,7 +11,9 @@
       "city": null,
       "region": "New Mexico",
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
     }
   ]
 }

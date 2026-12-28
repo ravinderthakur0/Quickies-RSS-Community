@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "us-department-of-state",
+  "publisher": "US Department of State",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.state.gov/rss-feed/press-releases/feed/",
+      "outlet": "US Department of State",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

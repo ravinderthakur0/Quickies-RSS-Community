@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "news-com-au",
+  "publisher": "News.com.au",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.news.com.au/content-feeds/latest-news-national/",
+      "outlet": "News.com.au",
+      "category": "Trending",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

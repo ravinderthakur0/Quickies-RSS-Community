@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "the-guardian-nba",
+  "publisher": "The Guardian - Nba",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.theguardian.com/sport/nba/rss",
+      "outlet": "The Guardian - Nba",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

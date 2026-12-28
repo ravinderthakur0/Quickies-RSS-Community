@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "addison-co-independent",
+  "publisher": "Addison Co. Independent",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.addisonindependent.com/feed/",
+      "outlet": "Addison Co. Independent",
+      "category": "Local",
+      "region": "Vermont",
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

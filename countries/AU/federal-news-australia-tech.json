@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "federal-news-australia-tech",
+  "publisher": "Federal News Australia - Tech",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://federalnews.com.au/category/tech/feed/",
+      "outlet": "Federal News Australia - Tech",
+      "category": "Tech",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

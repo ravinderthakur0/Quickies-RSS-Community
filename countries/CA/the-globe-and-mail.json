@@ -103,6 +103,20 @@
       "rightsStatus": "unverified",
       "appImportAllowed": true,
       "access": "public"
+    },
+    {
+      "country": "CA",
+      "url": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/arts/",
+      "outlet": "The Globe and Mail",
+      "category": "Entertainment",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
     }
   ]
 }

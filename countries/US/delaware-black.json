@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "delaware-black",
+  "publisher": "Delaware Black",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://delawareblack.com/feed/",
+      "outlet": "Delaware Black",
+      "category": "Local",
+      "region": "Delaware",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

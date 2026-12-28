@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "rbnz-news",
+  "publisher": "RBNZ News",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.rbnz.govt.nz/rss/news",
+      "outlet": "RBNZ News",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

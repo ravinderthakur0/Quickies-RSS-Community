@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "abc-news-qld",
+  "publisher": "ABC News QLD",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.abc.net.au/news/feed/45932/rss.xml",
+      "outlet": "ABC News QLD",
+      "category": "Local",
+      "region": "Queensland",
+      "city": "Brisbane",
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

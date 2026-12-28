@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-health",
+  "publisher": "The Guardian - Health",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/society/health/rss",
+      "outlet": "The Guardian - Health",
+      "category": "Health",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

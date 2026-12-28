@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "the-daily-blog",
+  "publisher": "The Daily Blog",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://thedailyblog.co.nz/feed/",
+      "outlet": "The Daily Blog",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

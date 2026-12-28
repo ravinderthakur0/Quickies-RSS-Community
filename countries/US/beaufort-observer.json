@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "beaufort-observer",
+  "publisher": "Beaufort Observer",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.beaufortcountynow.com/rss",
+      "outlet": "Beaufort Observer",
+      "category": "Local",
+      "region": "North Carolina",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

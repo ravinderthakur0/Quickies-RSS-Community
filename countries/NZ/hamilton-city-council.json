@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "hamilton-city-council",
+  "publisher": "Hamilton City Council",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://hamilton.govt.nz/news/rss",
+      "outlet": "Hamilton City Council",
+      "category": "Local",
+      "region": "Waikato",
+      "city": "Hamilton",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "the-guardian-queensland",
+  "publisher": "The Guardian - Queensland",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.theguardian.com/australia-news/queensland/rss",
+      "outlet": "The Guardian - Queensland",
+      "category": "Local",
+      "region": "Queensland",
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

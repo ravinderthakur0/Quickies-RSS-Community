@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "stuff-canterbury",
+  "publisher": "Stuff Canterbury",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.stuff.co.nz/the-press/rss",
+      "outlet": "Stuff Canterbury",
+      "category": "Local",
+      "region": "Canterbury",
+      "city": "Christchurch",
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "marlborough-weekly",
+  "publisher": "Marlborough Weekly",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.marlboroughweekly.co.nz/feed/",
+      "outlet": "Marlborough Weekly",
+      "category": "Local",
+      "region": "Marlborough",
+      "city": "Blenheim",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

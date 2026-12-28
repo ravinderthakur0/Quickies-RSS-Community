@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "espn-mlb",
+  "publisher": "ESPN MLB",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.espn.com/espn/rss/mlb/news",
+      "outlet": "ESPN MLB",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

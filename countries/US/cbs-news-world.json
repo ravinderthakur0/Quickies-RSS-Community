@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "cbs-news-world",
+  "publisher": "CBS News World",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.cbsnews.com/latest/rss/world",
+      "outlet": "CBS News World",
+      "category": "World",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

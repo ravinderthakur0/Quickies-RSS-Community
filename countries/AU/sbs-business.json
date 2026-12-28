@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "sbs-business",
+  "publisher": "SBS Business",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.sbs.com.au/news/topic/business/feed",
+      "outlet": "SBS Business",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

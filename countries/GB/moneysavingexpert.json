@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "moneysavingexpert",
+  "publisher": "MoneySavingExpert",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.moneysavingexpert.com/news/rss/",
+      "outlet": "MoneySavingExpert",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

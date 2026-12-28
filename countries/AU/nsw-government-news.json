@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "nsw-government-news",
+  "publisher": "NSW Government News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.nsw.gov.au/news/rss",
+      "outlet": "NSW Government News",
+      "category": "Local",
+      "region": "New South Wales",
+      "city": "Sydney",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

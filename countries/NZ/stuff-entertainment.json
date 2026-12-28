@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "stuff-entertainment",
+  "publisher": "Stuff Entertainment",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.stuff.co.nz/entertainment/rss",
+      "outlet": "Stuff Entertainment",
+      "category": "Entertainment",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

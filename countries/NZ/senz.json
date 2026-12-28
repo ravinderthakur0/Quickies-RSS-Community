@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "senz",
+  "publisher": "SENZ",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.senz.co.nz/feed/",
+      "outlet": "SENZ",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

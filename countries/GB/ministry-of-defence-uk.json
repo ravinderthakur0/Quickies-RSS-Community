@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "ministry-of-defence-uk",
+  "publisher": "Ministry of Defence UK",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.gov.uk/government/organisations/ministry-of-defence.atom",
+      "outlet": "Ministry of Defence UK",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

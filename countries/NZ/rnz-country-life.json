@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "rnz-country-life",
+  "publisher": "RNZ Country Life",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/rss/country.xml",
+      "outlet": "RNZ Country Life",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "wairarapa-times-age",
+  "publisher": "Wairarapa Times-Age",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://times-age.co.nz/feed/",
+      "outlet": "Wairarapa Times-Age",
+      "category": "Local",
+      "region": "Wellington",
+      "city": "Wellington",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

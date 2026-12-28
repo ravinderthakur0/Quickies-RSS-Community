@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "bank-of-england-news",
+  "publisher": "Bank of England News",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.bankofengland.co.uk/rss/news",
+      "outlet": "Bank of England News",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "domain-news",
+  "publisher": "Domain News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.domain.com.au/news/feed/",
+      "outlet": "Domain News",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "illini",
+  "publisher": "Illini",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://dailyillini.com/feed/",
+      "outlet": "Illini",
+      "category": "Local",
+      "region": "Illinois",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

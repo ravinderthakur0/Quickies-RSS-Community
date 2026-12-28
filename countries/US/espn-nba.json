@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "espn-nba",
+  "publisher": "ESPN NBA",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.espn.com/espn/rss/nba/news",
+      "outlet": "ESPN NBA",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

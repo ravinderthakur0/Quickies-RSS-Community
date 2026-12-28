@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "aaj-tak-hindi",
+  "publisher": "Aaj Tak Hindi",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://www.aajtak.in/rssfeeds?id=home",
+      "outlet": "Aaj Tak Hindi",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

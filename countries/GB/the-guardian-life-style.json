@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-life-style",
+  "publisher": "The Guardian Life & Style",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/uk/lifeandstyle/rss",
+      "outlet": "The Guardian Life & Style",
+      "category": "Lifestyle",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

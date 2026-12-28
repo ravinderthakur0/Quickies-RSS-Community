@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-telegraph-lifestyle",
+  "publisher": "The Telegraph Lifestyle",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.telegraph.co.uk/lifestyle/rss.xml",
+      "outlet": "The Telegraph Lifestyle",
+      "category": "Lifestyle",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

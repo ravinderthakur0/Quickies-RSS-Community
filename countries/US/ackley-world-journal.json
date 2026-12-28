@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "ackley-world-journal",
+  "publisher": "Ackley World Journal",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.timescitizen.com/search/?f=rss&t=article&c=ackley_world_journal&l=50&s=start_time&sd=desc",
+      "outlet": "Ackley World Journal",
+      "category": "Local",
+      "region": "Iowa",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

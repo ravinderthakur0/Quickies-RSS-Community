@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "te-ao-m-ori-news",
+  "publisher": "Te Ao Māori News",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.teaonews.co.nz/feed/",
+      "outlet": "Te Ao Māori News",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

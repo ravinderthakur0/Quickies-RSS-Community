@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-ferret",
+  "publisher": "The Ferret",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://theferret.scot/feed/",
+      "outlet": "The Ferret",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

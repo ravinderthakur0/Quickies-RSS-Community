@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "abs-releases",
+  "publisher": "ABS Releases",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.abs.gov.au/rss/rss.xml",
+      "outlet": "ABS Releases",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

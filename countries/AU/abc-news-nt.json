@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "abc-news-nt",
+  "publisher": "ABC News NT",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.abc.net.au/news/feed/45942/rss.xml",
+      "outlet": "ABC News NT",
+      "category": "Local",
+      "region": "Northern Territory",
+      "city": "Darwin",
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

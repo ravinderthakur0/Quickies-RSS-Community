@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "cnbc-business",
+  "publisher": "CNBC Business",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.cnbc.com/id/10001147/device/rss/rss.html",
+      "outlet": "CNBC Business",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "alachua-today",
+  "publisher": "Alachua Today",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://alachuacountytoday.com/feed/",
+      "outlet": "Alachua Today",
+      "category": "Local",
+      "region": "Florida",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

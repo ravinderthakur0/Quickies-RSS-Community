@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "identidad-latina",
+  "publisher": "Identidad Latina",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://identidadlatina.com/feed/",
+      "outlet": "Identidad Latina",
+      "category": "Local",
+      "region": "Connecticut",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

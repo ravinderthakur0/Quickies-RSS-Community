@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "housingwire",
+  "publisher": "HousingWire",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.housingwire.com/feed/",
+      "outlet": "HousingWire",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

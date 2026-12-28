@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "crux-nz",
+  "publisher": "Crux NZ",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://crux.org.nz/feed/",
+      "outlet": "Crux NZ",
+      "category": "Local",
+      "region": "Otago",
+      "city": "Queenstown",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

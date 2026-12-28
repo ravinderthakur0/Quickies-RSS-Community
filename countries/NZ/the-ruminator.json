@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "the-ruminator",
+  "publisher": "The Ruminator",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://ruminator.co.nz/feed/",
+      "outlet": "The Ruminator",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "the-hollywood-reporter",
+  "publisher": "The Hollywood Reporter",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.hollywoodreporter.com/feed/",
+      "outlet": "The Hollywood Reporter",
+      "category": "Entertainment",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

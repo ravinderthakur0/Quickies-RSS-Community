@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "the-guardian-california",
+  "publisher": "The Guardian - California",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.theguardian.com/us-news/california/rss",
+      "outlet": "The Guardian - California",
+      "category": "Local",
+      "region": "California",
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

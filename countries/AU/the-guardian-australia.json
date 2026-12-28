@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "the-guardian-australia",
+  "publisher": "The Guardian Australia",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.theguardian.com/australia-news/rss",
+      "outlet": "The Guardian Australia",
+      "category": "Trending",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

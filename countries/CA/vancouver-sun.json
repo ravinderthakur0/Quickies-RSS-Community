@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "vancouver-sun",
+  "publisher": "Vancouver Sun",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://vancouversun.com/feed",
+      "outlet": "Vancouver Sun",
+      "category": "Local",
+      "region": "British Columbia",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

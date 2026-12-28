@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "ottawa-citizen-defence-watch",
+  "publisher": "Ottawa Citizen – Defence Watch",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://ottawacitizen.com/category/news/defence-watch/feed",
+      "outlet": "Ottawa Citizen – Defence Watch",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

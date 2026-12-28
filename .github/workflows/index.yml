@@ -1,0 +1,25 @@
+name: Refresh source indexes
+on:
+  push:
+    branches: [main]
+    paths: ['countries/**', 'audio/**', 'catalogue.json', 'index_catalogue.py']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: directory-index
+  cancel-in-progress: true
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: main
+      - run: |
+          python3 index_catalogue.py
+          git add catalogue.json countries/*/publishers.json packs audio/catalogue.json
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Refresh directory indexes'
+          git push origin HEAD:main

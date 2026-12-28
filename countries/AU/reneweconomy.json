@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "reneweconomy",
+  "publisher": "RenewEconomy",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://reneweconomy.com.au/feed/",
+      "outlet": "RenewEconomy",
+      "category": "Environment",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

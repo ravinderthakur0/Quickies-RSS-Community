@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "financial-express",
+  "publisher": "Financial Express",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://www.financialexpress.com/feed/",
+      "outlet": "Financial Express",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

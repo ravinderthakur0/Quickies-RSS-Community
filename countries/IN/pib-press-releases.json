@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "pib-press-releases",
+  "publisher": "PIB Press Releases",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "outlet": "PIB Press Releases",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

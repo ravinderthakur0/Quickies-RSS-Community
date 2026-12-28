@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "government-of-canada",
+  "publisher": "Government of Canada",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?sort=publishedDate&orderBy=desc&pick=100&format=atom",
+      "outlet": "Government of Canada",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

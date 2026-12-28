@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "fremantle-herald",
+  "publisher": "Fremantle Herald",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://fremantleherald.com/feed/",
+      "outlet": "Fremantle Herald",
+      "category": "Local",
+      "region": "Western Australia",
+      "city": "Fremantle",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

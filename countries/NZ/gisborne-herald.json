@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "gisborne-herald",
+  "publisher": "Gisborne Herald",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.gisborneherald.co.nz/feed/",
+      "outlet": "Gisborne Herald",
+      "category": "Local",
+      "region": "Gisborne",
+      "city": "Gisborne",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "press-and-journal",
+  "publisher": "Press and Journal",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.pressandjournal.co.uk/feed/",
+      "outlet": "Press and Journal",
+      "category": "Local",
+      "region": "Scotland",
+      "city": "Aberdeen",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

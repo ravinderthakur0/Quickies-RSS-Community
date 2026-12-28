@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "mumbrella",
+  "publisher": "Mumbrella",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://mumbrella.com.au/feed/",
+      "outlet": "Mumbrella",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

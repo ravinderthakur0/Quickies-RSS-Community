@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "the-post-wellington",
+  "publisher": "The Post Wellington",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.thepost.co.nz/nz-news/wellington/rss",
+      "outlet": "The Post Wellington",
+      "category": "Local",
+      "region": "Wellington",
+      "city": "Wellington",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "kiwiblog",
+  "publisher": "Kiwiblog",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.kiwiblog.co.nz/feed",
+      "outlet": "Kiwiblog",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

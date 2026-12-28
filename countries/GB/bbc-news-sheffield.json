@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "bbc-news-sheffield",
+  "publisher": "BBC News Sheffield",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://feeds.bbci.co.uk/news/england/sheffield/rss.xml",
+      "outlet": "BBC News Sheffield",
+      "category": "Local",
+      "region": "England",
+      "city": "Sheffield",
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

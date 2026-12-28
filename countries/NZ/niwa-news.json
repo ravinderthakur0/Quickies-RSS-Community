@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "niwa-news",
+  "publisher": "NIWA News",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://niwa.co.nz/news/rss.xml",
+      "outlet": "NIWA News",
+      "category": "Science",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -11,7 +11,9 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
     },
     {
       "url": "https://www.business-standard.com/rss/markets-106.rss",
@@ -20,7 +22,9 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
     },
     {
       "url": "https://www.business-standard.com/rss/latest.rss",
@@ -29,7 +33,9 @@
       "city": null,
       "region": null,
       "rightsStatus": "unverified",
-      "appImportAllowed": false
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
     }
   ]
 }

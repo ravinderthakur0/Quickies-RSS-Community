@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-liverpool",
+  "publisher": "The Guardian - Liverpool",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/uk-news/liverpool/rss",
+      "outlet": "The Guardian - Liverpool",
+      "category": "Local",
+      "region": "England",
+      "city": "Liverpool",
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    },
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/football/liverpool/rss",
+      "outlet": "The Guardian - Liverpool",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

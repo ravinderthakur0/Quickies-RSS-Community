@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "glam-adelaide",
+  "publisher": "Glam Adelaide",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://glamadelaide.com.au/feed/",
+      "outlet": "Glam Adelaide",
+      "category": "Local",
+      "region": "South Australia",
+      "city": "Adelaide",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

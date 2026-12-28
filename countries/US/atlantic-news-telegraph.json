@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "atlantic-news-telegraph",
+  "publisher": "Atlantic News Telegraph",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.swiowanewssource.com/search/?f=rss&t=article&c=atlantic&l=50&s=start_time&sd=desc",
+      "outlet": "Atlantic News Telegraph",
+      "category": "Local",
+      "region": "Iowa",
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

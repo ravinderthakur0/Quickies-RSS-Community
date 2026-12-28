@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "the-print-defence",
+  "publisher": "The Print Defence",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://theprint.in/category/defence/feed/",
+      "outlet": "The Print Defence",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "ministry-of-health-nz",
+  "publisher": "Ministry of Health NZ",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.health.govt.nz/news-media/rss",
+      "outlet": "Ministry of Health NZ",
+      "category": "Health",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

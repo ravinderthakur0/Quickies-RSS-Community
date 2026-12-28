@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "bbc-news-leeds",
+  "publisher": "BBC News Leeds",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://feeds.bbci.co.uk/news/england/leeds/rss.xml",
+      "outlet": "BBC News Leeds",
+      "category": "Local",
+      "region": "England",
+      "city": "Leeds",
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

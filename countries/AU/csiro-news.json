@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "csiro-news",
+  "publisher": "CSIRO News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.csiro.au/en/news/all/rss",
+      "outlet": "CSIRO News",
+      "category": "Science",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

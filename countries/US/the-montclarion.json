@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "the-montclarion",
+  "publisher": "The Montclarion",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://themontclarion.org/feed/",
+      "outlet": "The Montclarion",
+      "category": "Local",
+      "region": "New Jersey",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "toronto-star",
+  "publisher": "Toronto Star",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://www.thestar.com/search/?f=rss&t=article&bl=2827101&l=20",
+      "outlet": "Toronto Star",
+      "category": "Trending",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

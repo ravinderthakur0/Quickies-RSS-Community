@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "daily-egyptian",
+  "publisher": "Daily Egyptian",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://dailyegyptian.com/feed/",
+      "outlet": "Daily Egyptian",
+      "category": "Local",
+      "region": "Illinois",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

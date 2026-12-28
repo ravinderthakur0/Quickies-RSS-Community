@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "alice-springs-news",
+  "publisher": "Alice Springs News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://alicespringsnews.com.au/feed/",
+      "outlet": "Alice Springs News",
+      "category": "Local",
+      "region": "Northern Territory",
+      "city": "Alice Springs",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

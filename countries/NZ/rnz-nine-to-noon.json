@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "rnz-nine-to-noon",
+  "publisher": "RNZ Nine to Noon",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/rss/nine-to-noon.xml",
+      "outlet": "RNZ Nine to Noon",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

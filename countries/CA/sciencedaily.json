@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "sciencedaily",
+  "publisher": "ScienceDaily",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://www.sciencedaily.com/rss/all.xml",
+      "outlet": "ScienceDaily",
+      "category": "Science",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "global-news-world",
+  "publisher": "Global News — World",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://globalnews.ca/world/feed/",
+      "outlet": "Global News — World",
+      "category": "World",
+      "region": null,
+      "city": null,
+      "grade": null,
+      "low": false,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

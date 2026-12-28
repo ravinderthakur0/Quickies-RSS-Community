@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "citybusiness",
+  "publisher": "CityBusiness",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://neworleanscitybusiness.com/feed/",
+      "outlet": "CityBusiness",
+      "category": "Local",
+      "region": "Louisiana",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

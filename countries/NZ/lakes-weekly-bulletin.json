@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "lakes-weekly-bulletin",
+  "publisher": "Lakes Weekly Bulletin",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.lwb.co.nz/feed/",
+      "outlet": "Lakes Weekly Bulletin",
+      "category": "Local",
+      "region": "Otago",
+      "city": "Queenstown",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "open-government-portal",
+  "publisher": "Open Government Portal",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://open.canada.ca/en/rss-feeds",
+      "outlet": "Open Government Portal",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

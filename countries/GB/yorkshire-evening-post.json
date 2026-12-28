@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "yorkshire-evening-post",
+  "publisher": "Yorkshire Evening Post",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.yorkshireeveningpost.co.uk/rss",
+      "outlet": "Yorkshire Evening Post",
+      "category": "Local",
+      "region": "England",
+      "city": "Leeds",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

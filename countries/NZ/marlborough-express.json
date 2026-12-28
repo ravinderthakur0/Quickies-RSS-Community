@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "marlborough-express",
+  "publisher": "Marlborough Express",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.stuff.co.nz/marlborough-express/rss",
+      "outlet": "Marlborough Express",
+      "category": "Local",
+      "region": "Marlborough",
+      "city": "Blenheim",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

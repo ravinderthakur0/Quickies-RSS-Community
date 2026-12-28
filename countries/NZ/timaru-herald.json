@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "timaru-herald",
+  "publisher": "Timaru Herald",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.stuff.co.nz/timaru-herald/rss",
+      "outlet": "Timaru Herald",
+      "category": "Local",
+      "region": "Canterbury",
+      "city": "Timaru",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

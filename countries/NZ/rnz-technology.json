@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "rnz-technology",
+  "publisher": "RNZ Technology",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.rnz.co.nz/rss/technology.xml",
+      "outlet": "RNZ Technology",
+      "category": "Tech",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

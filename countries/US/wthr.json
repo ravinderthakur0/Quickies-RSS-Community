@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "wthr",
+  "publisher": "WTHR",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.wthr.com/feeds/syndication/rss/news/local",
+      "outlet": "WTHR",
+      "category": "Local",
+      "region": "Indiana",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

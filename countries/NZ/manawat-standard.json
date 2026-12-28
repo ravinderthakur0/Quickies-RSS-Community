@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "manawat-standard",
+  "publisher": "Manawatū Standard",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.stuff.co.nz/manawatu-standard/rss",
+      "outlet": "Manawatū Standard",
+      "category": "Local",
+      "region": "Manawatū-Whanganui",
+      "city": "Palmerston North",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

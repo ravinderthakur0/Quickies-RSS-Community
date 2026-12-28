@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "bbc-news-york",
+  "publisher": "BBC News York",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://feeds.bbci.co.uk/news/england/york/rss.xml",
+      "outlet": "BBC News York",
+      "category": "Local",
+      "region": "England",
+      "city": "York",
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

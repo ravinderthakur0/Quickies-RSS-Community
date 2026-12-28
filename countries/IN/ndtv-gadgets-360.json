@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "ndtv-gadgets-360",
+  "publisher": "NDTV Gadgets 360",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://www.gadgets360.com/rss/feeds",
+      "outlet": "NDTV Gadgets 360",
+      "category": "Tech",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

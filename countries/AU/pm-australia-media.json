@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "pm-australia-media",
+  "publisher": "PM Australia Media",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.pm.gov.au/media/feed",
+      "outlet": "PM Australia Media",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

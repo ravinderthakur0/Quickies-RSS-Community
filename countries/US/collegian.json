@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "collegian",
+  "publisher": "Collegian",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://kstatecollegian.com/feed/",
+      "outlet": "Collegian",
+      "category": "Local",
+      "region": "Kansas",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

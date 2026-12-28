@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "ntv-news",
+  "publisher": "NTV News",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://ntv.ca/feed/",
+      "outlet": "NTV News",
+      "category": "Local",
+      "region": "Newfoundland and Labrador",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

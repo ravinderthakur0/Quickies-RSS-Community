@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "the-print",
+  "publisher": "The Print",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://theprint.in/feed/",
+      "outlet": "The Print",
+      "category": "Trending",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

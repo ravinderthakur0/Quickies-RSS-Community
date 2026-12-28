@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "shepparton-news",
+  "publisher": "Shepparton News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.sheppnews.com.au/feed/",
+      "outlet": "Shepparton News",
+      "category": "Local",
+      "region": "Victoria",
+      "city": "Shepparton",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

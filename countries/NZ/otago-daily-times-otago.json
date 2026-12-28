@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "otago-daily-times-otago",
+  "publisher": "Otago Daily Times Otago",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.odt.co.nz/regions/feed",
+      "outlet": "Otago Daily Times Otago",
+      "category": "Local",
+      "region": "Otago",
+      "city": "Dunedin",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

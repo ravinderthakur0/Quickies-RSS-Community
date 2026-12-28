@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "ktvb",
+  "publisher": "KTVB",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.ktvb.com/feeds/syndication/rss/news/local",
+      "outlet": "KTVB",
+      "category": "Local",
+      "region": "Idaho",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

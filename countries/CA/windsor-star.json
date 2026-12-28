@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "windsor-star",
+  "publisher": "Windsor Star",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://windsorstar.com/feed",
+      "outlet": "Windsor Star",
+      "category": "Local",
+      "region": "Ontario",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

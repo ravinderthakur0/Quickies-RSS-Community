@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "amar-ujala",
+  "publisher": "Amar Ujala",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://www.amarujala.com/rss/chhattisgarh.xml",
+      "outlet": "Amar Ujala",
+      "category": "Local",
+      "region": "Chhattisgarh",
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    },
+    {
+      "country": "IN",
+      "url": "https://www.amarujala.com/rss/himachal-pradesh.xml",
+      "outlet": "Amar Ujala",
+      "category": "Local",
+      "region": "Himachal Pradesh",
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    },
+    {
+      "country": "IN",
+      "url": "https://www.amarujala.com/rss/jharkhand.xml",
+      "outlet": "Amar Ujala",
+      "category": "Local",
+      "region": "Jharkhand",
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    },
+    {
+      "country": "IN",
+      "url": "https://www.amarujala.com/rss/sikkim.xml",
+      "outlet": "Amar Ujala",
+      "category": "Local",
+      "region": "Sikkim",
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    },
+    {
+      "country": "IN",
+      "url": "https://www.amarujala.com/rss/tripura.xml",
+      "outlet": "Amar Ujala",
+      "category": "Local",
+      "region": "Tripura",
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    },
+    {
+      "country": "IN",
+      "url": "https://www.amarujala.com/rss/uttarakhand.xml",
+      "outlet": "Amar Ujala",
+      "category": "Local",
+      "region": "Uttarakhand",
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

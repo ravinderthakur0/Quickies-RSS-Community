@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "minnesota-reformer",
+  "publisher": "Minnesota Reformer",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://minnesotareformer.com/feed/",
+      "outlet": "Minnesota Reformer",
+      "category": "Local",
+      "region": "Minnesota",
+      "city": null,
+      "grade": null,
+      "low": false,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

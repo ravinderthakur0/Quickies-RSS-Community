@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-housing",
+  "publisher": "The Guardian Housing",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/society/housing/rss",
+      "outlet": "The Guardian Housing",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

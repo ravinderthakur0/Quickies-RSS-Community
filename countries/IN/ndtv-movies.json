@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "ndtv-movies",
+  "publisher": "NDTV Movies",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://feeds.feedburner.com/ndtvmovies-latest",
+      "outlet": "NDTV Movies",
+      "category": "Entertainment",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

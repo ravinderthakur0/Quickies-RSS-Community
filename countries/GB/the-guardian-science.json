@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-science",
+  "publisher": "The Guardian Science",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/science/rss",
+      "outlet": "The Guardian Science",
+      "category": "Science",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-london",
+  "publisher": "The Guardian - London",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/uk-news/london/rss",
+      "outlet": "The Guardian - London",
+      "category": "Local",
+      "region": "England",
+      "city": "London",
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "antlers-american",
+  "publisher": "Antlers American",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.poteaudailynews.com/search/?f=rss&t=article&c=theantlersamerican&l=50&s=start_time&sd=desc",
+      "outlet": "Antlers American",
+      "category": "Local",
+      "region": "Oklahoma",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

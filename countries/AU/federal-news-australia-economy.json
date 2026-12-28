@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "federal-news-australia-economy",
+  "publisher": "Federal News Australia - Economy",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://federalnews.com.au/category/economy/feed/",
+      "outlet": "Federal News Australia - Economy",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

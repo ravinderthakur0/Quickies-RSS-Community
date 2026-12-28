@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "manitoba-government-news",
+  "publisher": "Manitoba Government News",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://news.gov.mb.ca/news/index.rss",
+      "outlet": "Manitoba Government News",
+      "category": "Local",
+      "region": "Manitoba",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

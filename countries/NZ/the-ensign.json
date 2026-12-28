@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "the-ensign",
+  "publisher": "The Ensign",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.theensign.co.nz/feed/",
+      "outlet": "The Ensign",
+      "category": "Local",
+      "region": "Southland",
+      "city": "Gore",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

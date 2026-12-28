@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "toowoomba-chronicle",
+  "publisher": "Toowoomba Chronicle",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.thechronicle.com.au/rss",
+      "outlet": "Toowoomba Chronicle",
+      "category": "Local",
+      "region": "Queensland",
+      "city": "Toowoomba",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

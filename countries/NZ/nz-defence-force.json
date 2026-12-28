@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "nz-defence-force",
+  "publisher": "NZ Defence Force",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.nzdf.mil.nz/rss/",
+      "outlet": "NZ Defence Force",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

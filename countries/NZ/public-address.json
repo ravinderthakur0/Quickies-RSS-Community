@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "public-address",
+  "publisher": "Public Address",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://publicaddress.net/feed/",
+      "outlet": "Public Address",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

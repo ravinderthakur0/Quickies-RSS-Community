@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-immigration",
+  "publisher": "The Guardian Immigration",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/uk/immigration/rss",
+      "outlet": "The Guardian Immigration",
+      "category": "Immigration",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

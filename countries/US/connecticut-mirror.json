@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "connecticut-mirror",
+  "publisher": "Connecticut Mirror",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://ctmirror.org/feed/",
+      "outlet": "Connecticut Mirror",
+      "category": "Local",
+      "region": "Connecticut",
+      "city": null,
+      "grade": null,
+      "low": false,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

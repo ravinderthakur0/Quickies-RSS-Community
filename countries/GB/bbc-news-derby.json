@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "bbc-news-derby",
+  "publisher": "BBC News Derby",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://feeds.bbci.co.uk/news/england/derby/rss.xml",
+      "outlet": "BBC News Derby",
+      "category": "Local",
+      "region": "England",
+      "city": "Derby",
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

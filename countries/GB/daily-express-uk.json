@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "daily-express-uk",
+  "publisher": "Daily Express UK",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://feeds.feedburner.com/daily-express-uk-news",
+      "outlet": "Daily Express UK",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

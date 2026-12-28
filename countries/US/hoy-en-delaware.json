@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "hoy-en-delaware",
+  "publisher": "Hoy En Delaware",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://hoyendelaware.com/feed/",
+      "outlet": "Hoy En Delaware",
+      "category": "Local",
+      "region": "Delaware",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

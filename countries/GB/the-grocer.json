@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-grocer",
+  "publisher": "The Grocer",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.thegrocer.co.uk/XmlServers/navsectionRSS.aspx?navsectioncode=224",
+      "outlet": "The Grocer",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

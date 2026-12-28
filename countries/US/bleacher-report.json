@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "bleacher-report",
+  "publisher": "Bleacher Report",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://bleacherreport.com/articles/feed",
+      "outlet": "Bleacher Report",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

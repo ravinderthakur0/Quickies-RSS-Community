@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "cdc-media-releases",
+  "publisher": "CDC Media Releases",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://tools.cdc.gov/podcasts/feed.asp?feedid=183",
+      "outlet": "CDC Media Releases",
+      "category": "Health",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

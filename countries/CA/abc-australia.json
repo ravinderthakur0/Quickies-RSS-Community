@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "abc-australia",
+  "publisher": "ABC Australia",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://www.abc.net.au/news/feed/45910/rss.xml",
+      "outlet": "ABC Australia",
+      "category": "World",
+      "region": null,
+      "city": null,
+      "grade": null,
+      "low": false,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

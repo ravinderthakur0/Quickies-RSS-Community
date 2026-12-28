@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "andaman-sheekha",
+  "publisher": "Andaman Sheekha",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://andamansheekha.com/feed/",
+      "outlet": "Andaman Sheekha",
+      "category": "Local",
+      "region": "Andaman and Nicobar Islands",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

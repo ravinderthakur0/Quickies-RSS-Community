@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "firstpost-india",
+  "publisher": "Firstpost India",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://www.firstpost.com/commonfeeds/v1/mfp/rss/india.xml",
+      "outlet": "Firstpost India",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

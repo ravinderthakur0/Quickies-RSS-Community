@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "sunlive",
+  "publisher": "SunLive",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.sunlive.co.nz/rss/",
+      "outlet": "SunLive",
+      "category": "Local",
+      "region": "Bay of Plenty",
+      "city": "Tauranga",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

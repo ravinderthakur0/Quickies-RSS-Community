@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "hindustan-times-politics",
+  "publisher": "Hindustan Times Politics",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://www.hindustantimes.com/feeds/rss/politics/rssfeed.xml",
+      "outlet": "Hindustan Times Politics",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-business",
+  "publisher": "The Guardian Business",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/uk/business/rss",
+      "outlet": "The Guardian Business",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

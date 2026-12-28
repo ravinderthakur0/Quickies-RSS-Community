@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "hawke-s-bay-app",
+  "publisher": "Hawke's Bay App",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://hawkesbayapp.nz/feed/",
+      "outlet": "Hawke's Bay App",
+      "category": "Local",
+      "region": "Hawke's Bay",
+      "city": "Napier",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

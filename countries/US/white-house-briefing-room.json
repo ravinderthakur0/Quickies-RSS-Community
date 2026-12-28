@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "white-house-briefing-room",
+  "publisher": "White House Briefing Room",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.whitehouse.gov/feed/",
+      "outlet": "White House Briefing Room",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

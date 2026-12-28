@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "inside-climate-news",
+  "publisher": "Inside Climate News",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://insideclimatenews.org/feed/",
+      "outlet": "Inside Climate News",
+      "category": "Environment",
+      "region": null,
+      "city": null,
+      "grade": null,
+      "low": false,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

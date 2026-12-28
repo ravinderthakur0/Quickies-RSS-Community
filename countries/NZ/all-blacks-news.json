@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "all-blacks-news",
+  "publisher": "All Blacks News",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.allblacks.com/rss/",
+      "outlet": "All Blacks News",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

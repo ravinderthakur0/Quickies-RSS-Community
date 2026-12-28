@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "ashburton-guardian",
+  "publisher": "Ashburton Guardian",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.ashburtonguardian.co.nz/feed/",
+      "outlet": "Ashburton Guardian",
+      "category": "Local",
+      "region": "Canterbury",
+      "city": "Ashburton",
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

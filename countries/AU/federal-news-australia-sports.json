@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "federal-news-australia-sports",
+  "publisher": "Federal News Australia - Sports",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://federalnews.com.au/category/sports/feed/",
+      "outlet": "Federal News Australia - Sports",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

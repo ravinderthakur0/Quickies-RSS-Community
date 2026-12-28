@@ -8,12 +8,12 @@ A public, community-maintained directory of RSS **links**, organized by country 
 
 | Country | Publisher groups | Feed links |
 | --- | ---: | ---: |
-| [Canada](countries/CA) | 19 | 84 |
-| [USA](countries/US) | 236 | 253 |
-| [India](countries/IN) | 30 | 233 |
-| [United Kingdom](countries/GB) | 43 | 93 |
-| [Australia](countries/AU) | 33 | 72 |
-| [New Zealand](countries/NZ) | 26 | 38 |
+| [Canada](countries/CA) | 59 | 130 |
+| [USA](countries/US) | 322 | 339 |
+| [India](countries/IN) | 73 | 281 |
+| [United Kingdom](countries/GB) | 115 | 166 |
+| [Australia](countries/AU) | 141 | 180 |
+| [New Zealand](countries/NZ) | 141 | 153 |
 
 ## App integration
 
@@ -39,14 +39,14 @@ You may choose not to follow any publisher. If any listing is incorrect, unwante
 
 ## Audio and catalogue maintenance
 
-Choose a type to browse additional links. Counts below include eligible entries from the base catalogue and the matching pack. These are directory entries, not claims of licensing or continuous availability.
+Choose a type to browse additional links. Counts below include eligible entries from the base catalogue, matching pack and numbered pages. These are directory entries, not claims of licensing or continuous availability.
 
 | Directory | Available links |
 | --- | ---: |
-| [Radio](audio/radio.json) | 966 |
-| [News Briefs](audio/brief.json) | 1287 |
-| [Podcasts](audio/podcast.json) | 1444 |
+| [Radio](audio/radio.json) | 38,313 |
+| [News Briefs](audio/brief.json) | 1,298 |
+| [Podcasts](audio/podcast.json) | 47,657 |
 
-The [worldwide archive](review/audio-worldwide/README.md) preserves 120,308 historical rows. Only the published subset has passed the app directory checks. A missing URL, failed request or unreviewed entry stays outside the picker.
+The [worldwide archive](review/audio-worldwide/README.md) preserves 120,308 historical rows. The expanded directory includes structurally screened HTTPS candidates with untested availability. Private, withheld and restricted entries stay outside the picker. Public listing conveys no licence. See the [audio page index](audio/catalogue.json) for all additional pages.
 
 [Global audio directory](audio/catalogue.json) · [Schema and index refresh instructions](SCHEMA.md). Only public endpoints without known restrictions are offered for user import. The separate review files retain recovered metadata and are never loaded by the app.

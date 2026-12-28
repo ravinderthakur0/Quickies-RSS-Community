@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "deccan-herald-bengaluru",
+  "publisher": "Deccan Herald Bengaluru",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://www.deccanherald.com/rss/bengaluru.rss",
+      "outlet": "Deccan Herald Bengaluru",
+      "category": "Local",
+      "region": "Karnataka",
+      "city": "Bengaluru",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

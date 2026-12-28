@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "nitv-news",
+  "publisher": "NITV News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.sbs.com.au/nitv/feed",
+      "outlet": "NITV News",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

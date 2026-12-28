@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "federal-news-australia-legal",
+  "publisher": "Federal News Australia - Legal",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://federalnews.com.au/category/legal/feed/",
+      "outlet": "Federal News Australia - Legal",
+      "category": "Crime",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

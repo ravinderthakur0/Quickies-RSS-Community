@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "uscis-news-releases",
+  "publisher": "USCIS News Releases",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.uscis.gov/news/news-releases/rss.xml",
+      "outlet": "USCIS News Releases",
+      "category": "Immigration",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

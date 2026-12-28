@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "hutt-city-council-news",
+  "publisher": "Hutt City Council News",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.huttcity.govt.nz/news/rss",
+      "outlet": "Hutt City Council News",
+      "category": "Local",
+      "region": "Wellington",
+      "city": "Lower Hutt",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "metronz",
+  "publisher": "Metronz",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.metromag.co.nz/feed",
+      "outlet": "Metronz",
+      "category": "Lifestyle",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

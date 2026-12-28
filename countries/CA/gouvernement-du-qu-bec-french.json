@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "gouvernement-du-qu-bec-french",
+  "publisher": "Gouvernement du Québec (French)",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://www.quebec.ca/fil-de-presse.rss",
+      "outlet": "Gouvernement du Québec (French)",
+      "category": "Local",
+      "region": "Quebec",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

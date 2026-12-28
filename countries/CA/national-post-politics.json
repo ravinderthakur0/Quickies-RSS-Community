@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "national-post-politics",
+  "publisher": "National Post Politics",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://nationalpost.com/category/news/canadian-politics/feed.xml",
+      "outlet": "National Post Politics",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

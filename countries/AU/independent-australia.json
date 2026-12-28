@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "independent-australia",
+  "publisher": "Independent Australia",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://independentaustralia.net/rss",
+      "outlet": "Independent Australia",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

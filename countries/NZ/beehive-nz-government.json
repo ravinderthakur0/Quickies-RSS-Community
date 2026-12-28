@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "beehive-nz-government",
+  "publisher": "Beehive NZ Government",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.beehive.govt.nz/rss.xml",
+      "outlet": "Beehive NZ Government",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

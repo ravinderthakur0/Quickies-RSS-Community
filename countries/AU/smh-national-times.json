@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "smh-national-times",
+  "publisher": "SMH National Times",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.smh.com.au/rss/opinion.xml",
+      "outlet": "SMH National Times",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

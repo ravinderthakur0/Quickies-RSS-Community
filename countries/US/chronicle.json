@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "chronicle",
+  "publisher": "Chronicle",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://wschronicle.com/feed/",
+      "outlet": "Chronicle",
+      "category": "Local",
+      "region": "North Carolina",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

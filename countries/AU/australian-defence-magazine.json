@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "australian-defence-magazine",
+  "publisher": "Australian Defence Magazine",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.australiandefence.com.au/rss",
+      "outlet": "Australian Defence Magazine",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

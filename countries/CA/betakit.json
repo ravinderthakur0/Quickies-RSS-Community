@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "betakit",
+  "publisher": "BetaKit",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://betakit.com/feed/",
+      "outlet": "BetaKit",
+      "category": "Tech",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

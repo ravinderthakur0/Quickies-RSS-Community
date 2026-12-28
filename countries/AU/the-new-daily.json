@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "the-new-daily",
+  "publisher": "The New Daily",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.thenewdaily.com.au/feed",
+      "outlet": "The New Daily",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

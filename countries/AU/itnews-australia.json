@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "itnews-australia",
+  "publisher": "ITnews Australia",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.itnews.com.au/RSS/rss.ashx",
+      "outlet": "ITnews Australia",
+      "category": "Tech",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

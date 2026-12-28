@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-politics",
+  "publisher": "The Guardian Politics",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/politics/rss",
+      "outlet": "The Guardian Politics",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

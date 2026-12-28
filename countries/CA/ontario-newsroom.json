@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "ontario-newsroom",
+  "publisher": "Ontario Newsroom",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://news.ontario.ca/newsroom/en/rss/allnews.rss",
+      "outlet": "Ontario Newsroom",
+      "category": "Local",
+      "region": "Ontario",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

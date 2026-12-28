@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "wellington-city-council",
+  "publisher": "Wellington City Council",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://wellington.govt.nz/news-and-events/news-and-information/our-wellington/rss",
+      "outlet": "Wellington City Council",
+      "category": "Local",
+      "region": "Wellington",
+      "city": "Wellington",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

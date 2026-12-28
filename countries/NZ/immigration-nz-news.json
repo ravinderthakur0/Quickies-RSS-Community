@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "immigration-nz-news",
+  "publisher": "Immigration NZ News",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.immigration.govt.nz/about-us/media-centre/news-notifications/rss.xml",
+      "outlet": "Immigration NZ News",
+      "category": "Immigration",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

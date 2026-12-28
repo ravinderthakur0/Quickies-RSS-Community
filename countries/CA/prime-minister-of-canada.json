@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "prime-minister-of-canada",
+  "publisher": "Prime Minister of Canada",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://www.pm.gc.ca/en/rss.xml",
+      "outlet": "Prime Minister of Canada",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "the-coast-halifax",
+  "publisher": "The Coast Halifax",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://www.thecoast.ca/halifax/Rss.xml",
+      "outlet": "The Coast Halifax",
+      "category": "Local",
+      "region": "Nova Scotia",
+      "city": "Halifax",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "gold-coast-bulletin",
+  "publisher": "Gold Coast Bulletin",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.goldcoastbulletin.com.au/rss",
+      "outlet": "Gold Coast Bulletin",
+      "category": "Local",
+      "region": "Queensland",
+      "city": "Gold Coast",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "housing-com-news",
+  "publisher": "Housing.com News",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://housing.com/news/feed/",
+      "outlet": "Housing.com News",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "global-news-saskatoon",
+  "publisher": "Global News — Saskatoon",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://globalnews.ca/saskatoon/feed/",
+      "outlet": "Global News — Saskatoon",
+      "category": "Local",
+      "region": "Saskatchewan",
+      "city": null,
+      "grade": null,
+      "low": false,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

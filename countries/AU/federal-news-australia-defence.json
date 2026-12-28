@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "federal-news-australia-defence",
+  "publisher": "Federal News Australia - Defence",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://federalnews.com.au/category/defence/feed/",
+      "outlet": "Federal News Australia - Defence",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

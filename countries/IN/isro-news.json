@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "isro-news",
+  "publisher": "ISRO News",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://www.isro.gov.in/media_isro/rss.xml",
+      "outlet": "ISRO News",
+      "category": "Science",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

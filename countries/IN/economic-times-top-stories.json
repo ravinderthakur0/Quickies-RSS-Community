@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "economic-times-top-stories",
+  "publisher": "Economic Times Top Stories",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms",
+      "outlet": "Economic Times Top Stories",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

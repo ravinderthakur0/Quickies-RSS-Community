@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "ndtv-latest",
+  "publisher": "NDTV Latest",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://feeds.feedburner.com/ndtvnews-latest",
+      "outlet": "NDTV Latest",
+      "category": "Trending",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

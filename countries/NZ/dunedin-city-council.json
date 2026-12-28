@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "dunedin-city-council",
+  "publisher": "Dunedin City Council",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.dunedin.govt.nz/news-and-events/news/rss",
+      "outlet": "Dunedin City Council",
+      "category": "Local",
+      "region": "Otago",
+      "city": "Dunedin",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

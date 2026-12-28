@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-economics",
+  "publisher": "The Guardian - Economics",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/business/economics/rss",
+      "outlet": "The Guardian - Economics",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

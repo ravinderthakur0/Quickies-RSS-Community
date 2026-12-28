@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "computer-weekly",
+  "publisher": "Computer Weekly",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.computerweekly.com/rss/All-Computer-Weekly-content.xml",
+      "outlet": "Computer Weekly",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

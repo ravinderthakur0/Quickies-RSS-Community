@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-telegraph-business",
+  "publisher": "The Telegraph Business",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.telegraph.co.uk/business/rss.xml",
+      "outlet": "The Telegraph Business",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

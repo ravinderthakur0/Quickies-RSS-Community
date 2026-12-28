@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "better-dwelling",
+  "publisher": "Better Dwelling",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://betterdwelling.com/feed/",
+      "outlet": "Better Dwelling",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

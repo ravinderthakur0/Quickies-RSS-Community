@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "the-platform-nz",
+  "publisher": "The Platform NZ",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://theplatform.kiwi/rss",
+      "outlet": "The Platform NZ",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

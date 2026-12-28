@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "townsville-bulletin",
+  "publisher": "Townsville Bulletin",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.townsvillebulletin.com.au/rss",
+      "outlet": "Townsville Bulletin",
+      "category": "Local",
+      "region": "Queensland",
+      "city": "Townsville",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-sport",
+  "publisher": "The Guardian Sport",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/uk/sport/rss",
+      "outlet": "The Guardian Sport",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

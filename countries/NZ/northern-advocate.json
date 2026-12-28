@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "northern-advocate",
+  "publisher": "Northern Advocate",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/northern-advocate/?outputType=xml",
+      "outlet": "Northern Advocate",
+      "category": "Local",
+      "region": "Northland",
+      "city": "Whangārei",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

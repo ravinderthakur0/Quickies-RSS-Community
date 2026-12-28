@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-telegraph",
+  "publisher": "The Telegraph",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.telegraph.co.uk/rss.xml",
+      "outlet": "The Telegraph",
+      "category": "Trending",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

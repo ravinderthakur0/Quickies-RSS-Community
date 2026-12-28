@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "reuters-us",
+  "publisher": "Reuters US",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.reutersagency.com/feed/?best-topics=business-finance&post_type=best",
+      "outlet": "Reuters US",
+      "category": "Trending",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

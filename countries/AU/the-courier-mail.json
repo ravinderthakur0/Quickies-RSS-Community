@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "the-courier-mail",
+  "publisher": "The Courier-Mail",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.couriermail.com.au/news/queensland/rss",
+      "outlet": "The Courier-Mail",
+      "category": "Local",
+      "region": "Queensland",
+      "city": "Brisbane",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

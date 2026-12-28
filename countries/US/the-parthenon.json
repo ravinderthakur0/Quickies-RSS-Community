@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "the-parthenon",
+  "publisher": "The Parthenon",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://marshallparthenon.com/feed/",
+      "outlet": "The Parthenon",
+      "category": "Local",
+      "region": "West Virginia",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "ourauckland-council",
+  "publisher": "OurAuckland Council",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://ourauckland.aucklandcouncil.govt.nz/rss/",
+      "outlet": "OurAuckland Council",
+      "category": "Local",
+      "region": "Auckland",
+      "city": "Auckland",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

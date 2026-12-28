@@ -4,43 +4,43 @@
     {
       "code": "CA",
       "name": "Canada",
-      "publisherCount": 19,
-      "feedCount": 84,
+      "publisherCount": 59,
+      "feedCount": 130,
       "file": "countries/CA/publishers.json"
     },
     {
       "code": "US",
       "name": "USA",
-      "publisherCount": 236,
-      "feedCount": 253,
+      "publisherCount": 322,
+      "feedCount": 339,
       "file": "countries/US/publishers.json"
     },
     {
       "code": "IN",
       "name": "India",
-      "publisherCount": 30,
-      "feedCount": 233,
+      "publisherCount": 73,
+      "feedCount": 281,
       "file": "countries/IN/publishers.json"
     },
     {
       "code": "GB",
       "name": "United Kingdom",
-      "publisherCount": 43,
-      "feedCount": 93,
+      "publisherCount": 115,
+      "feedCount": 166,
       "file": "countries/GB/publishers.json"
     },
     {
       "code": "AU",
       "name": "Australia",
-      "publisherCount": 33,
-      "feedCount": 72,
+      "publisherCount": 141,
+      "feedCount": 180,
       "file": "countries/AU/publishers.json"
     },
     {
       "code": "NZ",
       "name": "New Zealand",
-      "publisherCount": 26,
-      "feedCount": 38,
+      "publisherCount": 141,
+      "feedCount": 153,
       "file": "countries/NZ/publishers.json"
     }
   ]

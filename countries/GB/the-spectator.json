@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-spectator",
+  "publisher": "The Spectator",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.spectator.co.uk/feed/",
+      "outlet": "The Spectator",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

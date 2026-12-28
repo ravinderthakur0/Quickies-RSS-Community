@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "canberra-weekly",
+  "publisher": "Canberra Weekly",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://canberraweekly.com.au/feed/",
+      "outlet": "Canberra Weekly",
+      "category": "Local",
+      "region": "Australian Capital Territory",
+      "city": "Canberra",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

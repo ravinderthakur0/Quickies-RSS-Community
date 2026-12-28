@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "whanganui-chronicle",
+  "publisher": "Whanganui Chronicle",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/whanganui-chronicle/?outputType=xml",
+      "outlet": "Whanganui Chronicle",
+      "category": "Local",
+      "region": "Manawatū-Whanganui",
+      "city": "Whanganui",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

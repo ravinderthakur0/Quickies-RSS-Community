@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "area-wide-news",
+  "publisher": "Area Wide News",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.areawidenews.com/feed/",
+      "outlet": "Area Wide News",
+      "category": "Local",
+      "region": "Arkansas",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-artificialintelligenceai",
+  "publisher": "The Guardian - Artificialintelligenceai",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+      "outlet": "The Guardian - Artificialintelligenceai",
+      "category": "Tech",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

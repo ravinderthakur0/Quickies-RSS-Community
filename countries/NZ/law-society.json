@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "law-society",
+  "publisher": "Law Society",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.lawsociety.org.nz/rss/",
+      "outlet": "Law Society",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

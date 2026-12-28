@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "federal-news-australia-tax",
+  "publisher": "Federal News Australia - Tax",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://federalnews.com.au/category/tax/feed/",
+      "outlet": "Federal News Australia - Tax",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

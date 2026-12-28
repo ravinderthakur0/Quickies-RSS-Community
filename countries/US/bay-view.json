@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "bay-view",
+  "publisher": "Bay View",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://sfbayview.com/feed/",
+      "outlet": "Bay View",
+      "category": "Local",
+      "region": "California",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

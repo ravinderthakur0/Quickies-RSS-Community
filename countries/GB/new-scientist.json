@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "new-scientist",
+  "publisher": "New Scientist",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.newscientist.com/feed/home/",
+      "outlet": "New Scientist",
+      "category": "Science",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

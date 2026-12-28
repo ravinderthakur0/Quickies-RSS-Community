@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "immigration-refugees-and-citizenship-canada-ircc",
+  "publisher": "Immigration, Refugees and Citizenship Canada (IRCC)",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofcitizenshipandimmigration&sort=publishedDate&orderBy=desc&pick=50&format=atom",
+      "outlet": "Immigration, Refugees and Citizenship Canada (IRCC)",
+      "category": "Immigration",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

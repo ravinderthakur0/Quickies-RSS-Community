@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "times-of-india-latest",
+  "publisher": "Times of India Latest",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://timesofindia.indiatimes.com/rssfeedmostrecent.cms",
+      "outlet": "Times of India Latest",
+      "category": "Trending",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

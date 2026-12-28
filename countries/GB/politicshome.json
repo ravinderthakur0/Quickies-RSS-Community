@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "politicshome",
+  "publisher": "PoliticsHome",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.politicshome.com/rss",
+      "outlet": "PoliticsHome",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

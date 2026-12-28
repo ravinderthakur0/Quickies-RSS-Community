@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "edmonton-journal",
+  "publisher": "Edmonton Journal",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://edmontonjournal.com/feed",
+      "outlet": "Edmonton Journal",
+      "category": "Local",
+      "region": "Alberta",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

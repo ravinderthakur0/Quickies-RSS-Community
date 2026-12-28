@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "guido-fawkes",
+  "publisher": "Guido Fawkes",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://order-order.com/feed/",
+      "outlet": "Guido Fawkes",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

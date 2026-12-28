@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "greater-auckland",
+  "publisher": "Greater Auckland",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.greaterauckland.org.nz/feed/",
+      "outlet": "Greater Auckland",
+      "category": "Local",
+      "region": "Auckland",
+      "city": "Auckland",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

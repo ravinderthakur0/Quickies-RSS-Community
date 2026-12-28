@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "wall-street-journal-markets",
+  "publisher": "Wall Street Journal Markets",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+      "outlet": "Wall Street Journal Markets",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

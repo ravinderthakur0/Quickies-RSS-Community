@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "canarsie-courier",
+  "publisher": "Canarsie Courier",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://canarsiecourier.com/feed/",
+      "outlet": "Canarsie Courier",
+      "category": "Local",
+      "region": "New York",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

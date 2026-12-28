@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "nbc-sports",
+  "publisher": "NBC Sports",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.nbcsports.com/rss",
+      "outlet": "NBC Sports",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

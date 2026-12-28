@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "wa-government-news",
+  "publisher": "WA Government News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.wa.gov.au/rss.xml",
+      "outlet": "WA Government News",
+      "category": "Local",
+      "region": "Western Australia",
+      "city": "Perth",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

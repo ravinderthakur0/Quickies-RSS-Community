@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "undertheradar-nz",
+  "publisher": "UnderTheRadar NZ",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.undertheradar.co.nz/rss/news/",
+      "outlet": "UnderTheRadar NZ",
+      "category": "Entertainment",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

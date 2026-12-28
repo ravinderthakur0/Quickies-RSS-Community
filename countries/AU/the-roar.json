@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "the-roar",
+  "publisher": "The Roar",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.theroar.com.au/feed/",
+      "outlet": "The Roar",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

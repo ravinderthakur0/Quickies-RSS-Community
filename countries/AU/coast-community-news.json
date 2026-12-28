@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "coast-community-news",
+  "publisher": "Coast Community News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://coastcommunitynews.com.au/feed/",
+      "outlet": "Coast Community News",
+      "category": "Local",
+      "region": "New South Wales",
+      "city": "Central Coast",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

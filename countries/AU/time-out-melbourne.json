@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "time-out-melbourne",
+  "publisher": "Time Out Melbourne",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.timeout.com/melbourne/rss",
+      "outlet": "Time Out Melbourne",
+      "category": "Local",
+      "region": "Victoria",
+      "city": "Melbourne",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

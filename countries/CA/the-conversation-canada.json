@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "the-conversation-canada",
+  "publisher": "The Conversation Canada",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://theconversation.com/ca/articles.atom",
+      "outlet": "The Conversation Canada",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": null,
+      "low": false,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

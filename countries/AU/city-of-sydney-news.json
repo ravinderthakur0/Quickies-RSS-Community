@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "city-of-sydney-news",
+  "publisher": "City of Sydney News",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://news.cityofsydney.nsw.gov.au/rss",
+      "outlet": "City of Sydney News",
+      "category": "Local",
+      "region": "New South Wales",
+      "city": "Sydney",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

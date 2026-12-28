@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-chelsea",
+  "publisher": "The Guardian - Chelsea",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/football/chelsea/rss",
+      "outlet": "The Guardian - Chelsea",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

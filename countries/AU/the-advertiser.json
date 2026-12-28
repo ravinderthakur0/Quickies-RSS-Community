@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "the-advertiser",
+  "publisher": "The Advertiser",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.adelaidenow.com.au/news/south-australia/rss",
+      "outlet": "The Advertiser",
+      "category": "Local",
+      "region": "South Australia",
+      "city": "Adelaide",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

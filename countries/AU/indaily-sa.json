@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "AU",
+  "id": "indaily-sa",
+  "publisher": "InDaily SA",
+  "feeds": [
+    {
+      "country": "AU",
+      "url": "https://www.indaily.com.au/feed/",
+      "outlet": "InDaily SA",
+      "category": "Local",
+      "region": "South Australia",
+      "city": "Adelaide",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

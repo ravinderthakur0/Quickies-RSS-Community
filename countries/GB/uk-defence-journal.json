@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "uk-defence-journal",
+  "publisher": "UK Defence Journal",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://ukdefencejournal.org.uk/feed/",
+      "outlet": "UK Defence Journal",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

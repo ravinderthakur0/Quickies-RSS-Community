@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "sportsnet",
+  "publisher": "Sportsnet",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://www.sportsnet.ca/feed/",
+      "outlet": "Sportsnet",
+      "category": "Sports",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

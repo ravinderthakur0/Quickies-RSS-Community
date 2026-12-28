@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "saskatchewan-news-feed",
+  "publisher": "Saskatchewan News Feed",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://www.saskatchewan.ca/Feeds/NewsFeed.ashx",
+      "outlet": "Saskatchewan News Feed",
+      "category": "Local",
+      "region": "Saskatchewan",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

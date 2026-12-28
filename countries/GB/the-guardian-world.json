@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-world",
+  "publisher": "The Guardian World",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/world/rss",
+      "outlet": "The Guardian World",
+      "category": "World",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

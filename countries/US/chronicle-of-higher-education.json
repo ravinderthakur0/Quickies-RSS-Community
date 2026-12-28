@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "chronicle-of-higher-education",
+  "publisher": "Chronicle of Higher Education",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.chronicle.com/section/news/feed",
+      "outlet": "Chronicle of Higher Education",
+      "category": "Education",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

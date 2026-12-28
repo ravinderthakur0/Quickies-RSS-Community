@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "mongabay-india",
+  "publisher": "Mongabay India",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://india.mongabay.com/feed/",
+      "outlet": "Mongabay India",
+      "category": "Environment",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

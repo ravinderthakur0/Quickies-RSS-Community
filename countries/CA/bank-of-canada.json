@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "bank-of-canada",
+  "publisher": "Bank of Canada",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+      "outlet": "Bank of Canada",
+      "category": "Business",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

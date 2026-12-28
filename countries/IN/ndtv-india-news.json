@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "IN",
+  "id": "ndtv-india-news",
+  "publisher": "NDTV India News",
+  "feeds": [
+    {
+      "country": "IN",
+      "url": "https://feeds.feedburner.com/ndtvnews-india-news",
+      "outlet": "NDTV India News",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

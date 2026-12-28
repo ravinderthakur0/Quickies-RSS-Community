@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "techday-nz",
+  "publisher": "TechDay NZ",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://techday.co.nz/feed/",
+      "outlet": "TechDay NZ",
+      "category": "Tech",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

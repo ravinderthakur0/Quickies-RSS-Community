@@ -45,14 +45,28 @@ def update(country):
     index = read(path)
     total = 0
     seen = set()
-    for publisher in index["publishers"]:
-        pack = read(ROOT / publisher["file"])
+    folder = path.parent
+    existing = {p["id"]: p for p in index["publishers"]}
+    index["publishers"] = []
+    grouped = {}
+    for file in sorted(folder.glob("*.json")):
+        if file == path:
+            continue
+        pack = read(file)
+        code = file.stem
+        assert re.fullmatch(r"[a-zA-Z0-9_-]{1,120}", code)
+        publisher = existing.get(code, {})
+        publisher.update(id=code, name=pack["publisher"], file=file.relative_to(ROOT).as_posix())
+        index["publishers"].append(publisher)
+
         assert pack["country"] == country["code"] and pack["id"] == publisher["id"]
         assert pack["publisher"] == publisher["name"]
         coverage = {}
         choices = []
         links = {}
         enabled = all(map(unrestricted, (country, index, publisher, pack)))
+        if enabled:
+            grouped[code] = pack
         for feed in pack["feeds"]:
             region = feed.get("region") or ""
             city = feed.get("city") or ""
@@ -74,8 +88,18 @@ def update(country):
         total += publisher["feedCount"]
     country["feedCount"] = total
     country["publisherCount"] = len(index["publishers"])
-    write(path, index)
+    bulk = ROOT / "packs" / (country["code"] + ".json")
+    bulk.parent.mkdir(exist_ok=True)
+    compact(bulk, dict(schemaVersion=1, country=country["code"], publishers=grouped))
+    assert bulk.stat().st_size < 512 * 1024
+    index["bundle"] = sha256(bulk.read_bytes()).hexdigest()
+    compact(path, index)
+    print(country["code"], len(seen))
     assert path.stat().st_size <= 128 * 1024
+
+
+def compact(path, value):
+    path.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
@@ -87,12 +111,24 @@ if __name__ == "__main__":
     assert audio.stat().st_size <= 512 * 1024
     base = read(audio)
     seen = set()
+    base["pages"] = {}
+    for kind in ("radio", "brief", "podcast"):
+        pages = {}
+        for page in sorted((ROOT / "audio" / kind).glob("*.json")):
+            assert re.fullmatch(r"[0-9]{3}", page.stem)
+            assert page.stat().st_size <= 768 * 1024
+            pages[page.stem] = sha256(page.read_bytes()).hexdigest()
+        base["pages"][kind] = pages
+    from collections import Counter
+    totals = Counter()
     for name, doc in [("base", base), *[
         (kind, read(ROOT / ("audio/" + kind + ".json")))
         for kind in ("radio", "brief", "podcast") if kind in base.get("packs", {})
-    ]]:
+    ], *[(kind, read(page)) for kind in base["pages"]
+         for page in sorted((ROOT / "audio" / kind).glob("*.json"))]]:
         assert doc["schemaVersion"] == 1
         if name != "base":
+            assert doc["kind"] == name and len(doc["sources"]) <= 3000
             path = "audio/" + name + ".json"
             assert base["packs"][name] == path
             assert (ROOT / path).stat().st_size <= 512 * 1024
@@ -103,5 +139,10 @@ if __name__ == "__main__":
             seen.add(key)
             if row.get("appImportAllowed") is True:
                 assert allowed(row), "Recheck audio access and restrictions"
+                totals[row["kind"]] += 1
                 if row.get("artwork"):
                     assert allowed({**row, "url": row["artwork"]}), "Unsafe artwork URL"
+
+    compact(audio, base)
+    assert audio.stat().st_size < 512 * 1024
+    print(totals)

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "the-bfd",
+  "publisher": "The BFD",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://thebfd.co.nz/feed/",
+      "outlet": "The BFD",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

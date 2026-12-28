@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "CA",
+  "id": "toronto-sun",
+  "publisher": "Toronto Sun",
+  "feeds": [
+    {
+      "country": "CA",
+      "url": "https://torontosun.com/feed",
+      "outlet": "Toronto Sun",
+      "category": "Trending",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

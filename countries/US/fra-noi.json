@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "fra-noi",
+  "publisher": "Fra Noi",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://franoi.com/feed/",
+      "outlet": "Fra Noi",
+      "category": "Local",
+      "region": "Illinois",
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

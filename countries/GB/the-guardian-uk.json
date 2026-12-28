@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "the-guardian-uk",
+  "publisher": "The Guardian UK",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.theguardian.com/uk/rss",
+      "outlet": "The Guardian UK",
+      "category": "Trending",
+      "region": null,
+      "city": null,
+      "grade": "A",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

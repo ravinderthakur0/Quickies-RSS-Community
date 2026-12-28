@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "NZ",
+  "id": "taup-t-rangi-news",
+  "publisher": "Taupō & Tūrangi News",
+  "feeds": [
+    {
+      "country": "NZ",
+      "url": "https://www.stuff.co.nz/waikato-times/rss",
+      "outlet": "Taupō & Tūrangi News",
+      "category": "Local",
+      "region": "Waikato",
+      "city": "Taupō",
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

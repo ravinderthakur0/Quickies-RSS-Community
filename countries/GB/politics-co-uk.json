@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "GB",
+  "id": "politics-co-uk",
+  "publisher": "Politics.co.uk",
+  "feeds": [
+    {
+      "country": "GB",
+      "url": "https://www.politics.co.uk/feed/",
+      "outlet": "Politics.co.uk",
+      "category": "Politics",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}

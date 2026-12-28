@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "country": "US",
+  "id": "the-marshall-project",
+  "publisher": "The Marshall Project",
+  "feeds": [
+    {
+      "country": "US",
+      "url": "https://www.themarshallproject.org/rss",
+      "outlet": "The Marshall Project",
+      "category": "National",
+      "region": null,
+      "city": null,
+      "grade": "B",
+      "low": true,
+      "rightsStatus": "unverified",
+      "appImportAllowed": true,
+      "access": "public",
+      "availability": "untested"
+    }
+  ]
+}
