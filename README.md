@@ -43,9 +43,9 @@ Choose a type to browse additional links. Counts below include eligible entries 
 
 | Directory | Available links |
 | --- | ---: |
-| [Radio](audio/radio.json) | 38,313 |
+| [Radio](audio/radio.json) | 38,312 |
 | [News Briefs](audio/brief.json) | 1,298 |
-| [Podcasts](audio/podcast.json) | 47,657 |
+| [Podcasts](audio/podcast.json) | 47,656 |
 
 The [worldwide archive](review/audio-worldwide/README.md) preserves 120,308 historical rows. The expanded directory includes structurally screened HTTPS candidates with untested availability. Private, withheld and restricted entries stay outside the picker. Public listing conveys no licence. See the [audio page index](audio/catalogue.json) for all additional pages.
 

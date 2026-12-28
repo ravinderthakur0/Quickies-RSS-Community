@@ -134,7 +134,10 @@ if __name__ == "__main__":
             assert (ROOT / path).stat().st_size <= 512 * 1024
         for row in doc["sources"]:
             assert name == "base" or row["kind"] == name
-            key = row["url"].rstrip("?")
+            uri = urlsplit(row["url"])
+            params = tuple((k, v) for k, v in parse_qsl(uri.query, keep_blank_values=True)
+                           if not k.lower().startswith("utm_"))
+            key = (uri.hostname, re.sub(r"%[0-9a-fA-F]{2}", lambda m: m[0].upper(), uri.path or "/"), params)
             assert key not in seen, "Duplicate audio URL or conflicting veto"
             seen.add(key)
             if row.get("appImportAllowed") is True:
