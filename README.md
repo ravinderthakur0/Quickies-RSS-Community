@@ -39,4 +39,14 @@ You may choose not to follow any publisher. If any listing is incorrect, unwante
 
 ## Audio and catalogue maintenance
 
+Choose a type to browse additional links. Counts below include eligible entries from the base catalogue and the matching pack. These are directory entries, not claims of licensing or continuous availability.
+
+| Directory | Available links |
+| --- | ---: |
+| [Radio](audio/radio.json) | 966 |
+| [News Briefs](audio/brief.json) | 1287 |
+| [Podcasts](audio/podcast.json) | 1444 |
+
+The [worldwide archive](review/audio-worldwide/README.md) preserves 120,308 historical rows. Only the published subset has passed the app directory checks. A missing URL, failed request or unreviewed entry stays outside the picker.
+
 [Global audio directory](audio/catalogue.json) · [Schema and index refresh instructions](SCHEMA.md). Only public endpoints without known restrictions are offered for user import. The separate review files retain recovered metadata and are never loaded by the app.

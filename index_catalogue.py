@@ -51,6 +51,7 @@ def update(country):
         assert pack["publisher"] == publisher["name"]
         coverage = {}
         choices = []
+        links = {}
         enabled = all(map(unrestricted, (country, index, publisher, pack)))
         for feed in pack["feeds"]:
             region = feed.get("region") or ""
@@ -64,8 +65,10 @@ def update(country):
                 ref = sha256(feed["url"].encode()).hexdigest()[:16]
                 assert ref not in seen, "Duplicate reference"
                 seen.add(ref)
+                links[ref] = feed["url"]
                 choices.append([ref, feed["category"], region, city])
         publisher["choices"] = choices
+        publisher["links"] = links
         publisher["coverage"] = [[*k, v] for k, v in sorted(coverage.items())]
         publisher["feedCount"] = len(pack["feeds"])
         total += publisher["feedCount"]
@@ -82,6 +85,23 @@ if __name__ == "__main__":
     write(ROOT / "catalogue.json", catalogue)
     audio = ROOT / "audio/catalogue.json"
     assert audio.stat().st_size <= 512 * 1024
-    for row in read(audio)["sources"]:
-        if row.get("appImportAllowed") is True:
-            assert allowed(row), "Recheck audio access and restrictions"
+    base = read(audio)
+    seen = set()
+    for name, doc in [("base", base), *[
+        (kind, read(ROOT / ("audio/" + kind + ".json")))
+        for kind in ("radio", "brief", "podcast") if kind in base.get("packs", {})
+    ]]:
+        assert doc["schemaVersion"] == 1
+        if name != "base":
+            path = "audio/" + name + ".json"
+            assert base["packs"][name] == path
+            assert (ROOT / path).stat().st_size <= 512 * 1024
+        for row in doc["sources"]:
+            assert name == "base" or row["kind"] == name
+            key = row["url"].rstrip("?")
+            assert key not in seen, "Duplicate audio URL or conflicting veto"
+            seen.add(key)
+            if row.get("appImportAllowed") is True:
+                assert allowed(row), "Recheck audio access and restrictions"
+                if row.get("artwork"):
+                    assert allowed({**row, "url": row["artwork"]}), "Unsafe artwork URL"

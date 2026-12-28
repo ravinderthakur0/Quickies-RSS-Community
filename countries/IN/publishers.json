@@ -22,7 +22,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "54ae7bee934fd5c7": "https://news.abplive.com/news/india/feed"
+      }
     },
     {
       "id": "bollywood-hungama",
@@ -36,7 +39,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "business-standard",
@@ -50,7 +54,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "dainik-bhaskar-hindi",
@@ -64,7 +69,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "divya-bhaskar-gujarati",
@@ -78,7 +84,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "economic-times",
@@ -111,7 +118,12 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "def63f89316c07d8": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
+        "d236cdc9759fa298": "https://realty.economictimes.indiatimes.com/rss/topstories",
+        "77fee367122ec2bf": "https://economictimes.indiatimes.com/nri/rssfeeds/7771250.cms"
+      }
     },
     {
       "id": "espncricinfo-india",
@@ -132,7 +144,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "9ff1db67a61302ef": "https://www.espncricinfo.com/rss/content/story/feeds/6.xml"
+      }
     },
     {
       "id": "frontline",
@@ -153,7 +168,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f3b7e8111b93c9ba": "https://frontline.thehindu.com/feeder/default.rss"
+      }
     },
     {
       "id": "greater-kashmir",
@@ -174,7 +192,10 @@
           "Jammu and Kashmir",
           "Srinagar"
         ]
-      ]
+      ],
+      "links": {
+        "33eebdc9edbb79fa": "https://www.greaterkashmir.com/feed"
+      }
     },
     {
       "id": "hindustan-times",
@@ -390,7 +411,35 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b495bf84fdea3d0b": "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml",
+        "021bc9b6765e5283": "https://www.hindustantimes.com/feeds/rss/world-news/rssfeed.xml",
+        "8bc55aaf6435646d": "https://www.hindustantimes.com/feeds/rss/cricket/rssfeed.xml",
+        "ee145b1c73b63af6": "https://www.hindustantimes.com/feeds/rss/entertainment/rssfeed.xml",
+        "63c0811dd4ae1327": "https://www.hindustantimes.com/feeds/rss/lifestyle/rssfeed.xml",
+        "2d2b662f3dbe2280": "https://www.hindustantimes.com/feeds/rss/cities/delhi-news/rssfeed.xml",
+        "2753ab8e06dbcf34": "https://www.hindustantimes.com/feeds/rss/cities/mumbai-news/rssfeed.xml",
+        "e982c7ab738bc657": "https://www.hindustantimes.com/feeds/rss/cities/pune-news/rssfeed.xml",
+        "ea7427c046ceb95c": "https://www.hindustantimes.com/feeds/rss/cities/bengaluru-news/rssfeed.xml",
+        "63c29e1197d6aec5": "https://www.hindustantimes.com/feeds/rss/cities/kolkata-news/rssfeed.xml",
+        "b069d46ed5de0b0a": "https://www.hindustantimes.com/feeds/rss/cities/lucknow-news/rssfeed.xml",
+        "051264dfa5f73030": "https://www.hindustantimes.com/feeds/rss/cities/noida-news/rssfeed.xml",
+        "feeab52e5c2230a7": "https://www.hindustantimes.com/feeds/rss/cities/chandigarh-news/rssfeed.xml",
+        "deff7d2998156a14": "https://www.hindustantimes.com/feeds/rss/cities/patna-news/rssfeed.xml",
+        "d93a755713ca7dca": "https://www.hindustantimes.com/feeds/rss/sports/rssfeed.xml",
+        "9367f6c9d92b8042": "https://www.hindustantimes.com/feeds/rss/sports/world-chess-championship/rssfeed.xml",
+        "1da3fb558a3a0753": "https://www.hindustantimes.com/feeds/rss/business/rssfeed.xml",
+        "26d89c6eef6024e7": "https://www.hindustantimes.com/feeds/rss/real-estate/rssfeed.xml",
+        "80489404163c1eb6": "https://www.hindustantimes.com/feeds/rss/nri/rssfeed.xml",
+        "bb311556b7e519ec": "https://www.hindustantimes.com/feeds/rss/htcity/rssfeed.xml",
+        "be45677a455a7c34": "https://www.hindustantimes.com/feeds/rss/education/rssfeed.xml",
+        "c96694db4924ae6c": "https://www.hindustantimes.com/feeds/rss/technology/rssfeed.xml",
+        "e4dd8890c63a8d02": "https://www.hindustantimes.com/feeds/rss/astrology/rssfeed.xml",
+        "914e5b77bc2fa8a5": "https://www.hindustantimes.com/feeds/rss/latest/rssfeed.xml",
+        "193bc6b30b3bcfc1": "https://www.hindustantimes.com/feeds/rss/cities/rssfeed.xml",
+        "a10f71117ee94255": "https://www.hindustantimes.com/feeds/rss/trending/rssfeed.xml"
+      }
     },
     {
       "id": "inc42",
@@ -411,7 +460,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f407c8c1cc8f509f": "https://inc42.com/feed/"
+      }
     },
     {
       "id": "india-today",
@@ -450,7 +502,13 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "ba404cd118a74b67": "https://www.indiatoday.in/rss/home",
+        "25413859b805dee7": "https://www.indiatoday.in/rss/1206578",
+        "74999564085a3c9e": "https://www.indiatoday.in/rss/1206577",
+        "6fde338522c9cce9": "https://www.indiatoday.in/rss/1206514"
+      }
     },
     {
       "id": "indian-defence-review",
@@ -471,7 +529,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "63ddff3699ddfcda": "https://www.indiandefencereview.com/feed/"
+      }
     },
     {
       "id": "indian-express",
@@ -1194,7 +1255,102 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e6c162f95fc53582": "https://indianexpress.com/feed/",
+        "ff8ae63132136b7f": "https://indianexpress.com/section/india/feed/",
+        "7b782ba51df1ab7c": "https://indianexpress.com/section/world/feed/",
+        "0c63157e9d119f65": "https://indianexpress.com/section/political-pulse/feed/",
+        "7c3b1497ffa8a659": "https://indianexpress.com/section/technology/feed/",
+        "e76f509362f8fcda": "https://indianexpress.com/section/sports/feed/",
+        "9b17cad22c44ffec": "https://indianexpress.com/section/entertainment/feed/",
+        "8cd9313b6a164b66": "https://indianexpress.com/section/lifestyle/feed/",
+        "bd27f81eb81f40f4": "https://indianexpress.com/section/lifestyle/health/feed/",
+        "d667fcbbf13e27e9": "https://indianexpress.com/section/opinion/feed/",
+        "cda61a0883823f6c": "https://indianexpress.com/section/education/feed/",
+        "8926bc7473d19e40": "https://indianexpress.com/section/cities/delhi/feed/",
+        "d8b22f77fdaac956": "https://indianexpress.com/section/cities/mumbai/feed/",
+        "516f875ec4893dc9": "https://indianexpress.com/section/cities/pune/feed/",
+        "c21da0669b2cad16": "https://indianexpress.com/section/cities/bangalore/feed/",
+        "78d28f8c7ece5441": "https://indianexpress.com/section/cities/kolkata/feed/",
+        "eebec3a99c510809": "https://indianexpress.com/section/cities/ahmedabad/feed/",
+        "688fb5fe0f1dc0f6": "https://indianexpress.com/section/cities/lucknow/feed/",
+        "13441d9eaa3fa3e8": "https://indianexpress.com/section/cities/chandigarh/feed/",
+        "423ed32f43821c83": "https://indianexpress.com/section/cities/amritsar/feed/",
+        "2399f6b7bf52199d": "https://indianexpress.com/section/cities/baroda/feed/",
+        "6f9df2ab7b37a0c8": "https://indianexpress.com/section/cities/bhopal/feed/",
+        "2698cddc26eb29a3": "https://indianexpress.com/section/cities/bhubaneswar/feed/",
+        "ab17502fc4486e93": "https://indianexpress.com/section/cities/chennai/feed/",
+        "f64bf0ef46b66e47": "https://indianexpress.com/section/cities/hyderabad/feed/",
+        "c7866c5c5ba3563b": "https://indianexpress.com/section/cities/jaipur/feed/",
+        "e0de8b9f60811a3a": "https://indianexpress.com/section/cities/jalandhar/feed/",
+        "4749737e9d0341d9": "https://indianexpress.com/section/cities/jammu/feed/",
+        "ccea625b162685df": "https://indianexpress.com/section/cities/ludhiana/feed/",
+        "25313866c2ace121": "https://indianexpress.com/section/cities/mangaluru/feed/",
+        "b0998e1ba3b008c8": "https://indianexpress.com/section/cities/mysuru/feed/",
+        "c19a545804a196d4": "https://indianexpress.com/section/cities/nagpur/feed/",
+        "519a6474e0accc7c": "https://indianexpress.com/section/cities/nashik/feed/",
+        "63b3fbea95691f72": "https://indianexpress.com/section/cities/navi-mumbai/feed/",
+        "fd730ec08fb6018a": "https://indianexpress.com/section/north-east-india/arunachal-pradesh/feed/",
+        "f2d46fdc6a0b19d7": "https://indianexpress.com/section/north-east-india/assam/feed/",
+        "a937398f7b4a3c29": "https://indianexpress.com/section/north-east-india/manipur/feed/",
+        "17e18189f10acaa9": "https://indianexpress.com/section/north-east-india/meghalaya/feed/",
+        "d45eda4be50f6542": "https://indianexpress.com/section/north-east-india/mizoram/feed/",
+        "2c3029143b8dee52": "https://indianexpress.com/section/north-east-india/nagaland/feed/",
+        "bdfd93b4e2662ecc": "https://indianexpress.com/section/india/kerala/feed/",
+        "7f27c1a7667a628d": "https://indianexpress.com/section/business/feed/",
+        "ed3ab70101bf5bee": "https://indianexpress.com/section/business/aviation/feed/",
+        "d69fce2227aa5187": "https://indianexpress.com/section/business/banking-and-finance/feed/",
+        "5e73e2fba264b248": "https://indianexpress.com/section/business/budget/feed/",
+        "82e19ae303eba719": "https://indianexpress.com/section/business/commodities/feed/",
+        "33577683214307e4": "https://indianexpress.com/section/business/companies/feed/",
+        "49930226af89165e": "https://indianexpress.com/section/business/economy/feed/",
+        "ac96c282512ed8ae": "https://indianexpress.com/section/business/market/feed/",
+        "8f7b083bd777dd02": "https://indianexpress.com/section/insurance/feed/",
+        "c76b3512ebe177bb": "https://indianexpress.com/section/sports/asian-games/feed/",
+        "b260d32f0e59e5d8": "https://indianexpress.com/section/sports/badminton/feed/",
+        "6fd6ba8caad01bb2": "https://indianexpress.com/section/sports/basketball/feed/",
+        "08d4f8a50a90ab7e": "https://indianexpress.com/section/sports/chess/feed/",
+        "63b7d24a158d6e19": "https://indianexpress.com/section/sports/commonwealth-games/feed/",
+        "dfa9f2178be7d6b9": "https://indianexpress.com/section/sports/cricket/feed/",
+        "a61faf206cbc60d7": "https://indianexpress.com/section/sports/cricket-world-cup/feed/",
+        "8f40470106fe7767": "https://indianexpress.com/section/sports/ipl/feed/",
+        "146c485fefd215e6": "https://indianexpress.com/section/sports/motor-sport/feed/",
+        "afad17bc35ae5fc5": "https://indianexpress.com/section/technology/artificial-intelligence/feed/",
+        "f3be5f8f73275c4c": "https://indianexpress.com/section/technology/laptops/feed/",
+        "c558d61b57e0ffe1": "https://indianexpress.com/section/technology/mobile-tabs/feed/",
+        "8f4ff437572f9c79": "https://indianexpress.com/section/education/exams/feed/",
+        "5fad168d67e89ccb": "https://indianexpress.com/section/jobs/feed/",
+        "266e4b3f6eab6912": "https://indianexpress.com/section/jobs/bank-jobs/feed/",
+        "54cb69f55c7c3f10": "https://indianexpress.com/section/jobs/defence-jobs/feed/",
+        "64f9407fdb578f44": "https://indianexpress.com/section/entertainment/bigg-boss/feed/",
+        "fc02c2c0e1d75cd5": "https://indianexpress.com/section/entertainment/bollywood/feed/",
+        "51fbdd730e218a6a": "https://indianexpress.com/section/entertainment/bollywood/box-office-collection/feed/",
+        "f9d189c2be1d69cd": "https://indianexpress.com/section/entertainment/malayalam/feed/",
+        "0d6ca2c55bc36651": "https://indianexpress.com/section/entertainment/movie-review/feed/",
+        "3bcf57352891d508": "https://indianexpress.com/section/lifestyle/art-and-culture/feed/",
+        "3f924faaebaf5671": "https://indianexpress.com/section/lifestyle/fashion/feed/",
+        "bd4b2cd2785760cb": "https://indianexpress.com/section/lifestyle/feelings/feed/",
+        "a01049e96c6672e2": "https://indianexpress.com/section/lifestyle/destination-of-the-week/feed/",
+        "51bedf1625843a7c": "https://indianexpress.com/section/books-and-literature/feed/",
+        "04aa15d1e686c3f8": "https://indianexpress.com/section/opinion/columns/feed/",
+        "3caf6493b68f10ef": "https://indianexpress.com/section/opinion/editorials/feed/",
+        "a0914768462fff75": "https://indianexpress.com/section/opinion/40-years-ago/feed/",
+        "77dc25d3754180e6": "https://indianexpress.com/section/idea-exchange/feed/",
+        "8465e407ac92c8bd": "https://indianexpress.com/section/explained/feed/",
+        "476f22d77a07b007": "https://indianexpress.com/section/explained/everyday-explainers/feed/",
+        "034444663cd75f8b": "https://indianexpress.com/section/explained/explained-law/feed/",
+        "460c30fdc62dce80": "https://indianexpress.com/section/express-exclusive/feed/",
+        "ec4fa0477c6a8a93": "https://indianexpress.com/section/long-reads/feed/",
+        "30e5d26ff3771965": "https://indianexpress.com/section/live-news/feed/",
+        "d57e6040bac1385c": "https://indianexpress.com/section/news-briefs/feed/",
+        "67594705cc6d72ec": "https://indianexpress.com/section/news-today/feed/",
+        "0ada2c6b31b6be51": "https://indianexpress.com/section/world/climate-change/feed/",
+        "8fb8e86aadef70b8": "https://indianexpress.com/section/explained/explained-climate/feed/",
+        "7808791ad2662591": "https://indianexpress.com/section/explained/explained-health/feed/",
+        "7b76c11ac9524f8f": "https://indianexpress.com/section/explained/explained-sci-tech/feed/",
+        "2d2fad8e58e54d08": "https://indianexpress.com/elections/feed/"
+      }
     },
     {
       "id": "kanal",
@@ -1245,7 +1401,15 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b6a41a8b0206229c": "https://thekanal.in/en-IN/feeds/category/general/rss.xml",
+        "4c542fa43157eb6a": "https://thekanal.in/en-IN/feeds/category/sector/finance-78320/rss.xml",
+        "492a47b0ed0f9005": "https://thekanal.in/en-IN/feeds/category/sector/finance-78320/banking-7203/rss.xml",
+        "ab23cc5e3d30324a": "https://thekanal.in/ta-IN/feeds/category/general/rss.xml",
+        "22cedf2e281e7dd9": "https://thekanal.in/ta-IN/feeds/category/sector/finance-78320/rss.xml",
+        "92824a5408a50c81": "https://thekanal.in/ta-IN/feeds/category/sector/finance-78320/banking-7203/rss.xml"
+      }
     },
     {
       "id": "mathrubhumi-malayalam",
@@ -1266,7 +1430,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e877deb2020f23fa": "https://www.mathrubhumi.com/rss"
+      }
     },
     {
       "id": "medianama",
@@ -1287,7 +1454,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "87615eef1ed9f5e6": "https://www.medianama.com/feed/"
+      }
     },
     {
       "id": "mid-day-mumbai",
@@ -1308,7 +1478,10 @@
           "Maharashtra",
           "Mumbai"
         ]
-      ]
+      ],
+      "links": {
+        "fa7ff3808bdd53b0": "https://www.mid-day.com/Resources/midday/rss/mumbai-news.xml"
+      }
     },
     {
       "id": "mint",
@@ -1353,7 +1526,14 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "1f44c63a099a8c51": "https://www.livemint.com/rss/news",
+        "00693a7d314f69fb": "https://www.livemint.com/rss/politics",
+        "9cc37220feece1ed": "https://www.livemint.com/rss/markets",
+        "527458489b089827": "https://www.livemint.com/rss/companies",
+        "aaa4a7966ac831c8": "https://www.livemint.com/rss/opinion"
+      }
     },
     {
       "id": "ndtv-profit",
@@ -1374,7 +1554,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b114544a6e3d2095": "https://feeds.feedburner.com/ndtvprofit-latest"
+      }
     },
     {
       "id": "onmanorama",
@@ -1406,7 +1589,11 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "a3c2e49bd6d6de9e": "https://www.onmanorama.com/news/kerala.feeds.onmrss.xml",
+        "bebeba766a36d49b": "https://www.onmanorama.com/news/india.feeds.onmrss.xml"
+      }
     },
     {
       "id": "rbi-press-releases",
@@ -1427,7 +1614,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "54a7c5e11536de8d": "https://www.rbi.org.in/pressreleases_rss.xml"
+      }
     },
     {
       "id": "scroll-articles",
@@ -1448,7 +1638,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "61bb71bb1f7eee06": "https://feeds.feedburner.com/ScrollinArticles.rss"
+      }
     },
     {
       "id": "supreme-court-livelaw",
@@ -1469,7 +1662,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "9041d52b0ab68268": "https://www.livelaw.in/google_feeds.xml"
+      }
     },
     {
       "id": "telangana-today",
@@ -1490,7 +1686,10 @@
           "Telangana",
           "Hyderabad"
         ]
-      ]
+      ],
+      "links": {
+        "48d20538c8d05ef6": "https://telanganatoday.com/feed"
+      }
     },
     {
       "id": "the-better-india",
@@ -1511,7 +1710,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f78beb540f8376ed": "https://www.thebetterindia.com/feed/"
+      }
     },
     {
       "id": "the-hindu",
@@ -1725,7 +1927,33 @@
           "Puducherry",
           "Puducherry"
         ]
-      ]
+      ],
+      "links": {
+        "659d18e3aa3a552c": "https://www.thehindu.com/feeder/default.rss",
+        "f733cf90a1a02d84": "https://www.thehindu.com/news/national/feeder/default.rss",
+        "fea6b74165b0a223": "https://www.thehindu.com/news/international/feeder/default.rss",
+        "5be69f15cb60fd72": "https://www.thehindu.com/business/feeder/default.rss",
+        "406a767d28d426e5": "https://www.thehindu.com/sci-tech/technology/feeder/default.rss",
+        "803219ee2b933329": "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
+        "27cd6b4dd0e9dd0c": "https://www.thehindu.com/sport/feeder/default.rss",
+        "e6bc0ad969f85b13": "https://www.thehindu.com/entertainment/feeder/default.rss",
+        "29f1f48c3c4cb237": "https://www.thehindu.com/life-and-style/feeder/default.rss",
+        "c8d9cdd433c82bbc": "https://www.thehindu.com/sci-tech/health/feeder/default.rss",
+        "5325de92e56ddf69": "https://www.thehindu.com/opinion/feeder/default.rss",
+        "a230593139a06838": "https://www.thehindu.com/sci-tech/energy-and-environment/feeder/default.rss",
+        "ce0c01b933242c1f": "https://www.thehindu.com/education/feeder/default.rss",
+        "97b66a403796c748": "https://www.thehindu.com/news/cities/Delhi/feeder/default.rss",
+        "fee442aefe275e34": "https://www.thehindu.com/news/cities/mumbai/feeder/default.rss",
+        "56642870f684cdbe": "https://www.thehindu.com/news/cities/bangalore/feeder/default.rss",
+        "1f254f99149819c4": "https://www.thehindu.com/news/cities/chennai/feeder/default.rss",
+        "f8c40dc587ef6e2a": "https://www.thehindu.com/news/cities/Coimbatore/feeder/default.rss",
+        "e301a80379d21502": "https://www.thehindu.com/news/cities/Hyderabad/feeder/default.rss",
+        "b9745f2fddd2e4e4": "https://www.thehindu.com/news/cities/kolkata/feeder/default.rss",
+        "df2526f064011d53": "https://www.thehindu.com/news/cities/Kochi/feeder/default.rss",
+        "a0d7f698076602fb": "https://www.thehindu.com/news/cities/Thiruvananthapuram/feeder/default.rss",
+        "58300a97962efb8c": "https://www.thehindu.com/news/cities/Visakhapatnam/feeder/default.rss",
+        "271dddd4ac4d52d6": "https://www.thehindu.com/news/cities/puducherry/feeder/default.rss"
+      }
     },
     {
       "id": "times-of-india",
@@ -2172,7 +2400,56 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b30e3231ec8a99e5": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+        "dd0d7e7448d391ea": "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
+        "c59be43c0f929ebb": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+        "be82a9f394893307": "https://timesofindia.indiatimes.com/rssfeeds/1898055.cms",
+        "7c34f01c2750112e": "https://timesofindia.indiatimes.com/rssfeeds/66949542.cms",
+        "127e818b507a90db": "https://timesofindia.indiatimes.com/rssfeeds/-2128672765.cms",
+        "d938f71803287072": "https://timesofindia.indiatimes.com/rssfeeds/4719148.cms",
+        "e05278c05f2c7af8": "https://timesofindia.indiatimes.com/rssfeeds/54829575.cms",
+        "840abddbd0be7535": "https://timesofindia.indiatimes.com/rssfeeds/1081479906.cms",
+        "0bde187aff7114a2": "https://timesofindia.indiatimes.com/rssfeeds/2886704.cms",
+        "78f1aca8531e8473": "https://timesofindia.indiatimes.com/rssfeeds/3908999.cms",
+        "42732cb551610055": "https://timesofindia.indiatimes.com/rssfeeds/913168846.cms",
+        "f31dbfa2a9c4c8f3": "https://timesofindia.indiatimes.com/rssfeeds/7098551.cms",
+        "03b62007309e7e21": "https://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms",
+        "9925437dab841c59": "https://timesofindia.indiatimes.com/rssfeeds/-2128838597.cms",
+        "aa6bc3617d6701fd": "https://timesofindia.indiatimes.com/rssfeeds/-2128821991.cms",
+        "c70d152914837e28": "https://timesofindia.indiatimes.com/rssfeeds/442002.cms",
+        "9b42deb272c79327": "https://timesofindia.indiatimes.com/rssfeeds/-2128833038.cms",
+        "e3a1245db2eef2a2": "https://timesofindia.indiatimes.com/rssfeeds/2950623.cms",
+        "258d4347c9bd8781": "https://timesofindia.indiatimes.com/rssfeeds/-2128816011.cms",
+        "db7b3ed534eb58a5": "https://timesofindia.indiatimes.com/rssfeeds/-2128830821.cms",
+        "af4b01f419d81146": "https://timesofindia.indiatimes.com/rssfeeds/-2128821153.cms",
+        "1a44fb9908043bb9": "https://timesofindia.indiatimes.com/rssfeeds/3942660.cms",
+        "1555b0977c7708b9": "https://timesofindia.indiatimes.com/rssfeeds/3012544.cms",
+        "55f8dbd2da210d48": "https://timesofindia.indiatimes.com/rssfeeds/-2128819658.cms",
+        "6eddd99031a97f20": "https://timesofindia.indiatimes.com/rssfeeds/-2128816762.cms",
+        "8a6fd8f04db66c0c": "https://timesofindia.indiatimes.com/rssfeeds/3942695.cms",
+        "0606a31cae709f4a": "https://timesofindia.indiatimes.com/rssfeeds/3942690.cms",
+        "37d2493b79452afc": "https://timesofindia.indiatimes.com/rssfeeds/-2128817995.cms",
+        "aa8b66ed065cb21d": "https://timesofindia.indiatimes.com/rssfeeds/4118215.cms",
+        "e0cb60d35f60526b": "https://timesofindia.indiatimes.com/rssfeeds/4118245.cms",
+        "8b1bb5757705707e": "https://timesofindia.indiatimes.com/rssfeeds/3012535.cms",
+        "1b281faf5afe2761": "https://timesofindia.indiatimes.com/rssfeeds/6547154.cms",
+        "62c2659291f91fa7": "https://timesofindia.indiatimes.com/rssfeeds/8021716.cms",
+        "ed9f68fff65fa476": "https://timesofindia.indiatimes.com/rssfeeds/3831863.cms",
+        "1f371087ef5be22e": "https://timesofindia.indiatimes.com/rssfeeds/4118235.cms",
+        "c321d9d6ff68625a": "https://timesofindia.indiatimes.com/rssfeeds/3947060.cms",
+        "1f75fc2f681bebb9": "https://timesofindia.indiatimes.com/rssfeeds/3947067.cms",
+        "8ebf9536a5789035": "https://timesofindia.indiatimes.com/rssfeeds/3947071.cms",
+        "c0d72f16b7a04fe9": "https://timesofindia.indiatimes.com/rssfeeds/3947051.cms",
+        "a074a782eca0b33b": "https://timesofindia.indiatimes.com/rssfeeds/7503091.cms",
+        "8b6ef04146ead417": "https://timesofindia.indiatimes.com/rssfeeds/878156304.cms",
+        "ff7f75827ae117e2": "https://timesofindia.indiatimes.com/rssfeeds/3942693.cms",
+        "014b78b07c631018": "https://timesofindia.indiatimes.com/rssfeeds/3942663.cms",
+        "450873e093e7ff71": "https://timesofindia.indiatimes.com/rssfeeds/2647163.cms",
+        "dc9271df1f6d43db": "https://timesofindia.indiatimes.com/rssfeeds/74317216.cms",
+        "44db3a1cea1b0802": "https://timesofindia.indiatimes.com/rssfeeds/65857041.cms"
+      }
     },
     {
       "id": "vogue-india",
@@ -2193,7 +2470,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "d925dc52533f58cb": "https://www.vogue.in/feed/rss"
+      }
     },
     {
       "id": "yourstory",
@@ -2214,7 +2494,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2d84d18db43b2465": "https://yourstory.com/feed"
+      }
     }
   ]
 }

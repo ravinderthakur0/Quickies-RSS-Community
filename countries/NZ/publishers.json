@@ -22,7 +22,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "ce0d1a2df9521515": "https://www.1news.co.nz/arc/outboundfeeds/rss/"
+      }
     },
     {
       "id": "bay-of-plenty-times",
@@ -43,7 +46,10 @@
           "Bay of Plenty",
           "Tauranga"
         ]
-      ]
+      ],
+      "links": {
+        "2471058701c645a0": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/bay-of-plenty-times/?outputType=xml"
+      }
     },
     {
       "id": "businessdesk",
@@ -64,7 +70,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "a2907af2b0c2b42e": "https://businessdesk.co.nz/feed"
+      }
     },
     {
       "id": "cambridge-news",
@@ -85,7 +94,10 @@
           "Waikato",
           "Cambridge"
         ]
-      ]
+      ],
+      "links": {
+        "305064e2043a56da": "https://www.cambridgenews.nz/feed/"
+      }
     },
     {
       "id": "concrete-playground-akl",
@@ -106,7 +118,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "fa81e041e1c72472": "https://concreteplayground.com/auckland/feed"
+      }
     },
     {
       "id": "good-returns-nz",
@@ -127,7 +142,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "adb96e03b243f5c4": "https://www.goodreturns.co.nz/rss/news.xml"
+      }
     },
     {
       "id": "greenpeace-aotearoa",
@@ -148,7 +166,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "ccce4aa92443d899": "https://www.greenpeace.org/aotearoa/feed/"
+      }
     },
     {
       "id": "hawke-s-bay-today",
@@ -169,7 +190,10 @@
           "Hawke's Bay",
           "Napier"
         ]
-      ]
+      ],
+      "links": {
+        "8a96fff051c102d9": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/hawkes-bay-today/?outputType=xml"
+      }
     },
     {
       "id": "new-zealand-doctor",
@@ -190,7 +214,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "3351c0c8a6dde165": "https://www.nzdoctor.co.nz/rss.xml"
+      }
     },
     {
       "id": "new-zealand-police",
@@ -204,7 +231,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "newsroom-nz",
@@ -231,7 +259,11 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "9ce5d997b73a54ad": "https://newsroom.co.nz/feed/",
+        "73f18c25ef63bd00": "https://newsroom.co.nz/category/politics/feed/"
+      }
     },
     {
       "id": "nz-herald",
@@ -311,7 +343,19 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "0235456ba069c723": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/curated/78/?outputType=xml",
+        "5f25115bb0f46a74": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/nz/?outputType=xml",
+        "efcc0337abc37751": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/world/?outputType=xml",
+        "b73e8836d69c7bea": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/business/?outputType=xml",
+        "595c124803cc33f8": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/sport/?outputType=xml",
+        "380149b5086b49fa": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/entertainment/?outputType=xml",
+        "f54cf8bf6ebc4b27": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/lifestyle/?outputType=xml",
+        "2c795df0d80346e2": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/nz/auckland/?outputType=xml",
+        "2083e1b7f2890f5b": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/travel/?outputType=xml",
+        "ba3b20a9b80c7a43": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/viva/?outputType=xml"
+      }
     },
     {
       "id": "nz-manufacturer",
@@ -332,7 +376,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2cb28811a5752b7f": "https://nzmanufacturer.co.nz/feed/"
+      }
     },
     {
       "id": "planet-rugby-nz",
@@ -353,7 +400,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "80f90ab6c878b409": "https://www.planetrugby.com/feed"
+      }
     },
     {
       "id": "rotorua-daily-post",
@@ -374,7 +424,10 @@
           "Bay of Plenty",
           "Rotorua"
         ]
-      ]
+      ],
+      "links": {
+        "d70ac398051adb19": "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/rotorua-daily-post/?outputType=xml"
+      }
     },
     {
       "id": "rural-news-group",
@@ -395,7 +448,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "89feeab1dff4c256": "https://www.ruralnewsgroup.co.nz/feed/"
+      }
     },
     {
       "id": "science-media-centre-nz",
@@ -416,7 +472,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "53375c2aa5758896": "https://www.sciencemediacentre.co.nz/feed/"
+      }
     },
     {
       "id": "stoppress-nz",
@@ -437,7 +496,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "831b0b3f507c3a9d": "https://stoppress.co.nz/feed/"
+      }
     },
     {
       "id": "stuff",
@@ -458,7 +520,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "73c59fd796004b17": "https://www.stuff.co.nz/rss"
+      }
     },
     {
       "id": "the-conversation",
@@ -491,7 +556,12 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e439a8b5fd1c01bb": "https://theconversation.com/nz/articles.atom",
+        "6d555dbbb54508e3": "https://theconversation.com/nz/education/articles.atom",
+        "30d0e6345932b033": "https://theconversation.com/nz/health/articles.atom"
+      }
     },
     {
       "id": "the-kaka",
@@ -512,7 +582,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b85760529ed5284a": "https://thekaka.substack.com/feed"
+      }
     },
     {
       "id": "the-post",
@@ -533,7 +606,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "ab301f7e6236d634": "https://www.thepost.co.nz/rss"
+      }
     },
     {
       "id": "the-press",
@@ -554,7 +630,10 @@
           "Canterbury",
           "Christchurch"
         ]
-      ]
+      ],
+      "links": {
+        "11d0e3f2d74fb7a7": "https://www.thepress.co.nz/rss"
+      }
     },
     {
       "id": "the-standard",
@@ -575,7 +654,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f1984b7ebdbea930": "https://thestandard.org.nz/feed/"
+      }
     },
     {
       "id": "waikato-times",
@@ -596,7 +678,10 @@
           "Waikato",
           "Hamilton"
         ]
-      ]
+      ],
+      "links": {
+        "1536f62f50275b70": "https://www.waikatotimes.co.nz/rss"
+      }
     },
     {
       "id": "whatsoninvers",
@@ -617,7 +702,10 @@
           "Southland",
           "Invercargill"
         ]
-      ]
+      ],
+      "links": {
+        "3d37e070d950ebbc": "https://whatsoninvers.nz/feed/"
+      }
     }
   ]
 }

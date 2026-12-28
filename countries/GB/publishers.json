@@ -22,7 +22,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "0b8e4e5c1503c933": "https://www.autoexpress.co.uk/rss"
+      }
     },
     {
       "id": "bbc-good-food",
@@ -43,7 +46,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "5fb27ecf48753208": "https://www.bbcgoodfood.com/feed"
+      }
     },
     {
       "id": "bbc-news-sport",
@@ -434,7 +440,50 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "8453e2a872e7cbe3": "https://feeds.bbci.co.uk/news/rss.xml",
+        "4b04eaea28ddb471": "https://feeds.bbci.co.uk/news/uk/rss.xml",
+        "1796df62c4a287cc": "https://feeds.bbci.co.uk/news/world/rss.xml",
+        "37a645db62c6fb70": "https://feeds.bbci.co.uk/news/politics/rss.xml",
+        "94537534d0ee5d24": "https://feeds.bbci.co.uk/news/business/rss.xml",
+        "8fb86334c28d493c": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+        "a6d026e59175e6b8": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+        "4265059e11db47d9": "https://feeds.bbci.co.uk/sport/rss.xml",
+        "2490e15133bd6e57": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+        "73826047a28939cc": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
+        "28071d96109ff97e": "https://feeds.bbci.co.uk/sport/rugby-union/rss.xml",
+        "71272efb1480a0be": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+        "824511199555eb39": "https://feeds.bbci.co.uk/news/health/rss.xml",
+        "7dff4276c325a568": "https://feeds.bbci.co.uk/news/england/london/rss.xml",
+        "697427103152c530": "https://feeds.bbci.co.uk/news/england/sussex/rss.xml",
+        "2d54c35354c954b9": "https://feeds.bbci.co.uk/news/england/oxford/rss.xml",
+        "d29a98ae9f564781": "https://feeds.bbci.co.uk/news/england/berkshire/rss.xml",
+        "7e201857fbe0d603": "https://feeds.bbci.co.uk/news/england/hampshire/rss.xml",
+        "83147e8a5497c112": "https://feeds.bbci.co.uk/news/england/kent/rss.xml",
+        "61642d18402d2a54": "https://feeds.bbci.co.uk/news/england/manchester/rss.xml",
+        "0adae59b5e9dfe0b": "https://feeds.bbci.co.uk/news/england/merseyside/rss.xml",
+        "86a07a3ad789080e": "https://feeds.bbci.co.uk/news/england/lancashire/rss.xml",
+        "d8fa3f08beaaaad7": "https://feeds.bbci.co.uk/news/england/cumbria/rss.xml",
+        "e99372e8dfa7357a": "https://feeds.bbci.co.uk/news/england/birmingham_and_black_country/rss.xml",
+        "618ac50f55e93e17": "https://feeds.bbci.co.uk/news/england/nottingham/rss.xml",
+        "4ac785ee793f1fc5": "https://feeds.bbci.co.uk/news/england/leicester/rss.xml",
+        "ddcf5bd7987c0499": "https://feeds.bbci.co.uk/news/england/coventry_and_warwickshire/rss.xml",
+        "f62dae38f3f49d36": "https://feeds.bbci.co.uk/news/england/tyne/rss.xml",
+        "901dde01a7d832aa": "https://feeds.bbci.co.uk/news/england/bristol/rss.xml",
+        "fca46dd049320557": "https://feeds.bbci.co.uk/news/england/devon/rss.xml",
+        "c617f2037c378074": "https://feeds.bbci.co.uk/news/england/cornwall/rss.xml",
+        "cce050285aec9948": "https://feeds.bbci.co.uk/news/england/cambridgeshire/rss.xml",
+        "e5c8c61879560e86": "https://feeds.bbci.co.uk/news/england/norfolk/rss.xml",
+        "e053bef2947cdaaa": "https://feeds.bbci.co.uk/news/scotland/rss.xml",
+        "7a06ca555e301b2c": "https://feeds.bbci.co.uk/news/scotland/highlands_and_islands/rss.xml",
+        "c5e43a9affab7187": "https://feeds.bbci.co.uk/news/wales/rss.xml",
+        "947b3f0d5bb58554": "https://feeds.bbci.co.uk/news/wales/south_west_wales/rss.xml",
+        "f55b9840e41f4ea6": "https://feeds.bbci.co.uk/news/wales/north_east_wales/rss.xml",
+        "52d8b9591f82336a": "https://feeds.bbci.co.uk/news/northern_ireland/rss.xml",
+        "d19ecf00d11156c3": "https://feeds.bbci.co.uk/news/education/rss.xml",
+        "499f42067a760b28": "https://feeds.bbci.co.uk/news/business/economy/rss.xml"
+      }
     },
     {
       "id": "belfast-live",
@@ -448,7 +497,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "belfast-telegraph",
@@ -469,7 +519,10 @@
           "Northern Ireland",
           "Belfast"
         ]
-      ]
+      ],
+      "links": {
+        "32cd82d73ffaebad": "https://www.belfasttelegraph.co.uk/rss"
+      }
     },
     {
       "id": "birminghamlive",
@@ -483,7 +536,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "bristollive",
@@ -497,7 +551,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "byline-times",
@@ -518,7 +573,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "53acca489f1d1313": "https://bylinetimes.com/feed/"
+      }
     },
     {
       "id": "chroniclelive",
@@ -532,7 +590,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "city-a-m",
@@ -553,7 +612,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b3a5b23798d0c425": "https://www.cityam.com/feed/"
+      }
     },
     {
       "id": "country-life",
@@ -574,7 +636,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4e85634cbbc11888": "https://www.countrylife.co.uk/feed"
+      }
     },
     {
       "id": "cycling-weekly",
@@ -588,7 +653,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "daily-mirror",
@@ -602,7 +668,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "daily-record",
@@ -616,7 +683,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "derry-journal",
@@ -637,7 +705,10 @@
           "Northern Ireland",
           "Derry"
         ]
-      ]
+      ],
+      "links": {
+        "fea2d07b68671d88": "https://www.derryjournal.com/rss"
+      }
     },
     {
       "id": "digital-spy",
@@ -658,7 +729,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "49fd48bd7194af3c": "https://www.digitalspy.com/rss/all.xml/"
+      }
     },
     {
       "id": "edinburgh-live",
@@ -672,7 +746,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "evening-standard",
@@ -686,7 +761,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "financial-times",
@@ -707,7 +783,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "72b6287bcaa3abda": "https://www.ft.com/rss/home/uk"
+      }
     },
     {
       "id": "free-movement-uk",
@@ -728,7 +807,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e20efb5ea2a49aa2": "https://freemovement.org.uk/feed/"
+      }
     },
     {
       "id": "glasgow-times",
@@ -749,7 +831,10 @@
           "Scotland",
           "Glasgow"
         ]
-      ]
+      ],
+      "links": {
+        "a254ac3bb57fa865": "https://www.glasgowtimes.co.uk/news/rss/"
+      }
     },
     {
       "id": "huffpost-uk",
@@ -770,7 +855,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2361ce8deca19bc7": "https://www.huffingtonpost.co.uk/feeds/index.xml"
+      }
     },
     {
       "id": "liverpool-echo",
@@ -784,7 +872,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "londonist",
@@ -805,7 +894,10 @@
           "England",
           "London"
         ]
-      ]
+      ],
+      "links": {
+        "33e749e4ada0e9a0": "https://londonist.com/feed"
+      }
     },
     {
       "id": "manchester-evening-news",
@@ -819,7 +911,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "mylondon",
@@ -833,7 +926,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "nation-cymru",
@@ -854,7 +948,10 @@
           "Wales",
           "Cardiff"
         ]
-      ]
+      ],
+      "links": {
+        "99e0ac9fc10aaf40": "https://nation.cymru/feed/"
+      }
     },
     {
       "id": "nme",
@@ -875,7 +972,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "dca41cb7df872d15": "https://www.nme.com/feed"
+      }
     },
     {
       "id": "novara-media",
@@ -896,7 +996,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "fe7cea3f668c60bc": "https://novaramedia.com/feed/"
+      }
     },
     {
       "id": "press-gazette",
@@ -917,7 +1020,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "52a44a18f5aa66d9": "https://pressgazette.co.uk/feed/"
+      }
     },
     {
       "id": "property-industry-eye",
@@ -938,7 +1044,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6425bc4fb81c85fd": "https://propertyindustryeye.com/feed/"
+      }
     },
     {
       "id": "sky-news",
@@ -995,7 +1104,16 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "76c492d02880c23a": "https://feeds.skynews.com/feeds/rss/home.xml",
+        "a3d613f946302858": "https://feeds.skynews.com/feeds/rss/uk.xml",
+        "e708c1d33bdfaa39": "https://feeds.skynews.com/feeds/rss/world.xml",
+        "42f3f9eea1c4d664": "https://feeds.skynews.com/feeds/rss/politics.xml",
+        "9ad590658c57c196": "https://feeds.skynews.com/feeds/rss/business.xml",
+        "1591b74133c234aa": "https://feeds.skynews.com/feeds/rss/technology.xml",
+        "81bed064d85b8130": "https://feeds.skynews.com/feeds/rss/entertainment.xml"
+      }
     },
     {
       "id": "sky-sports-news",
@@ -1016,7 +1134,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "fc4744035e3955d8": "https://www.skysports.com/rss/12040"
+      }
     },
     {
       "id": "talksport",
@@ -1030,7 +1151,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "techradar-uk",
@@ -1044,7 +1166,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "the-canary",
@@ -1065,7 +1188,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "474b382f277aa204": "https://www.thecanary.co/feed/"
+      }
     },
     {
       "id": "the-conversation-uk",
@@ -1086,7 +1212,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4cfe0c72d26a487e": "https://theconversation.com/uk/articles.atom"
+      }
     },
     {
       "id": "the-independent",
@@ -1131,7 +1260,14 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "c6a4dd67c6339d58": "https://www.independent.co.uk/rss",
+        "c1b3bc9d4e2a9305": "https://www.independent.co.uk/news/uk/rss",
+        "8c566c8b87d9bfaa": "https://www.independent.co.uk/news/world/rss",
+        "47b2c0d20ce2725d": "https://www.independent.co.uk/sport/rss",
+        "ef3ef98fdeed64f8": "https://www.independent.co.uk/voices/rss"
+      }
     },
     {
       "id": "the-irish-news",
@@ -1152,7 +1288,10 @@
           "Northern Ireland",
           "Belfast"
         ]
-      ]
+      ],
+      "links": {
+        "a7f69c815ea72d88": "https://www.irishnews.com/arc/outboundfeeds/rss/"
+      }
     },
     {
       "id": "the-register",
@@ -1173,7 +1312,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "d0abe968c6ff2432": "https://www.theregister.com/headlines.atom"
+      }
     },
     {
       "id": "the-sun",
@@ -1187,7 +1329,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "this-is-money",
@@ -1208,7 +1351,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "1aa55b21c4fd84e7": "https://www.thisismoney.co.uk/money/index.rss"
+      }
     },
     {
       "id": "walesonline",
@@ -1222,7 +1368,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     }
   ]
 }

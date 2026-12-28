@@ -105,7 +105,23 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "d1c47b28e657ef5f": "https://www.abc.net.au/news/feed/2942460/rss.xml",
+        "b372bd2ba2141327": "https://www.abc.net.au/news/feed/51120/rss.xml",
+        "5357198db71ce075": "https://www.abc.net.au/news/feed/45910/rss.xml",
+        "72792100479e3767": "https://www.abc.net.au/news/feed/1534/rss.xml",
+        "ed26999dba86c04a": "https://www.abc.net.au/news/feed/51892/rss.xml",
+        "ac020011672aad20": "https://www.abc.net.au/news/feed/45924/rss.xml",
+        "dfe5cca9edd4afa2": "https://www.abc.net.au/news/feed/45914/rss.xml",
+        "3496f31d8b82453a": "https://www.abc.net.au/news/feed/45934/rss.xml",
+        "cebd2a2f42ba4dc5": "https://www.abc.net.au/news/feed/10719986/rss.xml",
+        "f5bc58c60a14b41b": "https://www.abc.net.au/news/feed/46182/rss.xml",
+        "2fbd930b17d63c4b": "https://www.abc.net.au/news/feed/104217382/rss.xml",
+        "4e44def3a3ff38e0": "https://www.abc.net.au/news/feed/104217372/rss.xml",
+        "36de8e1b813016dd": "https://www.abc.net.au/news/feed/1274/rss.xml",
+        "74f13c3ca66b2fb4": "https://www.abc.net.au/news/feed/52498/rss.xml"
+      }
     },
     {
       "id": "bendigo-advertiser",
@@ -126,7 +142,10 @@
           "Victoria",
           "Bendigo"
         ]
-      ]
+      ],
+      "links": {
+        "43ec82f4eeb28e24": "https://www.bendigoadvertiser.com.au/rss.xml"
+      }
     },
     {
       "id": "brisbane-times",
@@ -170,7 +189,13 @@
           "Queensland",
           "Brisbane"
         ]
-      ]
+      ],
+      "links": {
+        "b61baf9b762f441e": "https://www.brisbanetimes.com.au/rss/feed.xml",
+        "0d0f1f4020f01ec9": "https://www.brisbanetimes.com.au/rss/business.xml",
+        "9086d113a7a708b5": "https://www.brisbanetimes.com.au/rss/sport.xml",
+        "d615e0f26e5d7320": "https://www.brisbanetimes.com.au/rss/national/queensland.xml"
+      }
     },
     {
       "id": "business-news-wa",
@@ -191,7 +216,10 @@
           "Western Australia",
           "Perth"
         ]
-      ]
+      ],
+      "links": {
+        "cb6e17e71ced1efa": "https://www.businessnews.com.au/rssfeed/latest.rss"
+      }
     },
     {
       "id": "byron-shire-echo",
@@ -212,7 +240,10 @@
           "New South Wales",
           "Byron Bay"
         ]
-      ]
+      ],
+      "links": {
+        "50282231c7181006": "https://www.echo.net.au/feed/"
+      }
     },
     {
       "id": "concrete-playground",
@@ -233,7 +264,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "bd4eb9280f65db08": "https://concreteplayground.com/sydney/feed"
+      }
     },
     {
       "id": "crikey",
@@ -254,7 +288,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "8001abbcf5e3630e": "https://www.crikey.com.au/feed/"
+      }
     },
     {
       "id": "croakey",
@@ -275,7 +312,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6f3fffb9c8cc63d1": "https://www.croakey.org/feed/"
+      }
     },
     {
       "id": "illawarra-mercury",
@@ -296,7 +336,10 @@
           "New South Wales",
           "Wollongong"
         ]
-      ]
+      ],
+      "links": {
+        "04772bb374228e7a": "https://www.illawarramercury.com.au/rss.xml"
+      }
     },
     {
       "id": "newcastle-herald",
@@ -317,7 +360,10 @@
           "New South Wales",
           "Newcastle"
         ]
-      ]
+      ],
+      "links": {
+        "f8914c1dc18d3a89": "https://www.newcastleherald.com.au/rss.xml"
+      }
     },
     {
       "id": "pearls-and-irritations",
@@ -338,7 +384,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "53c21a8e932b6fca": "https://johnmenadue.com/feed/"
+      }
     },
     {
       "id": "pedestrian-tv",
@@ -359,7 +408,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "c099c0f1a4584977": "https://www.pedestrian.tv/feed/"
+      }
     },
     {
       "id": "perthnow",
@@ -380,7 +432,10 @@
           "Western Australia",
           "Perth"
         ]
-      ]
+      ],
+      "links": {
+        "be94f8c15ea98f7b": "https://www.perthnow.com.au/rss"
+      }
     },
     {
       "id": "riotact",
@@ -401,7 +456,10 @@
           "Australian Capital Territory",
           "Canberra"
         ]
-      ]
+      ],
+      "links": {
+        "29b15894b87700db": "https://the-riotact.com/feed"
+      }
     },
     {
       "id": "sbs-news",
@@ -434,7 +492,12 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "695b83deb08e4f03": "https://www.sbs.com.au/news/feed",
+        "6e18c19f088c9c3e": "https://www.sbs.com.au/news/topic/australia/feed",
+        "c9c01f8ee44e94e5": "https://www.sbs.com.au/news/topic/world/feed"
+      }
     },
     {
       "id": "smartcompany",
@@ -455,7 +518,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "92122437c96db05f": "https://www.smartcompany.com.au/feed/"
+      }
     },
     {
       "id": "south-western-times",
@@ -476,7 +542,10 @@
           "Western Australia",
           "Bunbury"
         ]
-      ]
+      ],
+      "links": {
+        "3a2a68b45364692a": "https://www.swtimes.com.au/rss"
+      }
     },
     {
       "id": "startup-daily",
@@ -497,7 +566,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "740a292e8963d1d7": "https://www.startupdaily.net/feed/"
+      }
     },
     {
       "id": "tasmanian-times",
@@ -518,7 +590,10 @@
           "Tasmania",
           "Hobart"
         ]
-      ]
+      ],
+      "links": {
+        "fbad46f364ee298f": "https://tasmaniantimes.com/feed/"
+      }
     },
     {
       "id": "the-advocate",
@@ -539,7 +614,10 @@
           "Tasmania",
           "Burnie"
         ]
-      ]
+      ],
+      "links": {
+        "61a489638abf5e00": "https://www.theadvocate.com.au/rss.xml"
+      }
     },
     {
       "id": "the-age",
@@ -613,7 +691,18 @@
           "Victoria",
           "Melbourne"
         ]
-      ]
+      ],
+      "links": {
+        "abccb225fcff6c5e": "https://www.theage.com.au/rss/feed.xml",
+        "e07dfbcef290fab1": "https://www.theage.com.au/rss/national.xml",
+        "799bdf4be36bb92d": "https://www.theage.com.au/rss/world.xml",
+        "c72e10e68cc33ba9": "https://www.theage.com.au/rss/politics/federal.xml",
+        "a94f8120b238caea": "https://www.theage.com.au/rss/business.xml",
+        "8e5af5d2c911dc8a": "https://www.theage.com.au/rss/sport.xml",
+        "eda3b78acd016bfa": "https://www.theage.com.au/rss/lifestyle.xml",
+        "9d564893dfa094b1": "https://www.theage.com.au/rss/property.xml",
+        "d2a1e598dfc522a3": "https://www.theage.com.au/rss/national/victoria.xml"
+      }
     },
     {
       "id": "the-border-watch",
@@ -634,7 +723,10 @@
           "South Australia",
           "Mount Gambier"
         ]
-      ]
+      ],
+      "links": {
+        "dcc44d7c62fe52eb": "https://borderwatch.com.au/feed/"
+      }
     },
     {
       "id": "the-canberra-times",
@@ -655,7 +747,10 @@
           "Australian Capital Territory",
           "Canberra"
         ]
-      ]
+      ],
+      "links": {
+        "42730adb107e19bf": "https://www.canberratimes.com.au/rss.xml"
+      }
     },
     {
       "id": "the-conversation",
@@ -688,7 +783,12 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "c7d36f105d12148a": "https://theconversation.com/au/articles.atom",
+        "3b01ea1104c7599a": "https://theconversation.com/au/health/articles.atom",
+        "acf505646764fdba": "https://theconversation.com/au/education/articles.atom"
+      }
     },
     {
       "id": "the-courier-ballarat",
@@ -709,7 +809,10 @@
           "Victoria",
           "Ballarat"
         ]
-      ]
+      ],
+      "links": {
+        "e60acfe539f133f2": "https://www.thecourier.com.au/rss.xml"
+      }
     },
     {
       "id": "the-examiner",
@@ -730,7 +833,10 @@
           "Tasmania",
           "Launceston"
         ]
-      ]
+      ],
+      "links": {
+        "bb57d07e765e20cc": "https://www.examiner.com.au/rss.xml"
+      }
     },
     {
       "id": "the-fifth-estate",
@@ -751,7 +857,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f19dac8f5a30635f": "https://thefifthestate.com.au/feed/"
+      }
     },
     {
       "id": "the-mandarin",
@@ -772,7 +881,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "7122ff1f6b5e5627": "https://www.themandarin.com.au/feed/"
+      }
     },
     {
       "id": "the-standard-warrnambool",
@@ -793,7 +905,10 @@
           "Victoria",
           "Warrnambool"
         ]
-      ]
+      ],
+      "links": {
+        "50695b03032d76bc": "https://www.standard.net.au/rss.xml"
+      }
     },
     {
       "id": "the-sydney-morning-herald",
@@ -873,7 +988,19 @@
           "New South Wales",
           "Sydney"
         ]
-      ]
+      ],
+      "links": {
+        "240012d458e538f9": "https://www.smh.com.au/rss/feed.xml",
+        "6093e6e6b61e8461": "https://www.smh.com.au/rss/national.xml",
+        "b9e808a8ea7fa225": "https://www.smh.com.au/rss/world.xml",
+        "10e8cb724547247b": "https://www.smh.com.au/rss/politics/federal.xml",
+        "0ce58f57a990658e": "https://www.smh.com.au/rss/business.xml",
+        "05c7c44f7eb3acb6": "https://www.smh.com.au/rss/technology.xml",
+        "abf1d5b4f404670e": "https://www.smh.com.au/rss/sport.xml",
+        "86c277c19b9225c0": "https://www.smh.com.au/rss/lifestyle.xml",
+        "4a28aee7e9dcec9f": "https://www.smh.com.au/rss/property.xml",
+        "d8d08863d0c4d940": "https://www.smh.com.au/rss/national/nsw.xml"
+      }
     },
     {
       "id": "the-west-australian",
@@ -894,7 +1021,10 @@
           "Western Australia",
           "Perth"
         ]
-      ]
+      ],
+      "links": {
+        "f6b5d8b953d22988": "https://thewest.com.au/rss"
+      }
     },
     {
       "id": "watoday",
@@ -932,7 +1062,12 @@
           "Western Australia",
           "Perth"
         ]
-      ]
+      ],
+      "links": {
+        "a16534bda3e90a69": "https://www.watoday.com.au/rss/business.xml",
+        "6cce192a019f51e7": "https://www.watoday.com.au/rss/sport.xml",
+        "e5cd2c488c40d7df": "https://www.watoday.com.au/rss/feed.xml"
+      }
     },
     {
       "id": "zdnet-australia",
@@ -953,7 +1088,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6eaf5b969dc200e3": "https://www.zdnet.com/topic/australia/rss.xml"
+      }
     }
   ]
 }

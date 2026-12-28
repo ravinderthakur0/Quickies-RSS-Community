@@ -22,7 +22,10 @@
           "British Columbia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "5e824c56a769a6ec": "https://news.gov.bc.ca/feed"
+      }
     },
     {
       "id": "cbc-news",
@@ -298,7 +301,40 @@
           "Saskatchewan",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b57e7a97bbc0467b": "https://www.cbc.ca/webfeed/rss/rss-topstories",
+        "bc976772d9abcd2e": "https://www.cbc.ca/webfeed/rss/rss-canada",
+        "a960e97b665b2b7c": "https://www.cbc.ca/webfeed/rss/rss-world",
+        "95662e4163f59da1": "https://www.cbc.ca/webfeed/rss/rss-politics",
+        "66723d3dcd4d0823": "https://www.cbc.ca/webfeed/rss/rss-business",
+        "6b5f646863e4d891": "https://www.cbc.ca/webfeed/rss/rss-technology",
+        "86bf17d6d3682b37": "https://www.cbc.ca/webfeed/rss/rss-health",
+        "941d597b87820188": "https://www.cbc.ca/webfeed/rss/rss-arts",
+        "00f65c98420a2dbc": "https://www.cbc.ca/webfeed/rss/rss-Indigenous",
+        "414123a22183de4a": "https://www.cbc.ca/webfeed/rss/rss-sports",
+        "32978deccee33d79": "https://www.cbc.ca/webfeed/rss/rss-sports-nhl",
+        "660a86621899d38a": "https://www.cbc.ca/webfeed/rss/rss-sports-olympics",
+        "23317f79f1eecd21": "https://www.cbc.ca/webfeed/rss/rss-sports-soccer",
+        "e7e69ce0365ce7e4": "https://www.cbc.ca/webfeed/rss/rss-canada-calgary",
+        "b4c1db9de8480b18": "https://www.cbc.ca/webfeed/rss/rss-canada-edmonton",
+        "b1bfa496b2bf773f": "https://www.cbc.ca/webfeed/rss/rss-canada-britishcolumbia",
+        "537885a098298ffe": "https://www.cbc.ca/webfeed/rss/rss-canada-kamloops",
+        "8d168e82bac3d09c": "https://www.cbc.ca/webfeed/rss/rss-canada-manitoba",
+        "cda489a008174305": "https://www.cbc.ca/webfeed/rss/rss-canada-newbrunswick",
+        "715ea460324e34a4": "https://www.cbc.ca/webfeed/rss/rss-canada-newfoundland",
+        "0d46d304dcd758e5": "https://www.cbc.ca/webfeed/rss/rss-canada-north",
+        "b04855a3bbae2484": "https://www.cbc.ca/webfeed/rss/rss-canada-novascotia",
+        "e36f13b332f9e1dd": "https://www.cbc.ca/webfeed/rss/rss-canada-ottawa",
+        "9dc5d1e23ac7e9ec": "https://www.cbc.ca/webfeed/rss/rss-canada-toronto",
+        "fda2976cbf5f845c": "https://www.cbc.ca/webfeed/rss/rss-canada-hamiltonnews",
+        "57f60a727ac46080": "https://www.cbc.ca/webfeed/rss/rss-canada-kitchenerwaterloo",
+        "c9fe3ab9ec4609a0": "https://www.cbc.ca/webfeed/rss/rss-canada-london",
+        "d21c535edb82f9aa": "https://www.cbc.ca/webfeed/rss/rss-canada-pei",
+        "e2b3c0160191723b": "https://www.cbc.ca/webfeed/rss/rss-canada-montreal",
+        "32224406eed526e5": "https://www.cbc.ca/webfeed/rss/rss-canada-saskatchewan",
+        "2f8e8211df06435d": "https://www.cbc.ca/webfeed/rss/rss-canada-saskatoon"
+      }
     },
     {
       "id": "citynews",
@@ -352,7 +388,13 @@
           "Nova Scotia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "c25a871e28624969": "https://toronto.citynews.ca/feed/",
+        "c0bc71703a8725c3": "https://vancouver.citynews.ca/category/local/feed/",
+        "af4924849293d781": "https://winnipeg.citynews.ca/feed/",
+        "c633942a63117f9c": "https://halifax.citynews.ca/feed/"
+      }
     },
     {
       "id": "ckrw-the-rush",
@@ -373,7 +415,10 @@
           "Yukon",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b360364c4c940820": "https://www.ckrw.com/rss/"
+      }
     },
     {
       "id": "ctv-news",
@@ -400,7 +445,11 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "c828e2e34c221471": "https://www.ctvnews.ca/arc/outboundfeeds/rss/?outputType=xml",
+        "c100b7b5fbdd3a7a": "https://www.ctvnews.ca/arc/outboundfeeds/rss/category/canada/?outputType=xml"
+      }
     },
     {
       "id": "financial-post",
@@ -421,7 +470,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2e067de350f38053": "https://financialpost.com/feed/"
+      }
     },
     {
       "id": "global-news",
@@ -639,7 +691,32 @@
           "Saskatchewan",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "732454dbfe6f8808": "https://globalnews.ca/feed/",
+        "93980e1413a42fd0": "https://globalnews.ca/canada/feed/",
+        "749be1a164010002": "https://globalnews.ca/politics/feed/",
+        "ad02c4e26fdf4a1e": "https://globalnews.ca/money/feed/",
+        "4ef791e7c41f4447": "https://globalnews.ca/tech/feed/",
+        "35c5927bdb4e9b3f": "https://globalnews.ca/environment/feed/",
+        "35d5a354c6335e2d": "https://globalnews.ca/health/feed/",
+        "f2ec0885f82fdd91": "https://globalnews.ca/lifestyle/feed/",
+        "e69b010c27cbd6b5": "https://globalnews.ca/entertainment/feed/",
+        "214eb5c2e1dc52c8": "https://globalnews.ca/sports/feed/",
+        "ba9cf7bc6fdbaccc": "https://globalnews.ca/edmonton/feed/",
+        "584774218c24017f": "https://globalnews.ca/calgary/feed/",
+        "7bed4fd6658d5c0c": "https://globalnews.ca/lethbridge/feed/",
+        "0650d666af092dba": "https://globalnews.ca/bc/feed/",
+        "f098142a6377cf6d": "https://globalnews.ca/okanagan/feed/",
+        "b2e5548e41f67fdb": "https://globalnews.ca/winnipeg/feed/",
+        "26fed301d8f60cc3": "https://globalnews.ca/new-brunswick/feed/",
+        "e4a69c2ac97df452": "https://globalnews.ca/halifax/feed/",
+        "06b80e2f597dc9ec": "https://globalnews.ca/ottawa/feed/",
+        "d7e07e0523271822": "https://globalnews.ca/peterborough/feed/",
+        "d0469bd5a31f9d68": "https://globalnews.ca/toronto/feed/",
+        "4ef34d2510537385": "https://globalnews.ca/montreal/feed/",
+        "25e8b976eb53b12d": "https://globalnews.ca/regina/feed/"
+      }
     },
     {
       "id": "halifax-examiner",
@@ -660,7 +737,10 @@
           "Nova Scotia",
           "Halifax"
         ]
-      ]
+      ],
+      "links": {
+        "c479935d3b311e78": "https://www.halifaxexaminer.ca/feed/"
+      }
     },
     {
       "id": "island-press-limited-pei-canada",
@@ -674,7 +754,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "journal-m-tro",
@@ -695,7 +776,10 @@
           "Quebec",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b64e9cd8f036343c": "https://journalmetro.com/feed/"
+      }
     },
     {
       "id": "my-true-north-now",
@@ -716,7 +800,10 @@
           "Northwest Territories",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e9a4686ff8930315": "https://www.mynorthnow.com/feed/"
+      }
     },
     {
       "id": "national-post",
@@ -737,7 +824,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e98fb87a3650358b": "https://nationalpost.com/feed"
+      }
     },
     {
       "id": "nunatsiaq-news",
@@ -758,7 +848,10 @@
           "Nunavut",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "7949dded7fe40ce2": "https://nunatsiaq.com/feed/"
+      }
     },
     {
       "id": "panow",
@@ -779,7 +872,10 @@
           "Saskatchewan",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4d7c693c8d402772": "https://panow.com/feed/"
+      }
     },
     {
       "id": "storeys",
@@ -800,7 +896,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2c8f3fef33003c91": "https://storeys.com/feed/"
+      }
     },
     {
       "id": "the-globe-and-mail",
@@ -875,7 +974,19 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "c17e56a372067262": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/",
+        "e8a00b4187025b8c": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/world/",
+        "13af36366a504d99": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/politics/",
+        "2e1aa4a431beacb6": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/business/",
+        "a07adf4fa51c2e85": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/investing/personal-finance/",
+        "6e1ff14dda74476d": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/real-estate/",
+        "bd5ab87a7bc47625": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/drive/",
+        "c8c51a4e926882af": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/life/",
+        "4d04bfa41fbfca27": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/opinion/",
+        "3fe60c5c1d218b67": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/sports/"
+      }
     },
     {
       "id": "the-narwhal",
@@ -896,7 +1007,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "a72f063a7e929824": "https://thenarwhal.ca/feed/"
+      }
     },
     {
       "id": "the-tyee",
@@ -917,7 +1031,10 @@
           "British Columbia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "88ef91d4155e4455": "https://thetyee.ca/rss2.xml"
+      }
     },
     {
       "id": "vocm",
@@ -938,7 +1055,10 @@
           "Newfoundland and Labrador",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "3e16a7ceee9a8f44": "https://vocm.com/feed/"
+      }
     }
   ]
 }

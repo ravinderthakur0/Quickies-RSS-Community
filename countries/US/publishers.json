@@ -22,7 +22,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "0dd8e5a72426b697": "https://abcnews.go.com/abcnews/usheadlines"
+      }
     },
     {
       "id": "advance",
@@ -43,7 +46,10 @@
           "Georgia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f70d5375bc238957": "https://www.theadvancenews.com/feed/"
+      }
     },
     {
       "id": "advance-titan",
@@ -64,7 +70,10 @@
           "Wisconsin",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2ea6d8c0807f25bb": "https://advancetitan.com/feed"
+      }
     },
     {
       "id": "advertiser-democrat",
@@ -85,7 +94,10 @@
           "Maine",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4a0d075bd1ac2991": "https://www.sunjournal.com/weeklies/advertiser-democrat/feed/"
+      }
     },
     {
       "id": "ag-week",
@@ -106,7 +118,10 @@
           "North Dakota",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b758be8f869451cf": "https://www.agweek.com/index.rss"
+      }
     },
     {
       "id": "aiken-standard",
@@ -120,7 +135,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "akron-com",
@@ -141,7 +157,10 @@
           "Ohio",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "c060564e7aad0ced": "https://www.akron.com/feed/"
+      }
     },
     {
       "id": "alabama-reflector",
@@ -162,7 +181,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b2bfaf98e7644b48": "https://alabamareflector.com/feed/"
+      }
     },
     {
       "id": "alaska-beacon",
@@ -183,7 +205,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "cec8696bb9aadde2": "https://alaskabeacon.com/feed/"
+      }
     },
     {
       "id": "albion-news",
@@ -204,7 +229,10 @@
           "Nebraska",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "01832e59833ffc60": "https://www.albionnewsonline.com/rss.xml"
+      }
     },
     {
       "id": "alexandria-times",
@@ -225,7 +253,10 @@
           "Virginia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "368c69b8b6cabae4": "https://alextimes.com/feed/"
+      }
     },
     {
       "id": "alice-echo-news",
@@ -246,7 +277,10 @@
           "Texas",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "62f05b342399df48": "https://www.alicetx.com/feed/"
+      }
     },
     {
       "id": "american-press",
@@ -267,7 +301,10 @@
           "Louisiana",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "cdfa2a640b199ebf": "https://americanpress.com/feed/"
+      }
     },
     {
       "id": "americus-times-recorder",
@@ -288,7 +325,10 @@
           "Georgia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "42a5265483ae6fdb": "https://americustimesrecorder.com/feed/"
+      }
     },
     {
       "id": "anna-maria-island-sun",
@@ -309,7 +349,10 @@
           "Florida",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "206930d22a1ddc99": "https://amisun.com/feed/"
+      }
     },
     {
       "id": "antrim-review",
@@ -330,7 +373,10 @@
           "Michigan",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4a715eed2b1bb888": "https://www.antrimreview.net/rss.xml"
+      }
     },
     {
       "id": "apalachicola-times",
@@ -351,7 +397,10 @@
           "Florida",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "72e3aa2fe876d32c": "https://franklincounty.news/feed/"
+      }
     },
     {
       "id": "arab-american-news",
@@ -372,7 +421,10 @@
           "Michigan",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "84c0387fcf8f2ce6": "https://arabamericannews.com/feed/"
+      }
     },
     {
       "id": "architectural-digest",
@@ -393,7 +445,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "82f5275dfd84ecab": "https://www.architecturaldigest.com/feed/rss"
+      }
     },
     {
       "id": "arenac-county-independent",
@@ -414,7 +469,10 @@
           "Michigan",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "c3c5fcee9a9c09b2": "https://www.arenacindependent.com/feed/"
+      }
     },
     {
       "id": "arizona-mirror",
@@ -435,7 +493,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6cf8b0ac4e665344": "https://azmirror.com/feed/"
+      }
     },
     {
       "id": "arizona-newspapers-association",
@@ -456,7 +517,10 @@
           "Arizona",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e92f187d5fcbf200": "https://azmedia.org/feed/"
+      }
     },
     {
       "id": "arizona-range-news",
@@ -470,7 +534,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "ark",
@@ -491,7 +556,10 @@
           "California",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f8a84d1bc336a744": "https://www.thearknewspaper.com/blog-feed.xml"
+      }
     },
     {
       "id": "arkansas-advocate",
@@ -512,7 +580,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4227a8005da3b72e": "https://arkansasadvocate.com/feed/"
+      }
     },
     {
       "id": "ars-technica",
@@ -533,7 +604,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "7170fc473d11956d": "https://feeds.arstechnica.com/arstechnica/index"
+      }
     },
     {
       "id": "ashland-daily-tidings",
@@ -554,7 +628,10 @@
           "Oregon",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "3cd6c61e3d7f502f": "https://www.dailytidings.com/feed/"
+      }
     },
     {
       "id": "aspen-times",
@@ -575,7 +652,10 @@
           "Colorado",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "219dad856f77af86": "https://www.aspentimes.com/feed/"
+      }
     },
     {
       "id": "associated-press-via-feedx",
@@ -596,7 +676,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "7094e23496659da8": "https://feedx.net/rss/ap.xml"
+      }
     },
     {
       "id": "atchison-county-mail",
@@ -617,7 +700,10 @@
           "Missouri",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "9683ffb84f70f071": "https://farmerpublishing.com/feed/"
+      }
     },
     {
       "id": "athens-news-courier",
@@ -638,7 +724,10 @@
           "Alabama",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "ceaa395458d69dc2": "https://enewscourier.com/feed/"
+      }
     },
     {
       "id": "augusta-free-press",
@@ -659,7 +748,10 @@
           "Virginia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "156ae648abd2202c": "https://augustafreepress.com/feed/"
+      }
     },
     {
       "id": "axios",
@@ -680,7 +772,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f5e8ac854e404b1e": "https://api.axios.com/feed/"
+      }
     },
     {
       "id": "badger-herald",
@@ -701,7 +796,10 @@
           "Wisconsin",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f0c207963be1a038": "https://badgerherald.com/feed/"
+      }
     },
     {
       "id": "bainbridge-post-searchlight",
@@ -722,7 +820,10 @@
           "Georgia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "1380a41d209c2633": "https://thepostsearchlight.com/feed/"
+      }
     },
     {
       "id": "baker-city-herald",
@@ -743,7 +844,10 @@
           "Oregon",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "8a7024f918446622": "https://bakercityherald.com/feed/"
+      }
     },
     {
       "id": "bakersfield-californian",
@@ -764,7 +868,10 @@
           "California",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "5115efd7580b49f8": "https://www.bakersfield.com/search/?q=&s=start_time&sd=desc&c%5B%5D=columnists*,entertainment*,news*,opinion*,sports*&t=article,collection,video&f=rss&ips=640"
+      }
     },
     {
       "id": "balita",
@@ -785,7 +892,10 @@
           "California",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "91b3d2a6edb7f3a3": "https://balita.com/feed/"
+      }
     },
     {
       "id": "baltimore-times",
@@ -806,7 +916,10 @@
           "Maryland",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "8a4e8b331f5d506c": "https://baltimoretimes-online.com/feed/"
+      }
     },
     {
       "id": "bates-county-live",
@@ -827,7 +940,10 @@
           "Missouri",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "aa5166f5883dec4b": "https://batescountynewswire.blogspot.com/feeds/posts/default"
+      }
     },
     {
       "id": "baxley-news-banner",
@@ -848,7 +964,10 @@
           "Georgia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "9c734717c92b3488": "https://www.baxleynewsbanner.com/feed/"
+      }
     },
     {
       "id": "bayside-gazette",
@@ -869,7 +988,10 @@
           "Maryland",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "196ea475cf22540e": "https://baysideoc.net/feed/"
+      }
     },
     {
       "id": "bellefontaine-examiner",
@@ -890,7 +1012,10 @@
           "Ohio",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "1e6e1d1888f67d52": "https://www.examiner.org/feed/"
+      }
     },
     {
       "id": "belleville-area-independent",
@@ -911,7 +1036,10 @@
           "Michigan",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f903266b513cd103": "https://bellevilleareaindependent.com/feed/"
+      }
     },
     {
       "id": "bend-weekly",
@@ -932,7 +1060,10 @@
           "Oregon",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "3250e5cb2d6c0b15": "https://www.bendweekly.com/feed"
+      }
     },
     {
       "id": "bent-county-democrat",
@@ -953,7 +1084,10 @@
           "Colorado",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "3019e02d5cebbf79": "https://www.bcdemocratonline.com/feed/"
+      }
     },
     {
       "id": "berkeley-observer",
@@ -974,7 +1108,10 @@
           "South Carolina",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "1e24332ab50a2b8b": "https://berkeleyobserver.com/feed/"
+      }
     },
     {
       "id": "bethel-citizen",
@@ -995,7 +1132,10 @@
           "Maine",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "22f38dbabda52155": "https://www.sunjournal.com/weeklies/the-bethel-citizen/feed/"
+      }
     },
     {
       "id": "birmingham-times",
@@ -1016,7 +1156,10 @@
           "Alabama",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "07f14b1753041b7e": "https://www.birminghamtimes.com/feed/"
+      }
     },
     {
       "id": "biztimes",
@@ -1037,7 +1180,10 @@
           "Wisconsin",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "71d31a1ec8dcb06b": "https://biztimes.com/feed/"
+      }
     },
     {
       "id": "bizwest",
@@ -1058,7 +1204,10 @@
           "Colorado",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "741bffc35e9a0e63": "https://bizwest.com/feed/"
+      }
     },
     {
       "id": "blue-mountain-eagle",
@@ -1079,7 +1228,10 @@
           "Oregon",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "32138ad8b8cedfae": "https://bluemountaineagle.com/feed/"
+      }
     },
     {
       "id": "boerne-star",
@@ -1100,7 +1252,10 @@
           "Texas",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "21fc8c604fdc5704": "https://www.boernestar.com/rss/articles"
+      }
     },
     {
       "id": "bon-appetit",
@@ -1121,7 +1276,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "a7ed1da5a8563ada": "https://www.bonappetit.com/feed/rss"
+      }
     },
     {
       "id": "boone-county-journal",
@@ -1142,7 +1300,10 @@
           "Missouri",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "58baa27ff59d6e0c": "https://www.columbiamissourian.com/search/?f=rss&t=article&c=boonecountyjournal&l=50&s=start_time&sd=desc"
+      }
     },
     {
       "id": "border-report",
@@ -1163,7 +1324,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "c87798da19aacf21": "https://www.borderreport.com/feed/"
+      }
     },
     {
       "id": "boston-irish-reporter",
@@ -1184,7 +1348,10 @@
           "Massachusetts",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6a6586ba5b85be32": "https://www.bostonirish.com/rss.xml"
+      }
     },
     {
       "id": "boston-online",
@@ -1205,7 +1372,10 @@
           "Massachusetts",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "773bb3dfec285dca": "https://www.boston.com/feed/"
+      }
     },
     {
       "id": "box-elder-news-journal",
@@ -1226,7 +1396,10 @@
           "Utah",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e6baa31e126a74e9": "https://www.benewsjournal.com/feed/"
+      }
     },
     {
       "id": "bradford-era",
@@ -1247,7 +1420,10 @@
           "Pennsylvania",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "969ba73d5855ac6c": "https://www.bradfordera.com/feed/"
+      }
     },
     {
       "id": "brainerd-daily-dispatch",
@@ -1268,7 +1444,10 @@
           "Minnesota",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "d7ec179207f4548d": "https://www.brainerddispatch.com/index.rss"
+      }
     },
     {
       "id": "braxton-citizens-news",
@@ -1282,7 +1461,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "bronx-times",
@@ -1303,7 +1483,10 @@
           "New York",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "16df06cdee1ec221": "https://www.bxtimes.com/feed/"
+      }
     },
     {
       "id": "brooklyn-daily",
@@ -1324,7 +1507,10 @@
           "New York",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "3e4bafec41cadb67": "https://www.brooklynpaper.com/feed/"
+      }
     },
     {
       "id": "brownsville-herald",
@@ -1345,7 +1531,10 @@
           "Texas",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "5b31d3186a14dc55": "https://myrgv.com/feed/"
+      }
     },
     {
       "id": "brownwood-bulletin",
@@ -1366,7 +1555,10 @@
           "Texas",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6e00ad00419a3a8a": "https://www.brownwoodtx.com/feed/"
+      }
     },
     {
       "id": "bulletin-monitor",
@@ -1387,7 +1579,10 @@
           "Virginia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e3d13c2314ccf160": "https://www.ameliamonitor.com/feed/"
+      }
     },
     {
       "id": "business-journal",
@@ -1408,7 +1603,10 @@
           "Ohio",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4a3c33e05fb4fd77": "https://businessjournaldaily.com/feed/"
+      }
     },
     {
       "id": "business-lexington",
@@ -1429,7 +1627,10 @@
           "Kentucky",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f7b39c89ce888056": "https://smileypete.com/business/index.rss"
+      }
     },
     {
       "id": "business-times",
@@ -1450,7 +1651,10 @@
           "Colorado",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "fd8b72c84eb2cf81": "https://thebusinesstimes.com/feed/"
+      }
     },
     {
       "id": "caledonia-argus",
@@ -1464,7 +1668,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "call-news",
@@ -1485,7 +1690,10 @@
           "Alabama",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f7dc572455e46b7a": "https://www.thecallnews.com/feed/"
+      }
     },
     {
       "id": "calmatters",
@@ -1506,7 +1714,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "19cd8500a2abc25c": "https://calmatters.org/feed/"
+      }
     },
     {
       "id": "calvert-city-lake-news",
@@ -1527,7 +1738,10 @@
           "Kentucky",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "25390ddffcfe8403": "https://www.thelakenews.com/feed/"
+      }
     },
     {
       "id": "cape-cod-chronicle",
@@ -1548,7 +1762,10 @@
           "Massachusetts",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "fe5f9893e49b0b4d": "https://capecodchronicle.com/feed.atom"
+      }
     },
     {
       "id": "capitol-hill-times",
@@ -1569,7 +1786,10 @@
           "Washington",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "3c6ce63ddfa4be17": "https://www.capitolhilltimes.com/feed/"
+      }
     },
     {
       "id": "carthage-courier",
@@ -1590,7 +1810,10 @@
           "Tennessee",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "ef00b37a234db477": "https://www.carthagecourier.com/feed/"
+      }
     },
     {
       "id": "catoctin-banner",
@@ -1611,7 +1834,10 @@
           "Maryland",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f778a5e00264e089": "https://thecatoctinbanner.com/feed/"
+      }
     },
     {
       "id": "cbs-sports",
@@ -1632,7 +1858,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "953349d4b5a07f70": "https://www.cbssports.com/rss/headlines/"
+      }
     },
     {
       "id": "central-virginian-news",
@@ -1653,7 +1882,10 @@
           "Virginia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6d514a67d530997a": "https://www.thecentralvirginian.com/feed/"
+      }
     },
     {
       "id": "charles-city-press",
@@ -1674,7 +1906,10 @@
           "Iowa",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "8f9914c8f5af126e": "https://www.charlescitypress.com/feed/"
+      }
     },
     {
       "id": "charleston-city-paper",
@@ -1695,7 +1930,10 @@
           "South Carolina",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6caab911f28ff43b": "https://charlestoncitypaper.com/feed/"
+      }
     },
     {
       "id": "charlestown-patriot-bridge",
@@ -1716,7 +1954,10 @@
           "Massachusetts",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "3e9e7b5851787538": "https://charlestownbridge.com/feed/"
+      }
     },
     {
       "id": "cheney-free-press",
@@ -1737,7 +1978,10 @@
           "Washington",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "9d60ef3ecbdacf02": "https://www.cheneyfreepress.com/rss"
+      }
     },
     {
       "id": "cheraw-chronicle",
@@ -1758,7 +2002,10 @@
           "South Carolina",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "7efb565ee13207f2": "https://www.thecherawchronicle.com/feed/"
+      }
     },
     {
       "id": "chilkat-valley-news",
@@ -1779,7 +2026,10 @@
           "Alaska",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6822e95de0aa4036": "https://www.chilkatvalleynews.com/feed/"
+      }
     },
     {
       "id": "chinook-observer",
@@ -1800,7 +2050,10 @@
           "Washington",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "5e5e32a7eaf91e49": "https://chinookobserver.com/feed/"
+      }
     },
     {
       "id": "citizen-tribune",
@@ -1821,7 +2074,10 @@
           "Tennessee",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "ef0c05c8a24352c5": "https://www.citizentribune.com/feed/"
+      }
     },
     {
       "id": "clarke-county-democrat",
@@ -1842,7 +2098,10 @@
           "Alabama",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "9947247c191e8fdb": "https://www.clarkecountydemocrat.com/feed/"
+      }
     },
     {
       "id": "clay-county-times-democrat",
@@ -1863,7 +2122,10 @@
           "Arkansas",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "52bcb1d36a1ee8b4": "https://www.cctimesdemocrat.com/feed/"
+      }
     },
     {
       "id": "clinton-courier",
@@ -1884,7 +2146,10 @@
           "Mississippi",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "830b09c499bc2122": "https://www.theclintoncourier.net/feed/"
+      }
     },
     {
       "id": "cloquet-pine-journal",
@@ -1905,7 +2170,10 @@
           "Minnesota",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "cd6dd00b29562278": "https://www.pinejournal.com/index.rss"
+      }
     },
     {
       "id": "cny-vision",
@@ -1926,7 +2194,10 @@
           "New York",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4cd8da5170d7127f": "https://www.cnyvision.com/blog-feed.xml"
+      }
     },
     {
       "id": "cold-spring-record",
@@ -1947,7 +2218,10 @@
           "Minnesota",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "07c70a23e682a70e": "https://csrecord.net/index.php/feed/"
+      }
     },
     {
       "id": "colorado-sun",
@@ -1968,7 +2242,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "93deed7b85a32e6e": "https://coloradosun.com/feed/"
+      }
     },
     {
       "id": "columbus-post",
@@ -1989,7 +2266,10 @@
           "Ohio",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "295132e36ab5583d": "https://columbuspost.com/feed/"
+      }
     },
     {
       "id": "constitution-tribune",
@@ -2010,7 +2290,10 @@
           "Missouri",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f6eb876e3b1f7391": "https://www.chillicothenews.com/feed/"
+      }
     },
     {
       "id": "copiah-county-courier",
@@ -2031,7 +2314,10 @@
           "Mississippi",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "496461009d5ed5ee": "https://www.copiahmonitor.com/feed/"
+      }
     },
     {
       "id": "cordova-times",
@@ -2052,7 +2338,10 @@
           "Alaska",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "04acc6ad9829fc3a": "https://thecordovatimes.com/feed/"
+      }
     },
     {
       "id": "courier-wedge",
@@ -2073,7 +2362,10 @@
           "Wisconsin",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "55dfddb90bb56a8c": "https://gmdmedia.net/rss.xml"
+      }
     },
     {
       "id": "crittenden-press",
@@ -2094,7 +2386,10 @@
           "Kentucky",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "cbbc23e233faeb20": "https://crittendenpress.blogspot.com/feeds/posts/default"
+      }
     },
     {
       "id": "crowley-post-signal",
@@ -2115,7 +2410,10 @@
           "Louisiana",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4660c839295a644d": "https://www.crowleypostsignal.com/rss.xml"
+      }
     },
     {
       "id": "ctnow",
@@ -2136,7 +2434,10 @@
           "Connecticut",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4f07d8d1c22273e4": "https://www.courant.com/tag/ctnow/feed/"
+      }
     },
     {
       "id": "daily-ardmoreite",
@@ -2157,7 +2458,10 @@
           "Oklahoma",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "53d0264a80579559": "https://www.ardmoreite.com/feed/"
+      }
     },
     {
       "id": "daily-leader",
@@ -2178,7 +2482,10 @@
           "Mississippi",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "af50ed509a9dd79a": "https://dailyleader.com/feed/"
+      }
     },
     {
       "id": "daily-mississippian",
@@ -2199,7 +2506,10 @@
           "Mississippi",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2efde4bab2d99b29": "https://thedmonline.com/feed/"
+      }
     },
     {
       "id": "daily-montanan",
@@ -2220,7 +2530,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "3354803f735892d4": "https://dailymontanan.com/feed/"
+      }
     },
     {
       "id": "daily-news",
@@ -2241,7 +2554,10 @@
           "Kansas",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "ccd351fd27997000": "https://www.wellingtondailynews.com/feed/"
+      }
     },
     {
       "id": "daily-republic",
@@ -2262,7 +2578,10 @@
           "South Dakota",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "ee65c39c349d116a": "https://www.mitchellrepublic.com/index.rss"
+      }
     },
     {
       "id": "daily-sparks-tribune",
@@ -2283,7 +2602,10 @@
           "Nevada",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "41ba736cdac68143": "https://sparkstrib.com/feed/"
+      }
     },
     {
       "id": "deadline",
@@ -2304,7 +2626,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "a6faba43a17ae08c": "https://deadline.com/feed/"
+      }
     },
     {
       "id": "deerfield-valley-news",
@@ -2325,7 +2650,10 @@
           "Vermont",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "a97c2180fd27b8b7": "https://www.deerfieldvalleynews.org/rss.xml"
+      }
     },
     {
       "id": "defense-news",
@@ -2346,7 +2674,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f4c90c33f01000f3": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml"
+      }
     },
     {
       "id": "deming-headlight",
@@ -2367,7 +2698,10 @@
           "New Mexico",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "501c929721e643c1": "https://www.demingheadlight.com/feed/"
+      }
     },
     {
       "id": "deseret-news",
@@ -2388,7 +2722,10 @@
           "Utah",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "29e5fa2b993f9d82": "https://www.deseret.com/rss/latest.rss"
+      }
     },
     {
       "id": "dewitt-era-enterprise",
@@ -2409,7 +2746,10 @@
           "Arkansas",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "5c43e6af1ae28b48": "https://dewitt-ee.com/feed.atom"
+      }
     },
     {
       "id": "diamondback",
@@ -2423,7 +2763,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "dodge-city-daily-globe",
@@ -2444,7 +2785,10 @@
           "Kansas",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2d30bc767ebb8196": "https://www.dodgeglobe.com/feed/"
+      }
     },
     {
       "id": "douglas-county-post-gazette",
@@ -2465,7 +2809,10 @@
           "Nebraska",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b72d0633a9b86524": "https://www.dcpostgazette.com/feed/"
+      }
     },
     {
       "id": "dsu-bluehawks",
@@ -2486,7 +2833,10 @@
           "North Dakota",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "3316e19494a533c8": "https://dsubluehawks.com/rss"
+      }
     },
     {
       "id": "eastern-news",
@@ -2507,7 +2857,10 @@
           "Illinois",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "ea1cfdb0ed93b789": "https://www.dailyeasternnews.com/feed/"
+      }
     },
     {
       "id": "el-dorado-times",
@@ -2528,7 +2881,10 @@
           "Kansas",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "376ee55b8eef0618": "https://www.butlercountytimesgazette.com/feed/"
+      }
     },
     {
       "id": "el-reno-tribune",
@@ -2549,7 +2905,10 @@
           "Oklahoma",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "d73cd1c8c755778c": "https://www.elrenotribune.com/rss.xml"
+      }
     },
     {
       "id": "elizabethton-star",
@@ -2570,7 +2929,10 @@
           "Tennessee",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "264ca997fd017149": "https://elizabethton.com/feed/"
+      }
     },
     {
       "id": "ely-daily-times",
@@ -2584,7 +2946,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "emmons-county-record",
@@ -2605,7 +2968,10 @@
           "North Dakota",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "a58254eb0eb85e16": "https://www.ecrecord.com/feed/"
+      }
     },
     {
       "id": "engadget",
@@ -2626,7 +2992,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2ccba97d94b11077": "https://www.engadget.com/rss.xml"
+      }
     },
     {
       "id": "ennis-madisonian",
@@ -2647,7 +3016,10 @@
           "Montana",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "bdd14b2dd721ba7e": "https://www.madisoniannews.com/rss.xml"
+      }
     },
     {
       "id": "enterprise-record",
@@ -2668,7 +3040,10 @@
           "North Carolina",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "5c97b9f9ae3538ed": "https://ourdavie.com/feed/"
+      }
     },
     {
       "id": "eureka-sentinel",
@@ -2689,7 +3064,10 @@
           "Nevada",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "0f5c94d602f090ea": "https://eurekasentinel.com/feed/"
+      }
     },
     {
       "id": "faulk-county-record",
@@ -2710,7 +3088,10 @@
           "South Dakota",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "c25c6792cffc8db8": "https://www.faulkcountyrecord.com/feed/"
+      }
     },
     {
       "id": "florida-phoenix",
@@ -2731,7 +3112,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "809d2fd6d9d0465a": "https://floridaphoenix.com/feed/"
+      }
     },
     {
       "id": "forbes",
@@ -2752,7 +3136,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "086a17a74573dec9": "https://www.forbes.com/business/feed/"
+      }
     },
     {
       "id": "fox-news",
@@ -2773,7 +3160,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "77dded3af24daec8": "https://moxie.foxnews.com/google-publisher/us.xml"
+      }
     },
     {
       "id": "franklin-journal",
@@ -2794,7 +3184,10 @@
           "Maine",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2a3311c844fe3ec2": "https://www.sunjournal.com/weeklies/the-franklin-journal/feed/"
+      }
     },
     {
       "id": "free-press",
@@ -2815,7 +3208,10 @@
           "Maine",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "0cbe7ba69ef684eb": "https://usmfreepress.org/feed/"
+      }
     },
     {
       "id": "frontdoors-news",
@@ -2836,7 +3232,10 @@
           "Arizona",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e96a50855dc1f66b": "https://frontdoorsmedia.com/feed/"
+      }
     },
     {
       "id": "fulton-county-news",
@@ -2857,7 +3256,10 @@
           "Pennsylvania",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f16b8fa2727a55a9": "https://www.fultoncountynews.com/feed/"
+      }
     },
     {
       "id": "georgia-recorder",
@@ -2878,7 +3280,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "9cbbf402e0714e31": "https://georgiarecorder.com/feed/"
+      }
     },
     {
       "id": "glasgow-courier",
@@ -2899,7 +3304,10 @@
           "Montana",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "0b68ecaa8185488f": "https://www.glasgowcourier.com/rss"
+      }
     },
     {
       "id": "grand-coulee-star",
@@ -2920,7 +3328,10 @@
           "Washington",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "7d84916c89f099f5": "https://www.grandcoulee.com/rss"
+      }
     },
     {
       "id": "grand-forks-herald",
@@ -2941,7 +3352,10 @@
           "North Dakota",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "ec1a493217329115": "https://www.grandforksherald.com/index.rss"
+      }
     },
     {
       "id": "grant-county-beat",
@@ -2955,7 +3369,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "green-river-star",
@@ -2976,7 +3391,10 @@
           "Wyoming",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "279ed1d19f914058": "https://www.greenriverstar.com/rss"
+      }
     },
     {
       "id": "grist",
@@ -2997,7 +3415,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f0724064b0942a5b": "https://grist.org/feed/"
+      }
     },
     {
       "id": "helena-world",
@@ -3018,7 +3439,10 @@
           "Arkansas",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2e0c8d65e6b8547e": "https://www.helenaworld.org/blog-feed.xml"
+      }
     },
     {
       "id": "herald-of-randolph",
@@ -3039,7 +3463,10 @@
           "Vermont",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "1387bb22629b92bf": "https://www.ourherald.com/feed/"
+      }
     },
     {
       "id": "hickman-voice-news",
@@ -3060,7 +3487,10 @@
           "Nebraska",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6fbc89f6fa9a6db7": "https://www.voicenewsnebraska.com/feed/"
+      }
     },
     {
       "id": "idaho-capital-sun",
@@ -3081,7 +3511,10 @@
           "Idaho",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "159e71c941a4fee5": "https://idahocapitalsun.com/feed/localFeed"
+      }
     },
     {
       "id": "indiana-capital-chronicle",
@@ -3102,7 +3535,10 @@
           "Indiana",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "56fd50fc000b57c7": "https://indianacapitalchronicle.com/feed/localFeed"
+      }
     },
     {
       "id": "intertown-record",
@@ -3123,7 +3559,10 @@
           "New Hampshire",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e05381ca85fa761e": "https://www.intertownrecord.com/blog-feed.xml"
+      }
     },
     {
       "id": "iowa-capital-dispatch",
@@ -3144,7 +3583,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "0e5d3f2866e0ccec": "https://iowacapitaldispatch.com/feed/"
+      }
     },
     {
       "id": "jamestown-press",
@@ -3165,7 +3607,10 @@
           "Rhode Island",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "d4fe4b68e11463e1": "https://www.jamestownpress.com/feed/"
+      }
     },
     {
       "id": "jewish-community-voice",
@@ -3186,7 +3631,10 @@
           "New Jersey",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "8708ade0c87f0e91": "https://www.jewishvoicesnj.org/feed/"
+      }
     },
     {
       "id": "journal-tribune",
@@ -3207,7 +3655,10 @@
           "Oklahoma",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "95bfff34c0ac5ba5": "https://blackwelljournaltribune.net/feed.atom"
+      }
     },
     {
       "id": "kansas-reflector",
@@ -3228,7 +3679,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "1e90156d9f22c096": "https://kansasreflector.com/feed/"
+      }
     },
     {
       "id": "kentucky-lantern",
@@ -3249,7 +3703,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "00765731d15f3f9a": "https://kentuckylantern.com/feed/"
+      }
     },
     {
       "id": "kff-health-news",
@@ -3270,7 +3727,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "05937b6e437b9014": "https://kffhealthnews.org/feed/"
+      }
     },
     {
       "id": "la-voz-hispana-de-ct",
@@ -3291,7 +3751,10 @@
           "Connecticut",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2be7d28c89bf28a7": "https://lavozhispanact.com/feed/"
+      }
     },
     {
       "id": "las-vegas-sun",
@@ -3312,7 +3775,10 @@
           "Nevada",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "3a891dcea752afef": "https://lasvegassun.com/feeds/headlines/all/"
+      }
     },
     {
       "id": "lennox-independent",
@@ -3333,7 +3799,10 @@
           "South Dakota",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "44e2fc7c3e88d34b": "https://www.lennoxnews.com/blog-feed.xml"
+      }
     },
     {
       "id": "londonderry-times",
@@ -3354,7 +3823,10 @@
           "New Hampshire",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "ee162500513c9a0c": "https://londonderrytimes.net/feed/"
+      }
     },
     {
       "id": "louisiana-illuminator",
@@ -3375,7 +3847,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "23c377ec25865f8a": "https://lailluminator.com/feed/"
+      }
     },
     {
       "id": "madison-daily-leader",
@@ -3396,7 +3871,10 @@
           "South Dakota",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6af31d7dba380f69": "https://www.madisondailyleader.com/index.rss"
+      }
     },
     {
       "id": "maine-morning-star",
@@ -3417,7 +3895,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "439fadadcbb11840": "https://mainemorningstar.com/feed/"
+      }
     },
     {
       "id": "marketwatch",
@@ -3438,7 +3919,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f2874e8985f0f7ba": "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+      }
     },
     {
       "id": "maryland-matters",
@@ -3459,7 +3943,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "7043bf7cf98d9124": "https://marylandmatters.org/feed/"
+      }
     },
     {
       "id": "michigan-advance",
@@ -3480,7 +3967,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e7474feb90257d43": "https://michiganadvance.com/feed/"
+      }
     },
     {
       "id": "midweek",
@@ -3501,7 +3991,10 @@
           "Hawaii",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "fb4236285a3828d3": "https://www.midweek.com/feed/"
+      }
     },
     {
       "id": "minnpost",
@@ -3522,7 +4015,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "7c9aca294cbe92b0": "https://www.minnpost.com/feed/"
+      }
     },
     {
       "id": "missouri-independent",
@@ -3543,7 +4039,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "52f5a6e8d3f97720": "https://missouriindependent.com/feed/"
+      }
     },
     {
       "id": "mit-technology-review",
@@ -3564,7 +4063,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "abb25a1c4ec6f9d7": "https://www.technologyreview.com/feed/"
+      }
     },
     {
       "id": "morgan-messenger",
@@ -3585,7 +4087,10 @@
           "West Virginia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e16b6da17bb1951f": "https://www.morganmessenger.com/feed/"
+      }
     },
     {
       "id": "mother-jones",
@@ -3606,7 +4111,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "12d90537207ec629": "https://www.motherjones.com/feed/"
+      }
     },
     {
       "id": "muncie-voice",
@@ -3627,7 +4135,10 @@
           "Indiana",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "1898393a9a80dbdc": "https://muncievoice.com/feed/"
+      }
     },
     {
       "id": "nasa-breaking-news",
@@ -3648,7 +4159,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "d25c6c3a6b63b163": "https://www.nasa.gov/rss/dyn/breaking_news.rss"
+      }
     },
     {
       "id": "nbc-news",
@@ -3669,7 +4183,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "54daac4764df7c09": "https://feeds.nbcnews.com/nbcnews/public/news"
+      }
     },
     {
       "id": "nebraska-examiner",
@@ -3690,7 +4207,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f6fee8c88d0b16e1": "https://nebraskaexaminer.com/feed/"
+      }
     },
     {
       "id": "nevada-current",
@@ -3711,7 +4231,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "5128440e9d93986a": "https://nevadacurrent.com/feed/"
+      }
     },
     {
       "id": "new-hampshire-bulletin",
@@ -3732,7 +4255,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6b38b2dd36c01ae7": "https://newhampshirebulletin.com/feed/"
+      }
     },
     {
       "id": "new-hampshire-business-review",
@@ -3753,7 +4279,10 @@
           "New Hampshire",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "02ca0a388a55545a": "https://www.nhbr.com/feed/"
+      }
     },
     {
       "id": "new-jersey-monitor",
@@ -3774,7 +4303,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "6e3bcc96c38a21b3": "https://newjerseymonitor.com/feed/"
+      }
     },
     {
       "id": "new-york-post",
@@ -3795,7 +4327,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "592f698a3da0dde1": "https://nypost.com/us-news/feed/"
+      }
     },
     {
       "id": "newport-this-week",
@@ -3816,7 +4351,10 @@
           "Rhode Island",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2ad4c2f2242b474c": "https://www.newportthisweek.com/feed/"
+      }
     },
     {
       "id": "njbiz",
@@ -3837,7 +4375,10 @@
           "New Jersey",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2c3ee6adddef2080": "https://njbiz.com/feed/"
+      }
     },
     {
       "id": "nome-nugget",
@@ -3858,7 +4399,10 @@
           "Alaska",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e9db76bdd7c64c9f": "https://www.nomenugget.net/rss.xml"
+      }
     },
     {
       "id": "north-dakota-monitor",
@@ -3879,7 +4423,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b2e96ae34ee10e7b": "https://northdakotamonitor.com/feed/"
+      }
     },
     {
       "id": "northern-wyoming-daily-news",
@@ -3900,7 +4447,10 @@
           "Wyoming",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b66044bf57f7e272": "https://www.wyodaily.com/rss"
+      }
     },
     {
       "id": "npr",
@@ -3957,7 +4507,16 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "5dbe601aee2ce0ea": "https://feeds.npr.org/1003/rss.xml",
+        "7be307059415227d": "https://feeds.npr.org/1004/rss.xml",
+        "bcfa9b7ab3b92b47": "https://feeds.npr.org/1014/rss.xml",
+        "b063ca7047162ba3": "https://feeds.npr.org/1006/rss.xml",
+        "259ecd07990b3766": "https://feeds.npr.org/1007/rss.xml",
+        "257c11d1413191a6": "https://feeds.npr.org/510355/podcast.xml",
+        "341f7ea403e079c7": "https://feeds.npr.org/1128/rss.xml"
+      }
     },
     {
       "id": "observer-tribune",
@@ -3971,7 +4530,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "ohio-capital-journal",
@@ -3992,7 +4552,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4402727acbb0afd1": "https://ohiocapitaljournal.com/feed/"
+      }
     },
     {
       "id": "oklahoma-voice",
@@ -4013,7 +4576,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "9f56da361310853b": "https://oklahomavoice.com/feed/"
+      }
     },
     {
       "id": "oregon-capital-chronicle",
@@ -4034,7 +4600,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4bc628b45afb7db7": "https://oregoncapitalchronicle.com/feed/"
+      }
     },
     {
       "id": "pathfinder",
@@ -4055,7 +4624,10 @@
           "Montana",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "96b377a9648ac7da": "https://www.seeleylake.com/rss"
+      }
     },
     {
       "id": "pbs-newshour",
@@ -4088,7 +4660,12 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2bf189c0f339e34b": "https://www.pbs.org/newshour/feeds/rss/nation",
+        "ed036343e87c3a72": "https://www.pbs.org/newshour/feeds/rss/politics",
+        "852a96f0d0b1b910": "https://www.pbs.org/newshour/feeds/rss/headlines"
+      }
     },
     {
       "id": "pennsylvania-capital-star",
@@ -4109,7 +4686,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "befeedec0339df68": "https://penncapital-star.com/feed/"
+      }
     },
     {
       "id": "petersburg-pilot",
@@ -4130,7 +4710,10 @@
           "Alaska",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "cd9b7c0c82e36ed4": "https://www.petersburgpilot.com/rss"
+      }
     },
     {
       "id": "politico",
@@ -4151,7 +4734,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f877d19b3e2c13c6": "https://rss.politico.com/politics-news.xml"
+      }
     },
     {
       "id": "progress-news",
@@ -4172,7 +4758,10 @@
           "Pennsylvania",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "000cdbfc8dea8915": "https://www.myprogressnews.com/blog-feed.xml"
+      }
     },
     {
       "id": "propublica",
@@ -4193,7 +4782,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "806a2b78701e45c2": "https://www.propublica.org/feeds/propublica/main"
+      }
     },
     {
       "id": "reason",
@@ -4214,7 +4806,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "1f84d6ca031e8861": "https://reason.com/feed/"
+      }
     },
     {
       "id": "redfin-news",
@@ -4228,7 +4823,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "rhode-island-current",
@@ -4249,7 +4845,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "589fa1817636347b": "https://rhodeislandcurrent.com/feed/"
+      }
     },
     {
       "id": "richfield-reaper",
@@ -4270,7 +4869,10 @@
           "Utah",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "466568cec6850002": "https://www.richfieldreaper.com/feed/"
+      }
     },
     {
       "id": "rocket-miner",
@@ -4284,7 +4886,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "rocket-courier",
@@ -4305,7 +4908,10 @@
           "Pennsylvania",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "310e085d1b2886fc": "https://www.rocket-courier.com/feed/"
+      }
     },
     {
       "id": "salt-lake-tribune",
@@ -4326,7 +4932,10 @@
           "Utah",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "8d775c2ea405373b": "https://www.sltrib.com/arc/outboundfeeds/rss/?outputType=xml"
+      }
     },
     {
       "id": "santa-fe-reporter",
@@ -4347,7 +4956,10 @@
           "New Mexico",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "1b3546d446fb06b7": "https://sfreporter.com/api/rss/content.rss"
+      }
     },
     {
       "id": "sheridan-media",
@@ -4368,7 +4980,10 @@
           "Wyoming",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "8f405d95ec7b02d7": "https://sheridanmedia.com/feed/"
+      }
     },
     {
       "id": "silver-city-daily-press",
@@ -4389,7 +5004,10 @@
           "New Mexico",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "30fcb1592a0c2cf5": "https://www.scdailypress.com/silvercitydailypress/news/feed/"
+      }
     },
     {
       "id": "source-new-mexico",
@@ -4410,7 +5028,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "5d54b477bd544ce2": "https://sourcenm.com/feed/"
+      }
     },
     {
       "id": "south-dakota-searchlight",
@@ -4431,7 +5052,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "9226315e3b26c312": "https://southdakotasearchlight.com/feed/"
+      }
     },
     {
       "id": "stat",
@@ -4452,7 +5076,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "91f7377833861e82": "https://www.statnews.com/feed/"
+      }
     },
     {
       "id": "tennessee-lookout",
@@ -4473,7 +5100,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4450c02132cf87f8": "https://tennesseelookout.com/feed/"
+      }
     },
     {
       "id": "the-atlantic",
@@ -4494,7 +5124,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "72771e85b1416686": "https://www.theatlantic.com/feed/all/"
+      }
     },
     {
       "id": "the-conversation-us",
@@ -4515,7 +5148,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "78f19d4e0e2f89d7": "https://theconversation.com/us/articles.atom"
+      }
     },
     {
       "id": "the-hill",
@@ -4536,7 +5172,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "1b7aba81240aa6e6": "https://thehill.com/feed/"
+      }
     },
     {
       "id": "the-intercept",
@@ -4557,7 +5196,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e3640276380d25a7": "https://theintercept.com/feed/"
+      }
     },
     {
       "id": "the-new-york-times",
@@ -4632,7 +5274,19 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "15aa99a5526e236e": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml",
+        "78f77fae2e1ffc14": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+        "6207fdc2b20342f7": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+        "8ff849e9c389e7a6": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+        "9857cc183f75260f": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+        "db9681969d50fd34": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
+        "a1823e13c4d15e2d": "https://rss.nytimes.com/services/xml/rss/nyt/FashionandStyle.xml",
+        "9b51dd3bbc80cf82": "https://rss.nytimes.com/services/xml/rss/nyt/Health.xml",
+        "2ae90cf4102fa196": "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml",
+        "2aee96fb3c72c668": "https://rss.nytimes.com/services/xml/rss/nyt/Climate.xml"
+      }
     },
     {
       "id": "the-picket",
@@ -4653,7 +5307,10 @@
           "West Virginia",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "2798f0376c257a0c": "https://supicket.com/feed/"
+      }
     },
     {
       "id": "the-review",
@@ -4674,7 +5331,10 @@
           "Delaware",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "98d2e70d9d9ba991": "https://udreview.com/feed/"
+      }
     },
     {
       "id": "the-texas-tribune",
@@ -4695,7 +5355,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "c39ffd377083740f": "https://www.texastribune.org/feeds/main/"
+      }
     },
     {
       "id": "the-verge",
@@ -4716,7 +5379,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "8c3d9d5d77bb3a83": "https://www.theverge.com/rss/index.xml"
+      }
     },
     {
       "id": "time",
@@ -4737,7 +5403,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "7852b114c84f6573": "https://time.com/feed/"
+      }
     },
     {
       "id": "utah-news-dispatch",
@@ -4758,7 +5427,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e04502059ee58937": "https://utahnewsdispatch.com/feed/"
+      }
     },
     {
       "id": "valley-reporter",
@@ -4772,7 +5444,8 @@
           false
         ]
       ],
-      "choices": []
+      "choices": [],
+      "links": {}
     },
     {
       "id": "variety",
@@ -4793,7 +5466,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "58b40d3cf0481a8f": "https://variety.com/feed/"
+      }
     },
     {
       "id": "virginia-mercury",
@@ -4814,7 +5490,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "bb219f33b227a0b8": "https://virginiamercury.com/feed/"
+      }
     },
     {
       "id": "vogue",
@@ -4835,7 +5514,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "319a85ffb3789011": "https://www.vogue.com/feed/rss"
+      }
     },
     {
       "id": "vox",
@@ -4856,7 +5538,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4aa317de1aa3aa76": "https://www.vox.com/rss/index.xml"
+      }
     },
     {
       "id": "vtdigger",
@@ -4877,7 +5562,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "4d43ba10a8160cb8": "https://vtdigger.org/feed/"
+      }
     },
     {
       "id": "washington-state-standard",
@@ -4898,7 +5586,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "cc38adf9f6b81671": "https://washingtonstatestandard.com/feed/"
+      }
     },
     {
       "id": "wired",
@@ -4919,7 +5610,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "c01c14fc345f6361": "https://www.wired.com/feed/rss"
+      }
     },
     {
       "id": "wisconsin-examiner",
@@ -4940,7 +5634,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "f1b2d58add55a6e7": "https://wisconsinexaminer.com/feed/"
+      }
     },
     {
       "id": "wish-tv",
@@ -4961,7 +5658,10 @@
           "Indiana",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "b0c8340aa468aa4f": "https://www.wishtv.com/feed/"
+      }
     },
     {
       "id": "yahoo-sports",
@@ -4982,7 +5682,10 @@
           "",
           ""
         ]
-      ]
+      ],
+      "links": {
+        "e4e0fd7b8dcc796d": "https://sports.yahoo.com/rss/"
+      }
     }
   ]
 }
