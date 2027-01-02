@@ -7,3 +7,7 @@
 5. Maintainers review before merging. Suggestions are welcome but are not automatically published into the app.
 
 Be respectful; no spam, impersonation, harassment or personal information.
+
+## Mobile directory updates
+
+Run `python3 index_catalogue.py` after reviewing edits. Commit the generated indexes and packs together, including packs/version.txt and packs/changes.json. The existing index workflow also does this on main. Never bump the marker by hand. It is a decimal integer without a newline and increments only when the published file hashes change. The cumulative SHA-256 map lets clients skip versions and identify changed and removed files. For a complete rebuild regenerate all indexes and packs. Keep stable page numbers to minimize downloads. Never enable removed, restricted or unapproved URLs. A new source is a choice, not consent to activate it.

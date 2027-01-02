@@ -102,6 +102,18 @@ def compact(path, value):
     path.write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
 
 
+def directory_state():
+    paths = [ROOT / 'catalogue.json', *ROOT.glob('countries/*/publishers.json'),
+             *ROOT.glob('packs/??.json'), *ROOT.glob('audio/*.json'),
+             *ROOT.glob('audio/*/*.json')]
+    hashes = {p.relative_to(ROOT).as_posix(): sha256(p.read_bytes()).hexdigest()
+              for p in sorted(paths)}
+    target = ROOT / 'packs/changes.json'
+    old = read(target) if target.exists() else {}
+    return dict(version=old.get('version', 0) + int(old.get('files') != hashes),
+                files=hashes)
+
+
 if __name__ == "__main__":
     catalogue = read(ROOT / "catalogue.json")
     for item in catalogue["countries"]:
@@ -149,3 +161,6 @@ if __name__ == "__main__":
     compact(audio, base)
     assert audio.stat().st_size < 512 * 1024
     print(totals)
+    state = directory_state()
+    compact(ROOT / 'packs/changes.json', state)
+    (ROOT / 'packs/version.txt').write_text(str(state['version']), encoding='ascii')
